@@ -1,0 +1,1799 @@
+[
+  {
+    "name": "Beams",
+    "content": [
+      {
+        "name": "Beam Slash 1 (@ZonitoVFX)",
+        "id": "rbxassetid://132896267631926"
+      },
+      {
+        "name": "Beam Slash 2 (@ZonitoVFX)",
+        "id": "rbxassetid://118758348149908"
+      },
+      {
+        "name": "Beam1 (@ZonitoVFX)",
+        "id": "rbxassetid://16892366666"
+      },
+      {
+        "name": "Beam10 (@ZonitoVFX)",
+        "id": "rbxassetid://16892450421"
+      },
+      {
+        "name": "Beam100 (@ZonitoVFX)",
+        "id": "rbxassetid://85772363699785"
+      },
+      {
+        "name": "Beam101 (@ZonitoVFX)",
+        "id": "rbxassetid://125449362531870"
+      },
+      {
+        "name": "Beam102 (@ZonitoVFX)",
+        "id": "rbxassetid://77697894692017"
+      },
+      {
+        "name": "Beam103 (@ZonitoVFX)",
+        "id": "rbxassetid://140736544863244"
+      },
+      {
+        "name": "Beam104 (@ZonitoVFX)",
+        "id": "rbxassetid://101491851007643"
+      },
+      {
+        "name": "Beam105 (@ZonitoVFX)",
+        "id": "rbxassetid://112629787601025"
+      },
+      {
+        "name": "Beam106 (@ZonitoVFX)",
+        "id": "rbxassetid://81955922678015"
+      },
+      {
+        "name": "Beam107 (@ZonitoVFX)",
+        "id": "rbxassetid://93019719651495"
+      },
+      {
+        "name": "Beam108 (@ZonitoVFX)",
+        "id": "rbxassetid://110272524184089"
+      },
+      {
+        "name": "Beam109 (@ZonitoVFX)",
+        "id": "rbxassetid://105185967968678"
+      },
+      {
+        "name": "Beam11 (@ZonitoVFX)",
+        "id": "rbxassetid://16892453445"
+      },
+      {
+        "name": "Beam110 (@ZonitoVFX)",
+        "id": "rbxassetid://134727529722190"
+      },
+      {
+        "name": "Beam111 (@ZonitoVFX)",
+        "id": "rbxassetid://79057479408673"
+      },
+      {
+        "name": "Beam112 (@ZonitoVFX)",
+        "id": "rbxassetid://137097904100100"
+      },
+      {
+        "name": "Beam113 (@ZonitoVFX)",
+        "id": "rbxassetid://110245787189599"
+      },
+      {
+        "name": "Beam114 (@ZonitoVFX)",
+        "id": "rbxassetid://125603075630254"
+      },
+      {
+        "name": "Beam115 (@ZonitoVFX)",
+        "id": "rbxassetid://118741503383946"
+      },
+      {
+        "name": "Beam116 (@ZonitoVFX)",
+        "id": "rbxassetid://72969225620485"
+      },
+      {
+        "name": "Beam117 (@ZonitoVFX)",
+        "id": "rbxassetid://71693355161247"
+      },
+      {
+        "name": "Beam118 (@ZonitoVFX)",
+        "id": "rbxassetid://112506020137102"
+      },
+      {
+        "name": "Beam119 (@ZonitoVFX)",
+        "id": "rbxassetid://70464235210468"
+      },
+      {
+        "name": "Beam12 (@ZonitoVFX)",
+        "id": "rbxassetid://16892457534"
+      },
+      {
+        "name": "Beam120 (@ZonitoVFX)",
+        "id": "rbxassetid://72634192915798"
+      },
+      {
+        "name": "Beam121 (@ZonitoVFX)",
+        "id": "rbxassetid://107746228303534"
+      },
+      {
+        "name": "Beam122 (@ZonitoVFX)",
+        "id": "rbxassetid://103707760574120"
+      },
+      {
+        "name": "Beam123 (@ZonitoVFX)",
+        "id": "rbxassetid://136624058127139"
+      },
+      {
+        "name": "Beam124 (@ZonitoVFX)",
+        "id": "rbxassetid://105481683942363"
+      },
+      {
+        "name": "Beam125 (@ZonitoVFX)",
+        "id": "rbxassetid://137611877477988"
+      },
+      {
+        "name": "Beam126 (@ZonitoVFX)",
+        "id": "rbxassetid://77138300891135"
+      },
+      {
+        "name": "Beam127 (@ZonitoVFX)",
+        "id": "rbxassetid://135482100082072"
+      },
+      {
+        "name": "Beam129 (@ZonitoVFX)",
+        "id": "rbxassetid://79332989046002"
+      },
+      {
+        "name": "Beam13 (@ZonitoVFX)",
+        "id": "rbxassetid://16892460252"
+      },
+      {
+        "name": "Beam130 (@ZonitoVFX)",
+        "id": "rbxassetid://106876997672794"
+      },
+      {
+        "name": "Beam131 (@ZonitoVFX)",
+        "id": "rbxassetid://76693188644317"
+      },
+      {
+        "name": "Beam132 (@ZonitoVFX)",
+        "id": "rbxassetid://119058761936819"
+      },
+      {
+        "name": "Beam133 (@ZonitoVFX)",
+        "id": "rbxassetid://71714191348492"
+      },
+      {
+        "name": "Beam134 (@ZonitoVFX)",
+        "id": "rbxassetid://114079423110586"
+      },
+      {
+        "name": "Beam14 (@ZonitoVFX)",
+        "id": "rbxassetid://16892463951"
+      },
+      {
+        "name": "Beam15 (@ZonitoVFX)",
+        "id": "rbxassetid://16892467471"
+      },
+      {
+        "name": "Beam16 (@ZonitoVFX)",
+        "id": "rbxassetid://16892468922"
+      },
+      {
+        "name": "Beam17 (@ZonitoVFX)",
+        "id": "rbxassetid://16892471050"
+      },
+      {
+        "name": "Beam18 (@ZonitoVFX)",
+        "id": "rbxassetid://16892473565"
+      },
+      {
+        "name": "Beam19 (@ZonitoVFX)",
+        "id": "rbxassetid://16892476411"
+      },
+      {
+        "name": "Beam2 (@ZonitoVFX)",
+        "id": "rbxassetid://16892370570"
+      },
+      {
+        "name": "Beam20 (@ZonitoVFX)",
+        "id": "rbxassetid://16892498658"
+      },
+      {
+        "name": "Beam21 (@ZonitoVFX)",
+        "id": "rbxassetid://16892501437"
+      },
+      {
+        "name": "Beam22 (@ZonitoVFX)",
+        "id": "rbxassetid://16892504770"
+      },
+      {
+        "name": "Beam23 (@ZonitoVFX)",
+        "id": "rbxassetid://16892507960"
+      },
+      {
+        "name": "Beam24 (@ZonitoVFX)",
+        "id": "rbxassetid://16892510553"
+      },
+      {
+        "name": "Beam25 (@ZonitoVFX)",
+        "id": "rbxassetid://16892512753"
+      },
+      {
+        "name": "Beam26 (@ZonitoVFX)",
+        "id": "rbxassetid://16892515905"
+      },
+      {
+        "name": "Beam27 (@ZonitoVFX)",
+        "id": "rbxassetid://16892518164"
+      },
+      {
+        "name": "Beam28 (@ZonitoVFX)",
+        "id": "rbxassetid://16892520707"
+      },
+      {
+        "name": "Beam29 (@ZonitoVFX)",
+        "id": "rbxassetid://16892522777"
+      },
+      {
+        "name": "Beam3 (@ZonitoVFX)",
+        "id": "rbxassetid://16892374733"
+      },
+      {
+        "name": "Beam30 (@ZonitoVFX)",
+        "id": "rbxassetid://16892526415"
+      },
+      {
+        "name": "Beam31 (@ZonitoVFX)",
+        "id": "rbxassetid://16892528550"
+      },
+      {
+        "name": "Beam32 (@ZonitoVFX)",
+        "id": "rbxassetid://16892530317"
+      },
+      {
+        "name": "Beam33 (@ZonitoVFX)",
+        "id": "rbxassetid://16892531800"
+      },
+      {
+        "name": "Beam34 (@ZonitoVFX)",
+        "id": "rbxassetid://16892534634"
+      },
+      {
+        "name": "Beam35 (@ZonitoVFX)",
+        "id": "rbxassetid://16892545697"
+      },
+      {
+        "name": "Beam36 (@ZonitoVFX)",
+        "id": "rbxassetid://16892550125"
+      },
+      {
+        "name": "Beam37 (@ZonitoVFX)",
+        "id": "rbxassetid://16892552996"
+      },
+      {
+        "name": "Beam38 (@ZonitoVFX)",
+        "id": "rbxassetid://16892554831"
+      },
+      {
+        "name": "Beam39 (@ZonitoVFX)",
+        "id": "rbxassetid://16892561660"
+      },
+      {
+        "name": "Beam4 (@ZonitoVFX)",
+        "id": "rbxassetid://16892376999"
+      },
+      {
+        "name": "Beam40 (@ZonitoVFX)",
+        "id": "rbxassetid://16892563883"
+      },
+      {
+        "name": "Beam41 (@ZonitoVFX)",
+        "id": "rbxassetid://16892565653"
+      },
+      {
+        "name": "Beam42 (@ZonitoVFX)",
+        "id": "rbxassetid://16892568236"
+      },
+      {
+        "name": "Beam43 (@ZonitoVFX)",
+        "id": "rbxassetid://16892580081"
+      },
+      {
+        "name": "Beam44 (@ZonitoVFX)",
+        "id": "rbxassetid://16892582475"
+      },
+      {
+        "name": "Beam45 (@ZonitoVFX)",
+        "id": "rbxassetid://16892584726"
+      },
+      {
+        "name": "Beam46 (@ZonitoVFX)",
+        "id": "rbxassetid://16892587669"
+      },
+      {
+        "name": "Beam47 (@ZonitoVFX)",
+        "id": "rbxassetid://16892589808"
+      },
+      {
+        "name": "Beam48 (@ZonitoVFX)",
+        "id": "rbxassetid://16892592591"
+      },
+      {
+        "name": "Beam49 (@ZonitoVFX)",
+        "id": "rbxassetid://16892596687"
+      },
+      {
+        "name": "Beam5 (@ZonitoVFX)",
+        "id": "rbxassetid://16892380345"
+      },
+      {
+        "name": "Beam50 (@ZonitoVFX)",
+        "id": "rbxassetid://16892599184"
+      },
+      {
+        "name": "Beam51 (@ZonitoVFX)",
+        "id": "rbxassetid://16892602773"
+      },
+      {
+        "name": "Beam52 (@ZonitoVFX)",
+        "id": "rbxassetid://16892605231"
+      },
+      {
+        "name": "Beam53 (@ZonitoVFX)",
+        "id": "rbxassetid://16892607830"
+      },
+      {
+        "name": "Beam54 (@ZonitoVFX)",
+        "id": "rbxassetid://16892610244"
+      },
+      {
+        "name": "Beam55 (@ZonitoVFX)",
+        "id": "rbxassetid://17388340813"
+      },
+      {
+        "name": "Beam56 (@ZonitoVFX)",
+        "id": "rbxassetid://84287809712244"
+      },
+      {
+        "name": "Beam57 (@ZonitoVFX)",
+        "id": "rbxassetid://79731260160008"
+      },
+      {
+        "name": "Beam58 (@ZonitoVFX)",
+        "id": "rbxassetid://105694195893418"
+      },
+      {
+        "name": "Beam59 (@ZonitoVFX)",
+        "id": "rbxassetid://106729630607723"
+      },
+      {
+        "name": "Beam6 (@ZonitoVFX)",
+        "id": "rbxassetid://16892384522"
+      },
+      {
+        "name": "Beam60 (@ZonitoVFX)",
+        "id": "rbxassetid://74401419313593"
+      },
+      {
+        "name": "Beam61 (@ZonitoVFX)",
+        "id": "rbxassetid://123758552062153"
+      },
+      {
+        "name": "Beam62 (@ZonitoVFX)",
+        "id": "rbxassetid://82380051008855"
+      },
+      {
+        "name": "Beam63 (@ZonitoVFX)",
+        "id": "rbxassetid://92281272618891"
+      },
+      {
+        "name": "Beam64 (@ZonitoVFX)",
+        "id": "rbxassetid://135250428476560"
+      },
+      {
+        "name": "Beam66 (@ZonitoVFX)",
+        "id": "rbxassetid://102758631246935"
+      },
+      {
+        "name": "Beam67 (@ZonitoVFX)",
+        "id": "rbxassetid://135790432285434"
+      },
+      {
+        "name": "Beam68 (@ZonitoVFX)",
+        "id": "rbxassetid://123105682256045"
+      },
+      {
+        "name": "Beam69 (@ZonitoVFX)",
+        "id": "rbxassetid://106623695475575"
+      },
+      {
+        "name": "Beam7 (@ZonitoVFX)",
+        "id": "rbxassetid://16892386886"
+      },
+      {
+        "name": "Beam70 (@ZonitoVFX)",
+        "id": "rbxassetid://139668072107467"
+      },
+      {
+        "name": "Beam71 (@ZonitoVFX)",
+        "id": "rbxassetid://77616649590028"
+      },
+      {
+        "name": "Beam72 (@ZonitoVFX)",
+        "id": "rbxassetid://123729088029604"
+      },
+      {
+        "name": "Beam73 (@ZonitoVFX)",
+        "id": "rbxassetid://88888763013044"
+      },
+      {
+        "name": "Beam74 (@ZonitoVFX)",
+        "id": "rbxassetid://89444331714664"
+      },
+      {
+        "name": "Beam75 (@ZonitoVFX)",
+        "id": "rbxassetid://118613370531472"
+      },
+      {
+        "name": "Beam76 (@ZonitoVFX)",
+        "id": "rbxassetid://123968405401263"
+      },
+      {
+        "name": "Beam77 (@ZonitoVFX)",
+        "id": "rbxassetid://102846212358727"
+      },
+      {
+        "name": "Beam78 (@ZonitoVFX)",
+        "id": "rbxassetid://114847799228007"
+      },
+      {
+        "name": "Beam79 (@ZonitoVFX)",
+        "id": "rbxassetid://128022764849916"
+      },
+      {
+        "name": "Beam8 (@ZonitoVFX)",
+        "id": "rbxassetid://16892395552"
+      },
+      {
+        "name": "Beam80 (@ZonitoVFX)",
+        "id": "rbxassetid://97726000250996"
+      },
+      {
+        "name": "Beam81 (@ZonitoVFX)",
+        "id": "rbxassetid://113083314207224"
+      },
+      {
+        "name": "Beam82 (@ZonitoVFX)",
+        "id": "rbxassetid://118222722924836"
+      },
+      {
+        "name": "Beam83 (@ZonitoVFX)",
+        "id": "rbxassetid://86583175913235"
+      },
+      {
+        "name": "Beam84 (@ZonitoVFX)",
+        "id": "rbxassetid://124753331461910"
+      },
+      {
+        "name": "Beam85 (@ZonitoVFX)",
+        "id": "rbxassetid://91249987483622"
+      },
+      {
+        "name": "Beam86 (@ZonitoVFX)",
+        "id": "rbxassetid://82129102639045"
+      },
+      {
+        "name": "Beam87 (@ZonitoVFX)",
+        "id": "rbxassetid://138916818203143"
+      },
+      {
+        "name": "Beam88 (@ZonitoVFX)",
+        "id": "rbxassetid://133860736415104"
+      },
+      {
+        "name": "Beam89 (@ZonitoVFX)",
+        "id": "rbxassetid://83108983635987"
+      },
+      {
+        "name": "Beam9 (@ZonitoVFX)",
+        "id": "rbxassetid://16892446507"
+      },
+      {
+        "name": "Beam90 (@ZonitoVFX)",
+        "id": "rbxassetid://89185242534188"
+      },
+      {
+        "name": "Beam91 (@ZonitoVFX)",
+        "id": "rbxassetid://86749440197584"
+      },
+      {
+        "name": "Beam92 (@ZonitoVFX)",
+        "id": "rbxassetid://129857196781413"
+      },
+      {
+        "name": "Beam93 (@ZonitoVFX)",
+        "id": "rbxassetid://87258503610772"
+      },
+      {
+        "name": "Beam94 (@ZonitoVFX)",
+        "id": "rbxassetid://76397637545058"
+      },
+      {
+        "name": "Beam95 (@ZonitoVFX)",
+        "id": "rbxassetid://96775955783383"
+      },
+      {
+        "name": "Beam96 (@ZonitoVFX)",
+        "id": "rbxassetid://83228511204990"
+      },
+      {
+        "name": "Beam97 (@ZonitoVFX)",
+        "id": "rbxassetid://77189927291566"
+      },
+      {
+        "name": "Beam98 (@ZonitoVFX)",
+        "id": "rbxassetid://94119288615470"
+      },
+      {
+        "name": "Beam99 (@ZonitoVFX)",
+        "id": "rbxassetid://98992318100320"
+      },
+      {
+        "name": "BeamAgain copy (@ZonitoVFX)",
+        "id": "rbxassetid://14397689597"
+      },
+      {
+        "name": "BeamAncient (@ZonitoVFX)",
+        "id": "rbxassetid://8098345726"
+      },
+      {
+        "name": "BeamArcane (@ZonitoVFX)",
+        "id": "rbxassetid://18761889926"
+      },
+      {
+        "name": "BeamAudio (@ZonitoVFX)",
+        "id": "rbxassetid://14364454897"
+      },
+      {
+        "name": "BeamAura Beam (@ZonitoVFX)",
+        "id": "rbxassetid://12713360567"
+      },
+      {
+        "name": "BeamBackwards flare (@ZonitoVFX)",
+        "id": "rbxassetid://7103213059"
+      },
+      {
+        "name": "BeamBackwards water drag (@ZonitoVFX)",
+        "id": "rbxassetid://8187307611"
+      },
+      {
+        "name": "BeamBasic fade (@ZonitoVFX)",
+        "id": "rbxassetid://107598860822563"
+      },
+      {
+        "name": "BeamBasic white beam (@ZonitoVFX)",
+        "id": "rbxassetid://18664874807"
+      },
+      {
+        "name": "BeamBasic white lightning (@ZonitoVFX)",
+        "id": "rbxassetid://18664848453"
+      },
+      {
+        "name": "BeamBasic wiggling line (@ZonitoVFX)",
+        "id": "rbxassetid://4537255327"
+      },
+      {
+        "name": "Beambasic wiggling line 2 (@ZonitoVFX)",
+        "id": "rbxassetid://11829306338"
+      },
+      {
+        "name": "BeamBeam399 (@ZonitoVFX)",
+        "id": "rbxassetid://13712010201"
+      },
+      {
+        "name": "BeamBeginning wave (@ZonitoVFX)",
+        "id": "rbxassetid://14995083532"
+      },
+      {
+        "name": "BeamBinary (@ZonitoVFX)",
+        "id": "rbxassetid://14060013421"
+      },
+      {
+        "name": "BeamBlack n White (@ZonitoVFX)",
+        "id": "rbxassetid://18658531"
+      },
+      {
+        "name": "BeamBlank fractal (@ZonitoVFX)",
+        "id": "rbxassetid://84577820022939"
+      },
+      {
+        "name": "BeamBlank slight wave (@ZonitoVFX)",
+        "id": "rbxassetid://14004879118"
+      },
+      {
+        "name": "BeamBlank wave (@ZonitoVFX)",
+        "id": "rbxassetid://4975465603"
+      },
+      {
+        "name": "BeamBlue beam (@ZonitoVFX)",
+        "id": "rbxassetid://9930746090"
+      },
+      {
+        "name": "BeamBlurred beam (@ZonitoVFX)",
+        "id": "rbxassetid://15398093472"
+      },
+      {
+        "name": "BeamBroken chain (@ZonitoVFX)",
+        "id": "rbxassetid://17591220689"
+      },
+      {
+        "name": "BeamBroken Fractal (@ZonitoVFX)",
+        "id": "rbxassetid://12781855685"
+      },
+      {
+        "name": "BeamChain 4 (@ZonitoVFX)",
+        "id": "rbxassetid://9632168658"
+      },
+      {
+        "name": "BeamChain 7 (@ZonitoVFX)",
+        "id": "rbxassetid://11729593148"
+      },
+      {
+        "name": "BeamChain fixed (@ZonitoVFX)",
+        "id": "rbxassetid://15938396604"
+      },
+      {
+        "name": "BeamChalk (@ZonitoVFX)",
+        "id": "rbxassetid://9632170989"
+      },
+      {
+        "name": "BeamCheckerboard beam (@ZonitoVFX)",
+        "id": "rbxassetid://14364459325"
+      },
+      {
+        "name": "BeamChromatic (@ZonitoVFX)",
+        "id": "rbxassetid://134095631127258"
+      },
+      {
+        "name": "BeamChromatic Thick (@ZonitoVFX)",
+        "id": "rbxassetid://108170985018134"
+      },
+      {
+        "name": "BeamChunky debris (@ZonitoVFX)",
+        "id": "rbxassetid://5638168890"
+      },
+      {
+        "name": "BeamChunky outline (@ZonitoVFX)",
+        "id": "rbxassetid://12781849590"
+      },
+      {
+        "name": "BeamClean beam (@ZonitoVFX)",
+        "id": "rbxassetid://14191603094"
+      },
+      {
+        "name": "BeamCleaned version (@ZonitoVFX)",
+        "id": "rbxassetid://15271488130"
+      },
+      {
+        "name": "BeamClipping outlines (@ZonitoVFX)",
+        "id": "rbxassetid://14050986957"
+      },
+      {
+        "name": "BeamClouds (@ZonitoVFX)",
+        "id": "rbxassetid://15253351292"
+      },
+      {
+        "name": "BeamColoured flames (@ZonitoVFX)",
+        "id": "rbxassetid://16511723109"
+      },
+      {
+        "name": "BeamColoured outlines (@ZonitoVFX)",
+        "id": "rbxassetid://15824433636"
+      },
+      {
+        "name": "BeamComplex lightning (@ZonitoVFX)",
+        "id": "rbxassetid://11724340397"
+      },
+      {
+        "name": "BeamCompressed swirl blank (@ZonitoVFX)",
+        "id": "rbxassetid://1135136643"
+      },
+      {
+        "name": "BeamCompressed thin lightning (@ZonitoVFX)",
+        "id": "rbxassetid://9632171388"
+      },
+      {
+        "name": "BeamCondensed Lightning (@ZonitoVFX)",
+        "id": "rbxassetid://14050918169"
+      },
+      {
+        "name": "BeamCondensed smoke (@ZonitoVFX)",
+        "id": "rbxassetid://119739213231431"
+      },
+      {
+        "name": "BeamCool (@ZonitoVFX)",
+        "id": "rbxassetid://101843421256922"
+      },
+      {
+        "name": "BeamCorners (@ZonitoVFX)",
+        "id": "rbxassetid://5699911427"
+      },
+      {
+        "name": "BeamCracked beam (@ZonitoVFX)",
+        "id": "rbxassetid://9632170778"
+      },
+      {
+        "name": "BeamCrunchy lightning (@ZonitoVFX)",
+        "id": "rbxassetid://9632166076"
+      },
+      {
+        "name": "BeamCurved smoke beam 2 (@ZonitoVFX)",
+        "id": "rbxassetid://13315699616"
+      },
+      {
+        "name": "BeamDark inside (@ZonitoVFX)",
+        "id": "rbxassetid://124842922755932"
+      },
+      {
+        "name": "BeamDark Outline (@ZonitoVFX)",
+        "id": "rbxassetid://12781848822"
+      },
+      {
+        "name": "BeamDark outline wiggle (@ZonitoVFX)",
+        "id": "rbxassetid://13280245934"
+      },
+      {
+        "name": "BeamDBeam (@ZonitoVFX)",
+        "id": "rbxassetid://12352703565"
+      },
+      {
+        "name": "BeamDebris (@ZonitoVFX)",
+        "id": "rbxassetid://4511013898"
+      },
+      {
+        "name": "BeamDebris 2 (@ZonitoVFX)",
+        "id": "rbxassetid://5320395820"
+      },
+      {
+        "name": "BeamDebris pieces (@ZonitoVFX)",
+        "id": "rbxassetid://9632170583"
+      },
+      {
+        "name": "BeamDecreasing (@ZonitoVFX)",
+        "id": "rbxassetid://12402902689"
+      },
+      {
+        "name": "BeamDisco (@ZonitoVFX)",
+        "id": "rbxassetid://89582771264382"
+      },
+      {
+        "name": "BeamDouble sided flare (@ZonitoVFX)",
+        "id": "rbxassetid://10938996384"
+      },
+      {
+        "name": "BeamDoublesided (@ZonitoVFX)",
+        "id": "rbxassetid://993217981"
+      },
+      {
+        "name": "BeamDownwards Arrows (@ZonitoVFX)",
+        "id": "rbxassetid://17476697388"
+      },
+      {
+        "name": "BeamDrag (@ZonitoVFX)",
+        "id": "rbxassetid://13526884654"
+      },
+      {
+        "name": "BeamDrag 2 (@ZonitoVFX)",
+        "id": "rbxassetid://1367858734"
+      },
+      {
+        "name": "BeamDrag again (@ZonitoVFX)",
+        "id": "rbxassetid://2443461141"
+      },
+      {
+        "name": "BeamDrag glow (@ZonitoVFX)",
+        "id": "rbxassetid://1858602290"
+      },
+      {
+        "name": "BeamDrag lines fade (@ZonitoVFX)",
+        "id": "rbxassetid://1470871817"
+      },
+      {
+        "name": "BeamDrag needle (@ZonitoVFX)",
+        "id": "rbxassetid://1503030545"
+      },
+      {
+        "name": "BeamDrag shard (@ZonitoVFX)",
+        "id": "rbxassetid://13546935092"
+      },
+      {
+        "name": "BeamDrag smoke (@ZonitoVFX)",
+        "id": "rbxassetid://10240434007"
+      },
+      {
+        "name": "BeamDrag tendrils (@ZonitoVFX)",
+        "id": "rbxassetid://7332661633"
+      },
+      {
+        "name": "BeamDrag Thick (@ZonitoVFX)",
+        "id": "rbxassetid://5155825850"
+      },
+      {
+        "name": "BeamDrawn waves (@ZonitoVFX)",
+        "id": "rbxassetid://15937992836"
+      },
+      {
+        "name": "BeamEnergy LE (@ZonitoVFX)",
+        "id": "rbxassetid://12781804519"
+      },
+      {
+        "name": "BeamEnergy wave (@ZonitoVFX)",
+        "id": "rbxassetid://12781774532"
+      },
+      {
+        "name": "BeamErased swirl (@ZonitoVFX)",
+        "id": "rbxassetid://7071778278"
+      },
+      {
+        "name": "BeamFaded (@ZonitoVFX)",
+        "id": "rbxassetid://5320396458"
+      },
+      {
+        "name": "BeamFaded Outlines Inward (@ZonitoVFX)",
+        "id": "rbxassetid://86470467217654"
+      },
+      {
+        "name": "BeamFading beam (@ZonitoVFX)",
+        "id": "rbxassetid://18470684136"
+      },
+      {
+        "name": "BeamFancy (@ZonitoVFX)",
+        "id": "rbxassetid://14191591663"
+      },
+      {
+        "name": "BeamFancy fog (@ZonitoVFX)",
+        "id": "rbxassetid://12278581364"
+      },
+      {
+        "name": "BeamFancy smoke 4 (@ZonitoVFX)",
+        "id": "rbxassetid://8965648552"
+      },
+      {
+        "name": "BeamFeather trail (@ZonitoVFX)",
+        "id": "rbxassetid://9632169876"
+      },
+      {
+        "name": "BeamFilled fog 2 (@ZonitoVFX)",
+        "id": "rbxassetid://18470709110"
+      },
+      {
+        "name": "BeamFilled slight chromatic (@ZonitoVFX)",
+        "id": "rbxassetid://13280046773"
+      },
+      {
+        "name": "BeamFilled Smoke (@ZonitoVFX)",
+        "id": "rbxassetid://12352572126"
+      },
+      {
+        "name": "BeamFilled wavey (@ZonitoVFX)",
+        "id": "rbxassetid://18925205019"
+      },
+      {
+        "name": "BeamFilled wind (@ZonitoVFX)",
+        "id": "rbxassetid://12842713075"
+      },
+      {
+        "name": "BeamFire beam (@ZonitoVFX)",
+        "id": "rbxassetid://11767688250"
+      },
+      {
+        "name": "BeamFire beam 2 (@ZonitoVFX)",
+        "id": "rbxassetid://15937996601"
+      },
+      {
+        "name": "BeamFire wave (@ZonitoVFX)",
+        "id": "rbxassetid://15938018250"
+      },
+      {
+        "name": "BeamFish (@ZonitoVFX)",
+        "id": "rbxassetid://9070448657"
+      },
+      {
+        "name": "BeamFixed fancy coloured (@ZonitoVFX)",
+        "id": "rbxassetid://135363279337264"
+      },
+      {
+        "name": "BeamFixed wave (@ZonitoVFX)",
+        "id": "rbxassetid://1379899761"
+      },
+      {
+        "name": "BeamFlower petals (@ZonitoVFX)",
+        "id": "rbxassetid://8091475665"
+      },
+      {
+        "name": "BeamFog two (@ZonitoVFX)",
+        "id": "rbxassetid://16114023603"
+      },
+      {
+        "name": "BeamFour Lines (@ZonitoVFX)",
+        "id": "rbxassetid://17405360386"
+      },
+      {
+        "name": "BeamFractal (@ZonitoVFX)",
+        "id": "rbxassetid://98530933683176"
+      },
+      {
+        "name": "BeamFractal outline blank middle (@ZonitoVFX)",
+        "id": "rbxassetid://13556805948"
+      },
+      {
+        "name": "BeamFractal outlines (@ZonitoVFX)",
+        "id": "rbxassetid://10528782340"
+      },
+      {
+        "name": "BeamFull Chromatic (@ZonitoVFX)",
+        "id": "rbxassetid://18837564141"
+      },
+      {
+        "name": "BeamFull LE (@ZonitoVFX)",
+        "id": "rbxassetid://15271715625"
+      },
+      {
+        "name": "BeamFull Overlay (@ZonitoVFX)",
+        "id": "rbxassetid://10816143374"
+      },
+      {
+        "name": "BeamFull water (@ZonitoVFX)",
+        "id": "rbxassetid://15414469049"
+      },
+      {
+        "name": "BeamFull waving (@ZonitoVFX)",
+        "id": "rbxassetid://27691595"
+      },
+      {
+        "name": "BeamFull wind 2 (@ZonitoVFX)",
+        "id": "rbxassetid://14050906710"
+      },
+      {
+        "name": "BeamGlitch (@ZonitoVFX)",
+        "id": "rbxassetid://107624017803706"
+      },
+      {
+        "name": "BeamGlitchy Beam (@ZonitoVFX)",
+        "id": "rbxassetid://92726008667025"
+      },
+      {
+        "name": "BeamGlitchy lines (@ZonitoVFX)",
+        "id": "rbxassetid://140461182261529"
+      },
+      {
+        "name": "BeamGlow edition (@ZonitoVFX)",
+        "id": "rbxassetid://13703813488"
+      },
+      {
+        "name": "BeamGlow line (@ZonitoVFX)",
+        "id": "rbxassetid://15441362369"
+      },
+      {
+        "name": "BeamGlow strays (@ZonitoVFX)",
+        "id": "rbxassetid://12781750620"
+      },
+      {
+        "name": "BeamGlowing abstract (@ZonitoVFX)",
+        "id": "rbxassetid://8091408769"
+      },
+      {
+        "name": "BeamGlowing basic (@ZonitoVFX)",
+        "id": "rbxassetid://446111271"
+      },
+      {
+        "name": "BeamGlowing drawn swirl (@ZonitoVFX)",
+        "id": "rbxassetid://6806785166"
+      },
+      {
+        "name": "BeamGlowing Lightning (@ZonitoVFX)",
+        "id": "rbxassetid://10317055952"
+      },
+      {
+        "name": "BeamGlowing Magic (@ZonitoVFX)",
+        "id": "rbxassetid://6091474388"
+      },
+      {
+        "name": "BeamGlowing transparent (@ZonitoVFX)",
+        "id": "rbxassetid://15939596990"
+      },
+      {
+        "name": "BeamGrey fractal (@ZonitoVFX)",
+        "id": "rbxassetid://15734209306"
+      },
+      {
+        "name": "BeamGrey uneven (@ZonitoVFX)",
+        "id": "rbxassetid://16726866463"
+      },
+      {
+        "name": "BeamGrey version (@ZonitoVFX)",
+        "id": "rbxassetid://14050932611"
+      },
+      {
+        "name": "BeamGuidelines (@ZonitoVFX)",
+        "id": "rbxassetid://17635258784"
+      },
+      {
+        "name": "BeamHalf beam (@ZonitoVFX)",
+        "id": "rbxassetid://12386384198"
+      },
+      {
+        "name": "BeamHalved beam (@ZonitoVFX)",
+        "id": "rbxassetid://15502820561"
+      },
+      {
+        "name": "BeamHeartbeat (@ZonitoVFX)",
+        "id": "rbxassetid://5830549480"
+      },
+      {
+        "name": "BeamHex (@ZonitoVFX)",
+        "id": "rbxassetid://5889807991"
+      },
+      {
+        "name": "BeamHigh glow beam (@ZonitoVFX)",
+        "id": "rbxassetid://14987385912"
+      },
+      {
+        "name": "BeamHigh glow lines (@ZonitoVFX)",
+        "id": "rbxassetid://6091329339"
+      },
+      {
+        "name": "BeamHigh pixelated (@ZonitoVFX)",
+        "id": "rbxassetid://14339578398"
+      },
+      {
+        "name": "BeamHigh pixels beam (@ZonitoVFX)",
+        "id": "rbxassetid://14339514555"
+      },
+      {
+        "name": "BeamHigh transparency (@ZonitoVFX)",
+        "id": "rbxassetid://15584566438"
+      },
+      {
+        "name": "BeamHigh transparency loop (@ZonitoVFX)",
+        "id": "rbxassetid://15846241206"
+      },
+      {
+        "name": "BeamJagged (@ZonitoVFX)",
+        "id": "rbxassetid://10429012965"
+      },
+      {
+        "name": "BeamLayered waving (@ZonitoVFX)",
+        "id": "rbxassetid://2549928235"
+      },
+      {
+        "name": "BeamLE Glow (@ZonitoVFX)",
+        "id": "rbxassetid://12111970343"
+      },
+      {
+        "name": "BeamLE Wavey (@ZonitoVFX)",
+        "id": "rbxassetid://14364462554"
+      },
+      {
+        "name": "BeamLens again (@ZonitoVFX)",
+        "id": "rbxassetid://12363860111"
+      },
+      {
+        "name": "BeamLight Beam (@ZonitoVFX)",
+        "id": "rbxassetid://12363861216"
+      },
+      {
+        "name": "BeamLightning 34 (@ZonitoVFX)",
+        "id": "rbxassetid://16726908900"
+      },
+      {
+        "name": "BeamLightning Beam Fade (@ZonitoVFX)",
+        "id": "rbxassetid://16616706916"
+      },
+      {
+        "name": "BeamLightning Clip (@ZonitoVFX)",
+        "id": "rbxassetid://7216850022"
+      },
+      {
+        "name": "BeamLightning Simple (@ZonitoVFX)",
+        "id": "rbxassetid://14050984567"
+      },
+      {
+        "name": "BeamLightning Wave (@ZonitoVFX)",
+        "id": "rbxassetid://12781820353"
+      },
+      {
+        "name": "BeamLightning Wide (@ZonitoVFX)",
+        "id": "rbxassetid://1277456789"
+      },
+      {
+        "name": "BeamLine wave (@ZonitoVFX)",
+        "id": "rbxassetid://8120278361"
+      },
+      {
+        "name": "BeamLines (@ZonitoVFX)",
+        "id": "rbxassetid://17635264505"
+      },
+      {
+        "name": "BeamLines more (@ZonitoVFX)",
+        "id": "rbxassetid://17635263040"
+      },
+      {
+        "name": "BeamLink Beam (@ZonitoVFX)",
+        "id": "rbxassetid://6081900013"
+      },
+      {
+        "name": "BeamLong arc (@ZonitoVFX)",
+        "id": "rbxassetid://14364460918"
+      },
+      {
+        "name": "BeamLong flare (@ZonitoVFX)",
+        "id": "rbxassetid://12363860289"
+      },
+      {
+        "name": "BeamLow Res Crunch (@ZonitoVFX)",
+        "id": "rbxassetid://106679516623895"
+      },
+      {
+        "name": "BeamLow res energy (@ZonitoVFX)",
+        "id": "rbxassetid://16310670422"
+      },
+      {
+        "name": "BeamLow Res Full (@ZonitoVFX)",
+        "id": "rbxassetid://10365550877"
+      },
+      {
+        "name": "BeamLow Res Water (@ZonitoVFX)",
+        "id": "rbxassetid://14919848175"
+      },
+      {
+        "name": "BeamLow Res Wave (@ZonitoVFX)",
+        "id": "rbxassetid://9912938274"
+      },
+      {
+        "name": "BeamMagic dust (@ZonitoVFX)",
+        "id": "rbxassetid://15325756429"
+      },
+      {
+        "name": "BeamMagic symbol (@ZonitoVFX)",
+        "id": "rbxassetid://12781812529"
+      },
+      {
+        "name": "BeamMagical dust (@ZonitoVFX)",
+        "id": "rbxassetid://13580357222"
+      },
+      {
+        "name": "BeamMany lightning (@ZonitoVFX)",
+        "id": "rbxassetid://13673635164"
+      },
+      {
+        "name": "BeamMany Lines (@ZonitoVFX)",
+        "id": "rbxassetid://18494845717"
+      },
+      {
+        "name": "BeamMelting Wave (@ZonitoVFX)",
+        "id": "rbxassetid://7031264716"
+      },
+      {
+        "name": "BeamMiddle gap (@ZonitoVFX)",
+        "id": "rbxassetid://12781852969"
+      },
+      {
+        "name": "BeamMiddle wiggle LE (@ZonitoVFX)",
+        "id": "rbxassetid://15270678260"
+      },
+      {
+        "name": "BeamMirrored flame smoke (@ZonitoVFX)",
+        "id": "rbxassetid://6045867277"
+      },
+      {
+        "name": "BeamMirrored fractal thin (@ZonitoVFX)",
+        "id": "rbxassetid://9632171167"
+      },
+      {
+        "name": "BeamMirrored smoke two (@ZonitoVFX)",
+        "id": "rbxassetid://18837319394"
+      },
+      {
+        "name": "BeamMirrored Wave (@ZonitoVFX)",
+        "id": "rbxassetid://5272064342"
+      },
+      {
+        "name": "BeamMovement (@ZonitoVFX)",
+        "id": "rbxassetid://13075025861"
+      },
+      {
+        "name": "BeamMultiple flares (@ZonitoVFX)",
+        "id": "rbxassetid://12363860994"
+      },
+      {
+        "name": "BeamMultiple swirls glow (@ZonitoVFX)",
+        "id": "rbxassetid://15881443696"
+      },
+      {
+        "name": "BeamMusic Notes (@ZonitoVFX)",
+        "id": "rbxassetid://12653999373"
+      },
+      {
+        "name": "BeamMusic notes 10 (@ZonitoVFX)",
+        "id": "rbxassetid://14050988728"
+      },
+      {
+        "name": "BeamMusic notes 2 (@ZonitoVFX)",
+        "id": "rbxassetid://9632168895"
+      },
+      {
+        "name": "BeamNew1 (@ZonitoVFX)",
+        "id": "rbxassetid://124411921429725"
+      },
+      {
+        "name": "BeamNew10 (@ZonitoVFX)",
+        "id": "rbxassetid://123209614620605"
+      },
+      {
+        "name": "BeamNew11 (@ZonitoVFX)",
+        "id": "rbxassetid://76798449828516"
+      },
+      {
+        "name": "BeamNew12 (@ZonitoVFX)",
+        "id": "rbxassetid://119588180395545"
+      },
+      {
+        "name": "BeamNew13 (@ZonitoVFX)",
+        "id": "rbxassetid://104373810333920"
+      },
+      {
+        "name": "BeamNew16 (@ZonitoVFX)",
+        "id": "rbxassetid://73412414750929"
+      },
+      {
+        "name": "BeamNew17 (@ZonitoVFX)",
+        "id": "rbxassetid://72913160820888"
+      },
+      {
+        "name": "BeamNew2 (@ZonitoVFX)",
+        "id": "rbxassetid://122320794951414"
+      },
+      {
+        "name": "BeamNew21 (@ZonitoVFX)",
+        "id": "rbxassetid://74182529874469"
+      },
+      {
+        "name": "BeamNew27 (@ZonitoVFX)",
+        "id": "rbxassetid://96941693638745"
+      },
+      {
+        "name": "BeamNew28 (@ZonitoVFX)",
+        "id": "rbxassetid://124705490306449"
+      },
+      {
+        "name": "BeamNew29 (@ZonitoVFX)",
+        "id": "rbxassetid://140270052807018"
+      },
+      {
+        "name": "BeamNew3 (@ZonitoVFX)",
+        "id": "rbxassetid://114801472716755"
+      },
+      {
+        "name": "BeamNew31 (@ZonitoVFX)",
+        "id": "rbxassetid://97439587549403"
+      },
+      {
+        "name": "BeamNew33 (@ZonitoVFX)",
+        "id": "rbxassetid://74030335093492"
+      },
+      {
+        "name": "BeamNew38 (@ZonitoVFX)",
+        "id": "rbxassetid://130226715316647"
+      },
+      {
+        "name": "BeamNew39 (@ZonitoVFX)",
+        "id": "rbxassetid://101306257408934"
+      },
+      {
+        "name": "BeamNew4 (@ZonitoVFX)",
+        "id": "rbxassetid://116327992912684"
+      },
+      {
+        "name": "BeamNew40 (@ZonitoVFX)",
+        "id": "rbxassetid://99738052437667"
+      },
+      {
+        "name": "BeamNew41 (@ZonitoVFX)",
+        "id": "rbxassetid://101456967622056"
+      },
+      {
+        "name": "BeamNew44 (@ZonitoVFX)",
+        "id": "rbxassetid://125283151882051"
+      },
+      {
+        "name": "BeamNew45 (@ZonitoVFX)",
+        "id": "rbxassetid://116614201058459"
+      },
+      {
+        "name": "BeamNew48 (@ZonitoVFX)",
+        "id": "rbxassetid://86656744660395"
+      },
+      {
+        "name": "BeamNew5 (@ZonitoVFX)",
+        "id": "rbxassetid://115789305736770"
+      },
+      {
+        "name": "BeamNew6 (@ZonitoVFX)",
+        "id": "rbxassetid://128318729526779"
+      },
+      {
+        "name": "BeamNew7 (@ZonitoVFX)",
+        "id": "rbxassetid://86053242044615"
+      },
+      {
+        "name": "BeamNew8 (@ZonitoVFX)",
+        "id": "rbxassetid://80655387469782"
+      },
+      {
+        "name": "BeamNew9 (@ZonitoVFX)",
+        "id": "rbxassetid://119590273574302"
+      },
+      {
+        "name": "BeamNo LE Version (@ZonitoVFX)",
+        "id": "rbxassetid://14050985655"
+      },
+      {
+        "name": "BeamNo shadow (@ZonitoVFX)",
+        "id": "rbxassetid://16616702945"
+      },
+      {
+        "name": "BeamNoise cloud (@ZonitoVFX)",
+        "id": "rbxassetid://15253421443"
+      },
+      {
+        "name": "BeamOutlined version (@ZonitoVFX)",
+        "id": "rbxassetid://4955566540"
+      },
+      {
+        "name": "BeamOutlines (@ZonitoVFX)",
+        "id": "rbxassetid://16783333427"
+      },
+      {
+        "name": "BeamOutlines erased 2 (@ZonitoVFX)",
+        "id": "rbxassetid://18664812275"
+      },
+      {
+        "name": "BeamPixel Chain (@ZonitoVFX)",
+        "id": "rbxassetid://12721435220"
+      },
+      {
+        "name": "BeamPixelated gradient (@ZonitoVFX)",
+        "id": "rbxassetid://14261159751"
+      },
+      {
+        "name": "BeamPulled lines (@ZonitoVFX)",
+        "id": "rbxassetid://5259392291"
+      },
+      {
+        "name": "BeamRain (@ZonitoVFX)",
+        "id": "rbxassetid://3339218899"
+      },
+      {
+        "name": "BeamRipple (@ZonitoVFX)",
+        "id": "rbxassetid://12781850191"
+      },
+      {
+        "name": "BeamRubble Beam (@ZonitoVFX)",
+        "id": "rbxassetid://9632168313"
+      },
+      {
+        "name": "BeamSame beam (@ZonitoVFX)",
+        "id": "rbxassetid://14987393762"
+      },
+      {
+        "name": "BeamSame overlay (@ZonitoVFX)",
+        "id": "rbxassetid://13280050232"
+      },
+      {
+        "name": "BeamScratching beam (@ZonitoVFX)",
+        "id": "rbxassetid://108232888731244"
+      },
+      {
+        "name": "BeamScratchy beam (@ZonitoVFX)",
+        "id": "rbxassetid://136845497262223"
+      },
+      {
+        "name": "BeamScratchy Trail (@ZonitoVFX)",
+        "id": "rbxassetid://13991337233"
+      },
+      {
+        "name": "BeamShadow glow lightning (@ZonitoVFX)",
+        "id": "rbxassetid://7151777149"
+      },
+      {
+        "name": "BeamShadow lightning (@ZonitoVFX)",
+        "id": "rbxassetid://16616694813"
+      },
+      {
+        "name": "BeamSharp drag (@ZonitoVFX)",
+        "id": "rbxassetid://9421370805"
+      },
+      {
+        "name": "BeamSharp upward (@ZonitoVFX)",
+        "id": "rbxassetid://119237127898216"
+      },
+      {
+        "name": "BeamSides (@ZonitoVFX)",
+        "id": "rbxassetid://16510025756"
+      },
+      {
+        "name": "BeamSideways jagged (@ZonitoVFX)",
+        "id": "rbxassetid://14191581119"
+      },
+      {
+        "name": "BeamSideways line (@ZonitoVFX)",
+        "id": "rbxassetid://9841253965"
+      },
+      {
+        "name": "BeamSideways lines (@ZonitoVFX)",
+        "id": "rbxassetid://81896358276668"
+      },
+      {
+        "name": "BeamSideways speed drag (@ZonitoVFX)",
+        "id": "rbxassetid://4480871448"
+      },
+      {
+        "name": "BeamSideways Trail (@ZonitoVFX)",
+        "id": "rbxassetid://6671348341"
+      },
+      {
+        "name": "BeamSideways Trail 2 (@ZonitoVFX)",
+        "id": "rbxassetid://6203493685"
+      },
+      {
+        "name": "BeamSideways Water (@ZonitoVFX)",
+        "id": "rbxassetid://12781873863"
+      },
+      {
+        "name": "BeamSideways water (@ZonitoVFX)",
+        "id": "rbxassetid://8187305308"
+      },
+      {
+        "name": "BeamSlanted grey (@ZonitoVFX)",
+        "id": "rbxassetid://15000399146"
+      },
+      {
+        "name": "BeamSlash (@ZonitoVFX)",
+        "id": "rbxassetid://11744201766"
+      },
+      {
+        "name": "BeamSlight shards (@ZonitoVFX)",
+        "id": "rbxassetid://12781855094"
+      },
+      {
+        "name": "BeamSlight specs (@ZonitoVFX)",
+        "id": "rbxassetid://15398097961"
+      },
+      {
+        "name": "BeamSmall details (@ZonitoVFX)",
+        "id": "rbxassetid://134030281358188"
+      },
+      {
+        "name": "BeamSmaller outlines (@ZonitoVFX)",
+        "id": "rbxassetid://9149045341"
+      },
+      {
+        "name": "BeamSmoke beam (@ZonitoVFX)",
+        "id": "rbxassetid://15253860988"
+      },
+      {
+        "name": "BeamSmoke beam 3 (@ZonitoVFX)",
+        "id": "rbxassetid://12823611043"
+      },
+      {
+        "name": "BeamSmoke beam LE (@ZonitoVFX)",
+        "id": "rbxassetid://18664247912"
+      },
+      {
+        "name": "BeamSmokey fading beam (@ZonitoVFX)",
+        "id": "rbxassetid://15811402156"
+      },
+      {
+        "name": "BeamSnow (@ZonitoVFX)",
+        "id": "rbxassetid://5638170046"
+      },
+      {
+        "name": "BeamSpace beam (@ZonitoVFX)",
+        "id": "rbxassetid://12866501827"
+      },
+      {
+        "name": "BeamSpace wave 2 (@ZonitoVFX)",
+        "id": "rbxassetid://128120435243451"
+      },
+      {
+        "name": "BeamSpaced lines (@ZonitoVFX)",
+        "id": "rbxassetid://17635273526"
+      },
+      {
+        "name": "BeamSpec Beam (@ZonitoVFX)",
+        "id": "rbxassetid://1191605952"
+      },
+      {
+        "name": "BeamSpect (@ZonitoVFX)",
+        "id": "rbxassetid://13575900089"
+      },
+      {
+        "name": "BeamSpiked wave (@ZonitoVFX)",
+        "id": "rbxassetid://13280058094"
+      },
+      {
+        "name": "BeamSpiral greyscaled (@ZonitoVFX)",
+        "id": "rbxassetid://16692310127"
+      },
+      {
+        "name": "BeamStars (@ZonitoVFX)",
+        "id": "rbxassetid://17636295291"
+      },
+      {
+        "name": "BeamStretched version (@ZonitoVFX)",
+        "id": "rbxassetid://7135001284"
+      },
+      {
+        "name": "BeamStretched Wave (@ZonitoVFX)",
+        "id": "rbxassetid://14543379496"
+      },
+      {
+        "name": "BeamStylized Water (@ZonitoVFX)",
+        "id": "rbxassetid://10302438478"
+      },
+      {
+        "name": "BeamStylized Water 2 (@ZonitoVFX)",
+        "id": "rbxassetid://13819728176"
+      },
+      {
+        "name": "BeamSwirl (@ZonitoVFX)",
+        "id": "rbxassetid://6479047126"
+      },
+      {
+        "name": "BeamSwirling Spiral (@ZonitoVFX)",
+        "id": "rbxassetid://12781785184"
+      },
+      {
+        "name": "BeamTechnology Beam (@ZonitoVFX)",
+        "id": "rbxassetid://18664821028"
+      },
+      {
+        "name": "BeamTechnology specs (@ZonitoVFX)",
+        "id": "rbxassetid://10001969939"
+      },
+      {
+        "name": "BeamThick Chain Bulk (@ZonitoVFX)",
+        "id": "rbxassetid://52513855"
+      },
+      {
+        "name": "BeamThick Energy (@ZonitoVFX)",
+        "id": "rbxassetid://14050983225"
+      },
+      {
+        "name": "BeamThick low glow (@ZonitoVFX)",
+        "id": "rbxassetid://18837316844"
+      },
+      {
+        "name": "BeamThick shaded lightning (@ZonitoVFX)",
+        "id": "rbxassetid://16616701583"
+      },
+      {
+        "name": "BeamThick wave 3 (@ZonitoVFX)",
+        "id": "rbxassetid://16656589764"
+      },
+      {
+        "name": "BeamThicker fog LE (@ZonitoVFX)",
+        "id": "rbxassetid://15488087891"
+      },
+      {
+        "name": "BeamThicker less ripple (@ZonitoVFX)",
+        "id": "rbxassetid://12781852245"
+      },
+      {
+        "name": "BeamThicker Lightning (@ZonitoVFX)",
+        "id": "rbxassetid://11975011689"
+      },
+      {
+        "name": "BeamThicker wave LE (@ZonitoVFX)",
+        "id": "rbxassetid://15270701529"
+      },
+      {
+        "name": "BeamThin Chain (@ZonitoVFX)",
+        "id": "rbxassetid://9462760467"
+      },
+      {
+        "name": "BeamThin Energy (@ZonitoVFX)",
+        "id": "rbxassetid://15507852294"
+      },
+      {
+        "name": "BeamThin energy (@ZonitoVFX)",
+        "id": "rbxassetid://15488087736"
+      },
+      {
+        "name": "BeamThin Lightning (@ZonitoVFX)",
+        "id": "rbxassetid://15270205079"
+      },
+      {
+        "name": "BeamThin Scribble (@ZonitoVFX)",
+        "id": "rbxassetid://15846210358"
+      },
+      {
+        "name": "BeamThin white outlines 2 (@ZonitoVFX)",
+        "id": "rbxassetid://9754641205"
+      },
+      {
+        "name": "BeamThin wiggle (@ZonitoVFX)",
+        "id": "rbxassetid://96719058831183"
+      },
+      {
+        "name": "BeamThinner fractal (@ZonitoVFX)",
+        "id": "rbxassetid://12781853708"
+      },
+      {
+        "name": "BeamThinner lightning (@ZonitoVFX)",
+        "id": "rbxassetid://7151842823"
+      },
+      {
+        "name": "BeamThinning lines (@ZonitoVFX)",
+        "id": "rbxassetid://17635269276"
+      },
+      {
+        "name": "BeamTransparent Beam (@ZonitoVFX)",
+        "id": "rbxassetid://117681058875712"
+      },
+      {
+        "name": "BeamTwo Beams (@ZonitoVFX)",
+        "id": "rbxassetid://12713358525"
+      },
+      {
+        "name": "BeamTwo Fur (@ZonitoVFX)",
+        "id": "rbxassetid://15811506507"
+      },
+      {
+        "name": "BeamTwo Lightning (@ZonitoVFX)",
+        "id": "rbxassetid://15954898244"
+      },
+      {
+        "name": "BeamUnfinished beam 23 (@ZonitoVFX)",
+        "id": "rbxassetid://12781856168"
+      },
+      {
+        "name": "BeamUnmirrored (@ZonitoVFX)",
+        "id": "rbxassetid://15270687013"
+      },
+      {
+        "name": "BeamUpward lightning (@ZonitoVFX)",
+        "id": "rbxassetid://1277447946"
+      },
+      {
+        "name": "BeamVery thin (@ZonitoVFX)",
+        "id": "rbxassetid://1849531275"
+      },
+      {
+        "name": "BeamVery thin lines (@ZonitoVFX)",
+        "id": "rbxassetid://17635261209"
+      },
+      {
+        "name": "BeamWater greyscaled (@ZonitoVFX)",
+        "id": "rbxassetid://1246346065"
+      },
+      {
+        "name": "BeamWater ripples (@ZonitoVFX)",
+        "id": "rbxassetid://18824145778"
+      },
+      {
+        "name": "BeamWater shaded (@ZonitoVFX)",
+        "id": "rbxassetid://14050817630"
+      },
+      {
+        "name": "BeamWave (@ZonitoVFX)",
+        "id": "rbxassetid://13801691431"
+      },
+      {
+        "name": "BeamWave 2 (@ZonitoVFX)",
+        "id": "rbxassetid://11938379208"
+      },
+      {
+        "name": "BeamWave 3 (@ZonitoVFX)",
+        "id": "rbxassetid://8415143764"
+      },
+      {
+        "name": "BeamWave 4 (@ZonitoVFX)",
+        "id": "rbxassetid://12781825592"
+      },
+      {
+        "name": "BeamWave 5 (@ZonitoVFX)",
+        "id": "rbxassetid://12781880888"
+      },
+      {
+        "name": "BeamWave 6 (@ZonitoVFX)",
+        "id": "rbxassetid://12781879644"
+      },
+      {
+        "name": "BeamWave 7 (@ZonitoVFX)",
+        "id": "rbxassetid://12781775362"
+      },
+      {
+        "name": "BeamWavey chain (@ZonitoVFX)",
+        "id": "rbxassetid://16412020661"
+      },
+      {
+        "name": "BeamWavey fog (@ZonitoVFX)",
+        "id": "rbxassetid://12251461261"
+      },
+      {
+        "name": "BeamWavey outlines (@ZonitoVFX)",
+        "id": "rbxassetid://1177196540"
+      },
+      {
+        "name": "BeamWhite version (@ZonitoVFX)",
+        "id": "rbxassetid://4979919970"
+      },
+      {
+        "name": "BeamWide curve (@ZonitoVFX)",
+        "id": "rbxassetid://81065240898614"
+      },
+      {
+        "name": "BeamWide Spiked smoke (@ZonitoVFX)",
+        "id": "rbxassetid://18762827354"
+      },
+      {
+        "name": "BeamWider lens (@ZonitoVFX)",
+        "id": "rbxassetid://245996148"
+      },
+      {
+        "name": "BeamWind (@ZonitoVFX)",
+        "id": "rbxassetid://14029063178"
+      },
+      {
+        "name": "BeamWispy (@ZonitoVFX)",
+        "id": "rbxassetid://13486415669"
+      },
+      {
+        "name": "BeamZigzag (@ZonitoVFX)",
+        "id": "rbxassetid://17635275548"
+      },
+      {
+        "name": "BeamZigzag blur (@ZonitoVFX)",
+        "id": "rbxassetid://1263079249"
+      },
+      {
+        "name": "Half Beam 2 (@ZonitoVFX)",
+        "id": "rbxassetid://16510070016"
+      },
+      {
+        "name": "Inverted Energy Beam (@ZonitoVFX)",
+        "id": "rbxassetid://113721094979137"
+      },
+      {
+        "name": "Number Beam 1 (@ZonitoVFX)",
+        "id": "rbxassetid://74614021916565"
+      },
+      {
+        "name": "Number Beam 2 (@ZonitoVFX)",
+        "id": "rbxassetid://97253527250377"
+      },
+      {
+        "name": "Number Beam 3 (@ZonitoVFX)",
+        "id": "rbxassetid://123221086735076"
+      },
+      {
+        "name": "Number Beam 4 (@ZonitoVFX)",
+        "id": "rbxassetid://83141991681936"
+      },
+      {
+        "name": "Number Beam 5 (@ZonitoVFX)",
+        "id": "rbxassetid://138622181242685"
+      },
+      {
+        "name": "Striped Beam 2 (@ZonitoVFX)",
+        "id": "rbxassetid://12364015239"
+      },
+      {
+        "name": "Thin lazer beam (@ZonitoVFX)",
+        "id": "rbxassetid://127403552769755"
+      }
+    ]
+  }
+]

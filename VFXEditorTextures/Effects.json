@@ -1,0 +1,439 @@
+[
+  {
+    "name": "Effects",
+    "content": [
+      {
+        "name": "2x2 Energy (@ZonitoVFX)",
+        "id": "rbxassetid://11764000644",
+        "flipbookLayout": "2x2"
+      },
+      {
+        "name": "4d8fce3f-4907-4636-88cb-810058f277fb (@ZonitoVFX)",
+        "id": "rbxassetid://119697158190230"
+      },
+      {
+        "name": "5407029762 (@ZonitoVFX)",
+        "id": "rbxassetid://82200958384861"
+      },
+      {
+        "name": "AE_Impact_03 (@ZonitoVFX)",
+        "id": "rbxassetid://138487779668330"
+      },
+      {
+        "name": "AE_Impact_03 - Copy (@ZonitoVFX)",
+        "id": "rbxassetid://115403308288487"
+      },
+      {
+        "name": "anime energy (@ZonitoVFX)",
+        "id": "rbxassetid://755925534"
+      },
+      {
+        "name": "arcana_hydra_spiral (@ZonitoVFX)",
+        "id": "rbxassetid://97411260968454"
+      },
+      {
+        "name": "arcana_hydra_waves (@ZonitoVFX)",
+        "id": "rbxassetid://78370855179789"
+      },
+      {
+        "name": "arcana_orb_galaxyTrail_color (@ZonitoVFX)",
+        "id": "rbxassetid://119913821922431"
+      },
+      {
+        "name": "arcana_orb_spiral (@ZonitoVFX)",
+        "id": "rbxassetid://104706480994458"
+      },
+      {
+        "name": "arcane_explosionRing (@ZonitoVFX)",
+        "id": "rbxassetid://84225088133015"
+      },
+      {
+        "name": "attackSpeed-spiral (@ZonitoVFX)",
+        "id": "rbxassetid://77896820212086"
+      },
+      {
+        "name": "Aura Texture (@thawux)",
+        "id": "rbxassetid://108757714432707"
+      },
+      {
+        "name": "Banner_spawn_beamRing_diff (@ZonitoVFX)",
+        "id": "rbxassetid://114633527296614"
+      },
+      {
+        "name": "Barbarian_bashRune_fury_flash (@ZonitoVFX)",
+        "id": "rbxassetid://109977146301438"
+      },
+      {
+        "name": "Barbarian_CallOfTheAncients_castSoulDiff (@ZonitoVFX)",
+        "id": "rbxassetid://73252185725440"
+      },
+      {
+        "name": "Barbarian_frenzyRune_stun_strikeResidue (@ZonitoVFX)",
+        "id": "rbxassetid://98853069177602"
+      },
+      {
+        "name": "barbarian_furiousCharge_airSuck_addsStun (@ZonitoVFX)",
+        "id": "rbxassetid://79464779117903"
+      },
+      {
+        "name": "barbarian_groundStompRune_pullClose_magicCracks (@ZonitoVFX)",
+        "id": "rbxassetid://127850343433520"
+      },
+      {
+        "name": "barbarian_sprintWaveRune_sustain (@ZonitoVFX)",
+        "id": "rbxassetid://75203975525115"
+      },
+      {
+        "name": "cosmic energy (@ZonitoVFX)",
+        "id": "rbxassetid://167063256"
+      },
+      {
+        "name": "cosmic energy 2 (@ZonitoVFX)",
+        "id": "rbxassetid://1038410267"
+      },
+      {
+        "name": "cosmic energy 3 (@ZonitoVFX)",
+        "id": "rbxassetid://283710844"
+      },
+      {
+        "name": "dark blue energy (@ZonitoVFX)",
+        "id": "rbxassetid://12362865198"
+      },
+      {
+        "name": "dark green energy (@ZonitoVFX)",
+        "id": "rbxassetid://243474653"
+      },
+      {
+        "name": "dbz ki (@ZonitoVFX)",
+        "id": "rbxassetid://288392896"
+      },
+      {
+        "name": "dbz ki 2 (@ZonitoVFX)",
+        "id": "rbxassetid://358965513"
+      },
+      {
+        "name": "dbz ki 3 (@ZonitoVFX)",
+        "id": "rbxassetid://1360388830"
+      },
+      {
+        "name": "dbz ki 4 (@ZonitoVFX)",
+        "id": "rbxassetid://250186345"
+      },
+      {
+        "name": "dbz ki 5 (@ZonitoVFX)",
+        "id": "rbxassetid://530839385"
+      },
+      {
+        "name": "demonHunter_bolaShotRune_hatred_flash (@ZonitoVFX)",
+        "id": "rbxassetid://130103778037471"
+      },
+      {
+        "name": "demonHunter_entangleShot_blackHole (@ZonitoVFX)",
+        "id": "rbxassetid://92482022441049"
+      },
+      {
+        "name": "DH_cluster_head - Copy (@ZonitoVFX)",
+        "id": "rbxassetid://103130198713921"
+      },
+      {
+        "name": "DH_clusterArrow_point_blend - Copy (@ZonitoVFX)",
+        "id": "rbxassetid://84911647663725"
+      },
+      {
+        "name": "DH_rapidFireRune_missiles_flashSlice_blend - Copy (@ZonitoVFX)",
+        "id": "rbxassetid://96150443207826"
+      },
+      {
+        "name": "DH_safetyShotRune_Spread_novaTrans - Copy (@ZonitoVFX)",
+        "id": "rbxassetid://86672717542103"
+      },
+      {
+        "name": "effect (@ZonitoVFX)",
+        "id": "rbxassetid://110307444266421"
+      },
+      {
+        "name": "effect1 (@ZonitoVFX)",
+        "id": "rbxassetid://104315221836471"
+      },
+      {
+        "name": "effect2 (@ZonitoVFX)",
+        "id": "rbxassetid://139965844120692"
+      },
+      {
+        "name": "effect3 (@ZonitoVFX)",
+        "id": "rbxassetid://125033466617431"
+      },
+      {
+        "name": "effect4 (@ZonitoVFX)",
+        "id": "rbxassetid://135625182601793"
+      },
+      {
+        "name": "effect5 (@ZonitoVFX)",
+        "id": "rbxassetid://90530535920961"
+      },
+      {
+        "name": "electric energy 2 (@ZonitoVFX)",
+        "id": "rbxassetid://12362863192"
+      },
+      {
+        "name": "electric energy orb (@ZonitoVFX)",
+        "id": "rbxassetid://12362865001"
+      },
+      {
+        "name": "Energy Blast (@ZonitoVFX)",
+        "id": "rbxassetid://100900157130245",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "energy blast (@ZonitoVFX)",
+        "id": "rbxassetid://12389943946"
+      },
+      {
+        "name": "energy droplets (@ZonitoVFX)",
+        "id": "rbxassetid://15057274418"
+      },
+      {
+        "name": "Energy Effect (@ZonitoVFX)",
+        "id": "rbxassetid://12779603482",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Energy Pulse (@ZonitoVFX)",
+        "id": "rbxassetid://12123878312",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "faint glowing light (@ZonitoVFX)",
+        "id": "rbxassetid://6531295492"
+      },
+      {
+        "name": "faint glowing light 2 (@ZonitoVFX)",
+        "id": "rbxassetid://6528210403"
+      },
+      {
+        "name": "flash_Arcane_04 - Copy (@ZonitoVFX)",
+        "id": "rbxassetid://88940263508291"
+      },
+      {
+        "name": "flash_arcaneShard_03_blend - Copy (@ZonitoVFX)",
+        "id": "rbxassetid://97972542441828"
+      },
+      {
+        "name": "glowing dark blue energy (@ZonitoVFX)",
+        "id": "rbxassetid://12362867051"
+      },
+      {
+        "name": "glowing energy particles (@ZonitoVFX)",
+        "id": "rbxassetid://12362865655"
+      },
+      {
+        "name": "glowing green energy (@ZonitoVFX)",
+        "id": "rbxassetid://12362864010"
+      },
+      {
+        "name": "glowing light greenenergy (@ZonitoVFX)",
+        "id": "rbxassetid://12362865454"
+      },
+      {
+        "name": "glowing red energy (@ZonitoVFX)",
+        "id": "rbxassetid://12362863542"
+      },
+      {
+        "name": "golden energy (@ZonitoVFX)",
+        "id": "rbxassetid://12362862883"
+      },
+      {
+        "name": "golden energy 2 (@ZonitoVFX)",
+        "id": "rbxassetid://12362866621"
+      },
+      {
+        "name": "golden energy 3 (@ZonitoVFX)",
+        "id": "rbxassetid://12362863729"
+      },
+      {
+        "name": "golden energy 4 (@ZonitoVFX)",
+        "id": "rbxassetid://12362867268"
+      },
+      {
+        "name": "Inverted Witch Rune (@ZonitoVFX)",
+        "id": "rbxassetid://80643261093020"
+      },
+      {
+        "name": "kajwater (@ZonitoVFX)",
+        "id": "rbxassetid://111590250909913",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "LensFlare_01 (@ZonitoVFX)",
+        "id": "rbxassetid://119704797242940"
+      },
+      {
+        "name": "light blue energy (@ZonitoVFX)",
+        "id": "rbxassetid://12362864388"
+      },
+      {
+        "name": "Lightning_17 (@ZonitoVFX)",
+        "id": "rbxassetid://96047501175195"
+      },
+      {
+        "name": "lime green energy (@ZonitoVFX)",
+        "id": "rbxassetid://12362864669"
+      },
+      {
+        "name": "magic_particles_11 - Copy (@ZonitoVFX)",
+        "id": "rbxassetid://70488771458431"
+      },
+      {
+        "name": "magic_particles_18 - Copy (@ZonitoVFX)",
+        "id": "rbxassetid://134640332825983"
+      },
+      {
+        "name": "magic_particles_19 - Copy (@ZonitoVFX)",
+        "id": "rbxassetid://89872498838529"
+      },
+      {
+        "name": "magic_particles_3 (@ZonitoVFX)",
+        "id": "rbxassetid://91668822996231"
+      },
+      {
+        "name": "magic_particles_9 - Copy (@ZonitoVFX)",
+        "id": "rbxassetid://102431005942948"
+      },
+      {
+        "name": "monk_waveofLight_glowRune_spirit (@ZonitoVFX)",
+        "id": "rbxassetid://129447246824328"
+      },
+      {
+        "name": "monsterAffix_healthLink_flash_blend (@ZonitoVFX)",
+        "id": "rbxassetid://120437089584736"
+      },
+      {
+        "name": "mystical energy (@ZonitoVFX)",
+        "id": "rbxassetid://12362863325"
+      },
+      {
+        "name": "mystical energy 2 (@ZonitoVFX)",
+        "id": "rbxassetid://12362865862"
+      },
+      {
+        "name": "Nine (@ZonitoVFX)",
+        "id": "rbxassetid://111539226415198",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Nova Flare (@ZonitoVFX)",
+        "id": "rbxassetid://120412261895804"
+      },
+      {
+        "name": "plasma energy (@ZonitoVFX)",
+        "id": "rbxassetid://463023400"
+      },
+      {
+        "name": "plasma energy 2 (@ZonitoVFX)",
+        "id": "rbxassetid://359293256"
+      },
+      {
+        "name": "plasma energy 3 (@ZonitoVFX)",
+        "id": "rbxassetid://12362824310"
+      },
+      {
+        "name": "Purple Lightning (@ZonitoVFX)",
+        "id": "rbxassetid://13013256540",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Realistic Energy Pulse (@ZonitoVFX)",
+        "id": "rbxassetid://16511790647",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "red energy (@ZonitoVFX)",
+        "id": "rbxassetid://1196395249"
+      },
+      {
+        "name": "red energy 2 (@ZonitoVFX)",
+        "id": "rbxassetid://569507596"
+      },
+      {
+        "name": "red energy 3 (@ZonitoVFX)",
+        "id": "rbxassetid://12362866761"
+      },
+      {
+        "name": "Rune_08_Glow - Copy (@ZonitoVFX)",
+        "id": "rbxassetid://81606720998560"
+      },
+      {
+        "name": "Rune_08_Threshold - Copy (@ZonitoVFX)",
+        "id": "rbxassetid://94382524610530"
+      },
+      {
+        "name": "smoky energy (@ZonitoVFX)",
+        "id": "rbxassetid://12362864857"
+      },
+      {
+        "name": "smoky energy 2 (@ZonitoVFX)",
+        "id": "rbxassetid://9841301124"
+      },
+      {
+        "name": "Snowmound_01 (@ZonitoVFX)",
+        "id": "rbxassetid://112512506649308"
+      },
+      {
+        "name": "Thaw Cursed Energy (@thawux)",
+        "id": "rbxassetid://103876114229258"
+      },
+      {
+        "name": "Wavy Ground Crack 1 (@ZonitoVFX)",
+        "id": "rbxassetid://109608106696657"
+      },
+      {
+        "name": "Wavy Ground Crack 2 (@ZonitoVFX)",
+        "id": "rbxassetid://105512364082178"
+      },
+      {
+        "name": "Wavy Ground Crack 3 (@ZonitoVFX)",
+        "id": "rbxassetid://110537373151140"
+      },
+      {
+        "name": "Wavy Ground Crack 4 (@ZonitoVFX)",
+        "id": "rbxassetid://108012128296340"
+      },
+      {
+        "name": "Wavy_Ground_Crack_3 (@ZonitoVFX)",
+        "id": "rbxassetid://97826041414417"
+      },
+      {
+        "name": "Wavy_Ground_Crack_4 (@ZonitoVFX)",
+        "id": "rbxassetid://132652263802336"
+      },
+      {
+        "name": "web_proj_core0001 (@ZonitoVFX)",
+        "id": "rbxassetid://82201119138255"
+      },
+      {
+        "name": "White energy cluster (@ZonitoVFX)",
+        "id": "rbxassetid://121600872634594"
+      },
+      {
+        "name": "Wick Energy (@ZonitoVFX)",
+        "id": "rbxassetid://86264542760129"
+      },
+      {
+        "name": "WindRune_01_Rune (@ZonitoVFX)",
+        "id": "rbxassetid://107626526720775"
+      },
+      {
+        "name": "windy energy (@ZonitoVFX)",
+        "id": "rbxassetid://243740013"
+      },
+      {
+        "name": "witchDoctor_bigbadvoodoo_groundRune_crimson_blend (@ZonitoVFX)",
+        "id": "rbxassetid://123737947904116"
+      },
+      {
+        "name": "wizard_arcaneTorent_blast_diff (@ZonitoVFX)",
+        "id": "rbxassetid://94445964082137"
+      }
+    ]
+  }
+]

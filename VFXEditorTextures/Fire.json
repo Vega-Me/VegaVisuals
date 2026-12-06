@@ -1,0 +1,1086 @@
+[
+  {
+    "name": "Fire",
+    "content": [
+      {
+        "name": "Abstract Fire Shrinking 4x4 (@ZonitoVFX)",
+        "id": "rbxassetid://112211056852497",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Basic Flame Wisp (@ZonitoVFX)",
+        "id": "rbxassetid://16504098653",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Blurred DS Fire (@ZonitoVFX)",
+        "id": "rbxassetid://13745021655",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Blurry chromatic flame (@ZonitoVFX)",
+        "id": "rbxassetid://73809076009090",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Blurry glowing flame (@ZonitoVFX)",
+        "id": "rbxassetid://107423905441539",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Brush Fire (@ZonitoVFX)",
+        "id": "rbxassetid://101708277637345",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Candle Flame (@ZonitoVFX)",
+        "id": "rbxassetid://92411870095278",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Chromatic Fire (@ZonitoVFX)",
+        "id": "rbxassetid://14198246675",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Chromatic Fire (@ZonitoVFX) 2",
+        "id": "rbxassetid://127233082760420",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Chromatic heavy flame (@ZonitoVFX)",
+        "id": "rbxassetid://139063765805283",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Chromatic sharp flame (@ZonitoVFX)",
+        "id": "rbxassetid://124671263944136",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Chromatic Stylized Flame (@ZonitoVFX)",
+        "id": "rbxassetid://74587256673315",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Chromatic Wispy Stylized Fire (@ZonitoVFX)",
+        "id": "rbxassetid://136014056459211",
+        "flipbookLayout": "2x2"
+      },
+      {
+        "name": "Clean Flame Blast (@ZonitoVFX)",
+        "id": "rbxassetid://11843575561",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Coloured Fire Glow (@ZonitoVFX)",
+        "id": "rbxassetid://13470068974",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Coloured stylized flame (@ZonitoVFX)",
+        "id": "rbxassetid://135535456540513",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Coloured version (@ZonitoVFX)",
+        "id": "rbxassetid://115912672766807",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Cursed energy flame (@ZonitoVFX)",
+        "id": "rbxassetid://107419293825261",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Dark Glow Fire (@ZonitoVFX)",
+        "id": "rbxassetid://15371144313",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Dark Jagged Stylized Flame 4x4 (@ZonitoVFX)",
+        "id": "rbxassetid://125622804106191",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Dark outline blurry flame (@ZonitoVFX)",
+        "id": "rbxassetid://139229808188396",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Dark Shadow Fire (@ZonitoVFX)",
+        "id": "rbxassetid://15371082237",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Dark Stylized Flame (@ZonitoVFX)",
+        "id": "rbxassetid://135363316118060",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Detailed flame V (@ZonitoVFX)",
+        "id": "rbxassetid://98538986520817",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Dissolving blurry flame (@ZonitoVFX)",
+        "id": "rbxassetid://92538430241144",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Drawn flame (@ZonitoVFX)",
+        "id": "rbxassetid://139894689423464",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Drawn flame burst (@ZonitoVFX)",
+        "id": "rbxassetid://89948242800918",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Drawn Flickering Fire (@ZonitoVFX)",
+        "id": "rbxassetid://10768419925",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "DS Fire (@ZonitoVFX)",
+        "id": "rbxassetid://11669833150",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Fire coloured blast (@ZonitoVFX)",
+        "id": "rbxassetid://13990048171",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Fire Dispersing (@ZonitoVFX)",
+        "id": "rbxassetid://123447873199405",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Fire Emoji (@ZonitoVFX)",
+        "id": "rbxassetid://122381675697189",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Fire Emoji 2 (@ZonitoVFX)",
+        "id": "rbxassetid://134780515823286",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Fire Tower (@ZonitoVFX)",
+        "id": "rbxassetid://18456244650",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Fire1 (@ZonitoVFX)",
+        "id": "rbxassetid://16841991986",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Fire10 (@ZonitoVFX)",
+        "id": "rbxassetid://16845552820",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Fire101 (@ZonitoVFX)",
+        "id": "rbxassetid://105110270399529",
+        "flipbookLayout": "2x2"
+      },
+      {
+        "name": "Fire11 (@ZonitoVFX)",
+        "id": "rbxassetid://16845756972",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Fire12 (@ZonitoVFX)",
+        "id": "rbxassetid://16845775595",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Fire121 (@ZonitoVFX)",
+        "id": "rbxassetid://98989828398668",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Fire122 (@ZonitoVFX)",
+        "id": "rbxassetid://80165282873828",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Fire123 (@ZonitoVFX)",
+        "id": "rbxassetid://96626727980511",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Fire124 (@ZonitoVFX)",
+        "id": "rbxassetid://109839180247874",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Fire125 (@ZonitoVFX)",
+        "id": "rbxassetid://122954463046434",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Fire13 (@ZonitoVFX)",
+        "id": "rbxassetid://16846725471",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Fire14 (@ZonitoVFX)",
+        "id": "rbxassetid://16846802222",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Fire15 (@ZonitoVFX)",
+        "id": "rbxassetid://16846857814",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Fire16 (@ZonitoVFX)",
+        "id": "rbxassetid://16846880120",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Fire17 (@ZonitoVFX)",
+        "id": "rbxassetid://16846920844",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Fire18 (@ZonitoVFX)",
+        "id": "rbxassetid://16846986401",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Fire19 (@ZonitoVFX)",
+        "id": "rbxassetid://16847032740",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Fire2 (@ZonitoVFX)",
+        "id": "rbxassetid://16843151641",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Fire20 (@ZonitoVFX)",
+        "id": "rbxassetid://16847071704",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Fire21 (@ZonitoVFX)",
+        "id": "rbxassetid://16847138652",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Fire22 (@ZonitoVFX)",
+        "id": "rbxassetid://16848288027",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Fire23 (@ZonitoVFX)",
+        "id": "rbxassetid://16848303531",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Fire230 (@ZonitoVFX)",
+        "id": "rbxassetid://119589004028227"
+      },
+      {
+        "name": "Fire24 (@ZonitoVFX)",
+        "id": "rbxassetid://16849149076",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Fire25 (@ZonitoVFX)",
+        "id": "rbxassetid://16849232483",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Fire26 (@ZonitoVFX)",
+        "id": "rbxassetid://16849271817",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Fire27 (@ZonitoVFX)",
+        "id": "rbxassetid://16850776524",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Fire28 (@ZonitoVFX)",
+        "id": "rbxassetid://16850826487",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Fire29 (@ZonitoVFX)",
+        "id": "rbxassetid://16850891267",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Fire3 (@ZonitoVFX)",
+        "id": "rbxassetid://16843373901",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Fire30 (@ZonitoVFX)",
+        "id": "rbxassetid://16857504782",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Fire304 (@ZonitoVFX)",
+        "id": "rbxassetid://93813869448998",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Fire31 (@ZonitoVFX)",
+        "id": "rbxassetid://16859930558",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Fire32 (@ZonitoVFX)",
+        "id": "rbxassetid://16860219678",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Fire320 (@ZonitoVFX)",
+        "id": "rbxassetid://127396607581562"
+      },
+      {
+        "name": "Fire33 (@ZonitoVFX)",
+        "id": "rbxassetid://16860226897",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Fire34 (@ZonitoVFX)",
+        "id": "rbxassetid://16860298523",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Fire35 (@ZonitoVFX)",
+        "id": "rbxassetid://16860239081",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Fire36 (@ZonitoVFX)",
+        "id": "rbxassetid://16860267787",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Fire37 (@ZonitoVFX)",
+        "id": "rbxassetid://16860284058",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Fire38 (@ZonitoVFX)",
+        "id": "rbxassetid://16860307403",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Fire39 (@ZonitoVFX)",
+        "id": "rbxassetid://16860347817",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Fire4 (@ZonitoVFX)",
+        "id": "rbxassetid://16845044603",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Fire40 (@ZonitoVFX)",
+        "id": "rbxassetid://16860377662",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Fire41 (@ZonitoVFX)",
+        "id": "rbxassetid://16860392125",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Fire42 (@ZonitoVFX)",
+        "id": "rbxassetid://16860398159",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Fire421 (@ZonitoVFX)",
+        "id": "rbxassetid://124441524265159",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Fire43 (@ZonitoVFX)",
+        "id": "rbxassetid://16860402827",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Fire44 (@ZonitoVFX)",
+        "id": "rbxassetid://16860407735",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Fire45 (@ZonitoVFX)",
+        "id": "rbxassetid://16860419961",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Fire46 (@ZonitoVFX)",
+        "id": "rbxassetid://16860424478",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Fire47 (@ZonitoVFX)",
+        "id": "rbxassetid://16860433161",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Fire48 (@ZonitoVFX)",
+        "id": "rbxassetid://16860439923",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Fire49 (@ZonitoVFX)",
+        "id": "rbxassetid://16860449733",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Fire5 (@ZonitoVFX)",
+        "id": "rbxassetid://16845151306",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Fire50 (@ZonitoVFX)",
+        "id": "rbxassetid://16860461660",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Fire51 (@ZonitoVFX)",
+        "id": "rbxassetid://16860466525",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Fire52 (@ZonitoVFX)",
+        "id": "rbxassetid://16860471393",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Fire53 (@ZonitoVFX)",
+        "id": "rbxassetid://16860479669",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Fire54 (@ZonitoVFX)",
+        "id": "rbxassetid://17006155963",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Fire55 (@_not_mystery_man_)",
+        "id": "rbxassetid://17062535921",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Fire56 (@ZonitoVFX)",
+        "id": "rbxassetid://106765415517925",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Fire561 (@ZonitoVFX)",
+        "id": "rbxassetid://118603149892113",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Fire6 (@ZonitoVFX)",
+        "id": "rbxassetid://16845227778",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Fire621 (@ZonitoVFX)",
+        "id": "rbxassetid://119237559373889",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Fire7 (@ZonitoVFX)",
+        "id": "rbxassetid://16845320132",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Fire728 (@ZonitoVFX)",
+        "id": "rbxassetid://94575713790678",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Fire8 (@ZonitoVFX)",
+        "id": "rbxassetid://16845391847",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Fire84 (@ZonitoVFX)",
+        "id": "rbxassetid://81072265920270",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Fire9 (@ZonitoVFX)",
+        "id": "rbxassetid://16845480590",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Fire92 (@ZonitoVFX)",
+        "id": "rbxassetid://103129057324577",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Fireball Right (@ZonitoVFX)",
+        "id": "rbxassetid://11362249226",
+        "flipbookLayout": "2x2"
+      },
+      {
+        "name": "Flame Burst (@ZonitoVFX)",
+        "id": "rbxassetid://11852978685",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Flame Circle Pop (@ZonitoVFX)",
+        "id": "rbxassetid://109920824813240",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Flame Shape (@ZonitoVFX)",
+        "id": "rbxassetid://15398180787",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Flame shape v1 (@ZonitoVFX)",
+        "id": "rbxassetid://138505224062756",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Flame shape v2 (@ZonitoVFX)",
+        "id": "rbxassetid://85887269202700",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Flame shape v3 (@ZonitoVFX)",
+        "id": "rbxassetid://105392517998514",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Flame shape v4 (@ZonitoVFX)",
+        "id": "rbxassetid://94214502990142",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Flame shape v5 (@ZonitoVFX)",
+        "id": "rbxassetid://71192351876310",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Flame shape v6 (@ZonitoVFX)",
+        "id": "rbxassetid://127856686726779",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Flame shape v7 (@ZonitoVFX)",
+        "id": "rbxassetid://131823592579327",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Flame shape v8 (@ZonitoVFX)",
+        "id": "rbxassetid://136579568997492",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Glass flame (@ZonitoVFX)",
+        "id": "rbxassetid://72755734598897",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Glass outline wisp (@ZonitoVFX)",
+        "id": "rbxassetid://71784980829751",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Glowing Jagged Stylized Flame (@ZonitoVFX)",
+        "id": "rbxassetid://125804937717119",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Glowing sharp flame (@ZonitoVFX)",
+        "id": "rbxassetid://138454022090507",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Gradient Pink Fire (@ZonitoVFX)",
+        "id": "rbxassetid://14560297845",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Grey Fire (@ZonitoVFX)",
+        "id": "rbxassetid://15810777518",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Grey Fire Loop (@ZonitoVFX)",
+        "id": "rbxassetid://13052525496",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Greyscale Flame Burst (@ZonitoVFX)",
+        "id": "rbxassetid://15433989948",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Greyscaled Cursed Energy (@ZonitoVFX)",
+        "id": "rbxassetid://70989844984628",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Heat (@ZonitoVFX)",
+        "id": "rbxassetid://11388840312",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Heavily stylized flame (@ZonitoVFX)",
+        "id": "rbxassetid://72233637152559",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Inverted outline flame (@ZonitoVFX)",
+        "id": "rbxassetid://82348940757310",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "LE Fire (@ZonitoVFX)",
+        "id": "rbxassetid://13209151224",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Long Flame (@ZonitoVFX)",
+        "id": "rbxassetid://10768424377",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Low Fire (@ZonitoVFX)",
+        "id": "rbxassetid://121001088865254",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Low Res Burst (@ZonitoVFX)",
+        "id": "rbxassetid://13486412595",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Low Res Chromatic Fire (@ZonitoVFX)",
+        "id": "rbxassetid://70604202165202",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Low Res Fire Bird (@ZonitoVFX)",
+        "id": "rbxassetid://14475651883",
+        "flipbookLayout": "2x2"
+      },
+      {
+        "name": "Noisy flame texture upwards (@ZonitoVFX)",
+        "id": "rbxassetid://100581588365820",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Orange flame (@ZonitoVFX)",
+        "id": "rbxassetid://86179193620071",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Orange Flame 2 (@ZonitoVFX)",
+        "id": "rbxassetid://11362338440",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Orange flame circle (@ZonitoVFX)",
+        "id": "rbxassetid://101138882491160",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Pink Flame (@ZonitoVFX)",
+        "id": "rbxassetid://14568623802",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Pixelated Fire (@ZonitoVFX)",
+        "id": "rbxassetid://115177254017876",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Realistic Fire 1 (@ZonitoVFX)",
+        "id": "rbxassetid://12362839523"
+      },
+      {
+        "name": "Realistic Fire 10 (@ZonitoVFX)",
+        "id": "rbxassetid://12362840990"
+      },
+      {
+        "name": "Realistic Fire 11 (@ZonitoVFX)",
+        "id": "rbxassetid://12362840572"
+      },
+      {
+        "name": "Realistic Fire 12 (@ZonitoVFX)",
+        "id": "rbxassetid://12362840364"
+      },
+      {
+        "name": "Realistic Fire 13 (@ZonitoVFX)",
+        "id": "rbxassetid://12362841191"
+      },
+      {
+        "name": "Realistic Fire 14 (@ZonitoVFX)",
+        "id": "rbxassetid://12362840124"
+      },
+      {
+        "name": "Realistic Fire 15 (@ZonitoVFX)",
+        "id": "rbxassetid://12362842264"
+      },
+      {
+        "name": "Realistic Fire 16 (@ZonitoVFX)",
+        "id": "rbxassetid://12362835195"
+      },
+      {
+        "name": "Realistic Fire 17 (@ZonitoVFX)",
+        "id": "rbxassetid://12362838237"
+      },
+      {
+        "name": "Realistic Fire 18 (@ZonitoVFX)",
+        "id": "rbxassetid://12362838671"
+      },
+      {
+        "name": "Realistic Fire 19 (@ZonitoVFX)",
+        "id": "rbxassetid://12362838501"
+      },
+      {
+        "name": "Realistic Fire 2 (@ZonitoVFX)",
+        "id": "rbxassetid://12362839364"
+      },
+      {
+        "name": "Realistic Fire 20 (@ZonitoVFX)",
+        "id": "rbxassetid://12362838862"
+      },
+      {
+        "name": "Realistic Fire 21 (@ZonitoVFX)",
+        "id": "rbxassetid://12362834417"
+      },
+      {
+        "name": "Realistic Fire 22 (@ZonitoVFX)",
+        "id": "rbxassetid://12362841422"
+      },
+      {
+        "name": "Realistic Fire 23 (@ZonitoVFX)",
+        "id": "rbxassetid://12362842062"
+      },
+      {
+        "name": "Realistic Fire 24 (@ZonitoVFX)",
+        "id": "rbxassetid://12362835065"
+      },
+      {
+        "name": "Realistic Fire 25 (@ZonitoVFX)",
+        "id": "rbxassetid://12362834594"
+      },
+      {
+        "name": "Realistic Fire 26 (@ZonitoVFX)",
+        "id": "rbxassetid://12362839035"
+      },
+      {
+        "name": "Realistic Fire 27 (@ZonitoVFX)",
+        "id": "rbxassetid://12362839775"
+      },
+      {
+        "name": "Realistic Fire 28 (@ZonitoVFX)",
+        "id": "rbxassetid://12362835383"
+      },
+      {
+        "name": "Realistic Fire 29 (@ZonitoVFX)",
+        "id": "rbxassetid://12362835787"
+      },
+      {
+        "name": "Realistic Fire 3 (@ZonitoVFX)",
+        "id": "rbxassetid://12362839182"
+      },
+      {
+        "name": "Realistic Fire 30 (@ZonitoVFX)",
+        "id": "rbxassetid://12362835593"
+      },
+      {
+        "name": "Realistic Fire 31 (@ZonitoVFX)",
+        "id": "rbxassetid://12362837648"
+      },
+      {
+        "name": "Realistic Fire 32 (@ZonitoVFX)",
+        "id": "rbxassetid://1038411245"
+      },
+      {
+        "name": "Realistic Fire 33 (@ZonitoVFX)",
+        "id": "rbxassetid://12362834814"
+      },
+      {
+        "name": "Realistic Fire 34 (@ZonitoVFX)",
+        "id": "rbxassetid://7948795210"
+      },
+      {
+        "name": "Realistic Fire 35 (@ZonitoVFX)",
+        "id": "rbxassetid://7948793250"
+      },
+      {
+        "name": "Realistic Fire 36 (@ZonitoVFX)",
+        "id": "rbxassetid://12362834922"
+      },
+      {
+        "name": "Realistic Fire 37 (@ZonitoVFX)",
+        "id": "rbxassetid://12362841635"
+      },
+      {
+        "name": "Realistic Fire 38 (@ZonitoVFX)",
+        "id": "rbxassetid://7948792468"
+      },
+      {
+        "name": "Realistic Fire 39 (@ZonitoVFX)",
+        "id": "rbxassetid://7948830830"
+      },
+      {
+        "name": "Realistic Fire 4 (@ZonitoVFX)",
+        "id": "rbxassetid://12362836640"
+      },
+      {
+        "name": "Realistic Fire 40 (@ZonitoVFX)",
+        "id": "rbxassetid://7948796697"
+      },
+      {
+        "name": "Realistic Fire 41 (@ZonitoVFX)",
+        "id": "rbxassetid://7948825861"
+      },
+      {
+        "name": "Realistic Fire 42 (@ZonitoVFX)",
+        "id": "rbxassetid://12362837503"
+      },
+      {
+        "name": "Realistic Fire 43 (@ZonitoVFX)",
+        "id": "rbxassetid://12362837788"
+      },
+      {
+        "name": "Realistic Fire 44 (@ZonitoVFX)",
+        "id": "rbxassetid://12362837291"
+      },
+      {
+        "name": "Realistic Fire 45 (@ZonitoVFX)",
+        "id": "rbxassetid://12362866404"
+      },
+      {
+        "name": "Realistic Fire 46 (@ZonitoVFX)",
+        "id": "rbxassetid://12362837968"
+      },
+      {
+        "name": "Realistic Fire 47 (@ZonitoVFX)",
+        "id": "rbxassetid://12362835941"
+      },
+      {
+        "name": "Realistic Fire 48 (@ZonitoVFX)",
+        "id": "rbxassetid://12362841822"
+      },
+      {
+        "name": "Realistic Fire 5 (@ZonitoVFX)",
+        "id": "rbxassetid://12362837053"
+      },
+      {
+        "name": "Realistic Fire 6 (@ZonitoVFX)",
+        "id": "rbxassetid://12362836863"
+      },
+      {
+        "name": "Realistic Fire 7 (@ZonitoVFX)",
+        "id": "rbxassetid://12362836198"
+      },
+      {
+        "name": "Realistic Fire 8 (@ZonitoVFX)",
+        "id": "rbxassetid://12362840801"
+      },
+      {
+        "name": "Realistic Fire 9 (@ZonitoVFX)",
+        "id": "rbxassetid://12362836481"
+      },
+      {
+        "name": "Realistic Fire Kit (@ZonitoVFX)",
+        "id": "rbxassetid://18369727963",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Realistic Flame Candle (@ZonitoVFX)",
+        "id": "rbxassetid://17703378809",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Realistic flame dissolve (@ZonitoVFX)",
+        "id": "rbxassetid://135579750139927",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Realistic Glowing Flame (@ZonitoVFX)",
+        "id": "rbxassetid://11964380207",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Right flame (@ZonitoVFX)",
+        "id": "rbxassetid://107232318503457",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Shadowed Flame (@ZonitoVFX)",
+        "id": "rbxassetid://13261053113",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Short Burst (@ZonitoVFX)",
+        "id": "rbxassetid://10546157992",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Simple Black Stylized Flame (@ZonitoVFX)",
+        "id": "rbxassetid://136488132756972",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Simple Brush Fire (@ZonitoVFX)",
+        "id": "rbxassetid://128704967293590",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Simple Flame (@ZonitoVFX)",
+        "id": "rbxassetid://124129133609650"
+      },
+      {
+        "name": "Simple Flame Disperse (@ZonitoVFX)",
+        "id": "rbxassetid://96908061195552",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Simple Glowing Flame Disperse (@ZonitoVFX)",
+        "id": "rbxassetid://88371933114448",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Simple Stylized Flame (@ZonitoVFX)",
+        "id": "rbxassetid://102970167758724",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Sketched Flame 2 (@ZonitoVFX)",
+        "id": "rbxassetid://70371037304563",
+        "flipbookLayout": "2x2"
+      },
+      {
+        "name": "Stylized Flame Burst (@ZonitoVFX)",
+        "id": "rbxassetid://16924803990",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Stylized Flame Fading (@ZonitoVFX)",
+        "id": "rbxassetid://136111736121725",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Stylized Flame Flickering4x4 (@ZonitoVFX)",
+        "id": "rbxassetid://138419037247220",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Stylized Glowing Flame Flickering (@ZonitoVFX)",
+        "id": "rbxassetid://79114375497368",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Topleft Burst (@ZonitoVFX)",
+        "id": "rbxassetid://11846119288",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Topright flame (@ZonitoVFX)",
+        "id": "rbxassetid://85383377813186",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Tri-Fire (@ZonitoVFX)",
+        "id": "rbxassetid://18227138407",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Uneven Fire 2 (@ZonitoVFX)",
+        "id": "rbxassetid://12800353201",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Unique Abstract Fire Explosion (@ZonitoVFX)",
+        "id": "rbxassetid://90281990645863",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Unique Dark Fire Explosion (@ZonitoVFX)",
+        "id": "rbxassetid://134891334210388",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Unique Dark Glowing Fire Explosion (@ZonitoVFX)",
+        "id": "rbxassetid://78802745294135",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Unique Fire Explosion (@ZonitoVFX)",
+        "id": "rbxassetid://86644934246125",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Unique Glowing Fire Disperse (@ZonitoVFX)",
+        "id": "rbxassetid://133976235134932",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Unique Light Fire Explosion (@ZonitoVFX)",
+        "id": "rbxassetid://101214951207162",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Unique Shaded Fire Explosion (@ZonitoVFX)",
+        "id": "rbxassetid://119515356396363",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Unmatching Fire (@ZonitoVFX)",
+        "id": "rbxassetid://87158052323401",
+        "flipbookLayout": "2x2"
+      },
+      {
+        "name": "Upwards flame pillar (@ZonitoVFX)",
+        "id": "rbxassetid://70418763522849",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Wavey Flame (@ZonitoVFX)",
+        "id": "rbxassetid://125034345672466",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Wide flame (@ZonitoVFX)",
+        "id": "rbxassetid://99210306068588",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Wide flame 2 (@ZonitoVFX)",
+        "id": "rbxassetid://125209769742662",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Wide Flame Shard (@ZonitoVFX)",
+        "id": "rbxassetid://109612779616996",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Wispy Flame Fade (@ZonitoVFX)",
+        "id": "rbxassetid://120006456413419",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Wispy Stylized Fire (@ZonitoVFX)",
+        "id": "rbxassetid://93516560780964",
+        "flipbookLayout": "2x2"
+      }
+    ]
+  }
+]

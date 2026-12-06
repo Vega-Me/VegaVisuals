@@ -1,0 +1,3394 @@
+[
+  {
+    "name": "Circles",
+    "content": [
+      {
+        "name": "2 layers thick ring (@ZonitoVFX)",
+        "id": "rbxassetid://15268066299"
+      },
+      {
+        "name": "2 layers thick ring 2 (@ZonitoVFX)",
+        "id": "rbxassetid://12363802624"
+      },
+      {
+        "name": "360 saw-like shape (@ZonitoVFX)",
+        "id": "rbxassetid://12362689688"
+      },
+      {
+        "name": "3D Circle (@ZonitoVFX)",
+        "id": "rbxassetid://14635196973",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "3D Circle 1 (@ZonitoVFX)",
+        "id": "rbxassetid://12363685885"
+      },
+      {
+        "name": "3D Circle 10 (@ZonitoVFX)",
+        "id": "rbxassetid://12363686772"
+      },
+      {
+        "name": "3D Circle 11 (@ZonitoVFX)",
+        "id": "rbxassetid://12363688157"
+      },
+      {
+        "name": "3D Circle 12 (@ZonitoVFX)",
+        "id": "rbxassetid://12363687873"
+      },
+      {
+        "name": "3D Circle 13 (@ZonitoVFX)",
+        "id": "rbxassetid://12363688439"
+      },
+      {
+        "name": "3D Circle 14 (@ZonitoVFX)",
+        "id": "rbxassetid://12363687590"
+      },
+      {
+        "name": "3D Circle 15 (@ZonitoVFX)",
+        "id": "rbxassetid://12363688664"
+      },
+      {
+        "name": "3D Circle 16 (@ZonitoVFX)",
+        "id": "rbxassetid://14346169397"
+      },
+      {
+        "name": "3D Circle 17 (@ZonitoVFX)",
+        "id": "rbxassetid://12363685144"
+      },
+      {
+        "name": "3D Circle 18 (@ZonitoVFX)",
+        "id": "rbxassetid://12363678832"
+      },
+      {
+        "name": "3D Circle 19 (@ZonitoVFX)",
+        "id": "rbxassetid://12363679659"
+      },
+      {
+        "name": "3D Circle 2 (@ZonitoVFX)",
+        "id": "rbxassetid://76217104129357"
+      },
+      {
+        "name": "3D Circle 2 (@ZonitoVFX) 2",
+        "id": "rbxassetid://12363685374"
+      },
+      {
+        "name": "3D Circle 20 (@ZonitoVFX)",
+        "id": "rbxassetid://12363684869"
+      },
+      {
+        "name": "3D Circle 21 (@ZonitoVFX)",
+        "id": "rbxassetid://15268124753"
+      },
+      {
+        "name": "3D Circle 22 (@ZonitoVFX)",
+        "id": "rbxassetid://12363681845"
+      },
+      {
+        "name": "3D Circle 23 (@ZonitoVFX)",
+        "id": "rbxassetid://12363679898"
+      },
+      {
+        "name": "3D Circle 24 (@ZonitoVFX)",
+        "id": "rbxassetid://12363672492"
+      },
+      {
+        "name": "3D Circle 25 (@ZonitoVFX)",
+        "id": "rbxassetid://12363681380"
+      },
+      {
+        "name": "3D Circle 26 (@ZonitoVFX)",
+        "id": "rbxassetid://12363679133"
+      },
+      {
+        "name": "3D Circle 27 (@ZonitoVFX)",
+        "id": "rbxassetid://11037487484"
+      },
+      {
+        "name": "3D Circle 28 (@ZonitoVFX)",
+        "id": "rbxassetid://12363676321"
+      },
+      {
+        "name": "3D Circle 29 (@ZonitoVFX)",
+        "id": "rbxassetid://11037481783"
+      },
+      {
+        "name": "3D Circle 3 (@ZonitoVFX)",
+        "id": "rbxassetid://12363684539"
+      },
+      {
+        "name": "3D Circle 30 (@ZonitoVFX)",
+        "id": "rbxassetid://12363678136"
+      },
+      {
+        "name": "3D Circle 31 (@ZonitoVFX)",
+        "id": "rbxassetid://12363677118"
+      },
+      {
+        "name": "3D Circle 32 (@ZonitoVFX)",
+        "id": "rbxassetid://11037489528"
+      },
+      {
+        "name": "3D Circle 33 (@ZonitoVFX)",
+        "id": "rbxassetid://11037488923"
+      },
+      {
+        "name": "3D Circle 34 (@ZonitoVFX)",
+        "id": "rbxassetid://11037483939"
+      },
+      {
+        "name": "3D Circle 35 (@ZonitoVFX)",
+        "id": "rbxassetid://12363687172"
+      },
+      {
+        "name": "3D Circle 36 (@ZonitoVFX)",
+        "id": "rbxassetid://11037486909"
+      },
+      {
+        "name": "3D Circle 37 (@ZonitoVFX)",
+        "id": "rbxassetid://12363686539"
+      },
+      {
+        "name": "3D Circle 38 (@ZonitoVFX)",
+        "id": "rbxassetid://12363687379"
+      },
+      {
+        "name": "3D Circle 39 (@ZonitoVFX)",
+        "id": "rbxassetid://12363686995"
+      },
+      {
+        "name": "3D Circle 4 (@ZonitoVFX)",
+        "id": "rbxassetid://12363682661"
+      },
+      {
+        "name": "3D Circle 40 (@ZonitoVFX)",
+        "id": "rbxassetid://12363678475"
+      },
+      {
+        "name": "3D Circle 41 (@ZonitoVFX)",
+        "id": "rbxassetid://11037779830"
+      },
+      {
+        "name": "3D Circle 42 (@ZonitoVFX)",
+        "id": "rbxassetid://11037488197"
+      },
+      {
+        "name": "3D Circle 43 (@ZonitoVFX)",
+        "id": "rbxassetid://11037482493"
+      },
+      {
+        "name": "3D Circle 44 (@ZonitoVFX)",
+        "id": "rbxassetid://12363672748"
+      },
+      {
+        "name": "3D Circle 45 (@ZonitoVFX)",
+        "id": "rbxassetid://12363680549"
+      },
+      {
+        "name": "3D Circle 46 (@ZonitoVFX)",
+        "id": "rbxassetid://12363677375"
+      },
+      {
+        "name": "3D Circle 47 (@ZonitoVFX)",
+        "id": "rbxassetid://249902641"
+      },
+      {
+        "name": "3D Circle 48 (@ZonitoVFX)",
+        "id": "rbxassetid://11037483230"
+      },
+      {
+        "name": "3D Circle 49 (@ZonitoVFX)",
+        "id": "rbxassetid://101872876976948"
+      },
+      {
+        "name": "3D Circle 5 (@ZonitoVFX)",
+        "id": "rbxassetid://12363682400"
+      },
+      {
+        "name": "3D Circle 50 (@ZonitoVFX)",
+        "id": "rbxassetid://12363681102"
+      },
+      {
+        "name": "3D Circle 51 (@ZonitoVFX)",
+        "id": "rbxassetid://12363679401"
+      },
+      {
+        "name": "3D Circle 52 (@ZonitoVFX)",
+        "id": "rbxassetid://8537242632"
+      },
+      {
+        "name": "3D Circle 53 (@ZonitoVFX)",
+        "id": "rbxassetid://12363681595"
+      },
+      {
+        "name": "3D Circle 54 (@ZonitoVFX)",
+        "id": "rbxassetid://11037485668"
+      },
+      {
+        "name": "3D Circle 55 (@ZonitoVFX)",
+        "id": "rbxassetid://12363677618"
+      },
+      {
+        "name": "3D Circle 56 (@ZonitoVFX)",
+        "id": "rbxassetid://12363682132"
+      },
+      {
+        "name": "3D Circle 57 (@ZonitoVFX)",
+        "id": "rbxassetid://12363680162"
+      },
+      {
+        "name": "3D Circle 6 (@ZonitoVFX)",
+        "id": "rbxassetid://12363686336"
+      },
+      {
+        "name": "3D Circle 7 (@ZonitoVFX)",
+        "id": "rbxassetid://12363685624"
+      },
+      {
+        "name": "3D Circle 8 (@ZonitoVFX)",
+        "id": "rbxassetid://12363686103"
+      },
+      {
+        "name": "3D Circle 9 (@ZonitoVFX)",
+        "id": "rbxassetid://12363680718"
+      },
+      {
+        "name": "3D Circle Impact (@ZonitoVFX)",
+        "id": "rbxassetid://18406755478",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "3D Circle2 (@ZonitoVFX)",
+        "id": "rbxassetid://17837865472"
+      },
+      {
+        "name": "3D Holograph (@ZonitoVFX)",
+        "id": "rbxassetid://102222743448425"
+      },
+      {
+        "name": "3D Orb Left Overlay (@ZonitoVFX)",
+        "id": "rbxassetid://16651298188",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "3D Orb Overlay (@ZonitoVFX)",
+        "id": "rbxassetid://18612948412",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "3D Orb Overlay Downward (@ZonitoVFX)",
+        "id": "rbxassetid://14039691837",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "3D Orb Overlay Grey (@ZonitoVFX)",
+        "id": "rbxassetid://12800351571",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "3D Orb Overlay Middle (@ZonitoVFX)",
+        "id": "rbxassetid://15083750522",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "3D Orb Overlay Rounded (@ZonitoVFX)",
+        "id": "rbxassetid://14526168571",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "3D Orb Wrapping (@ZonitoVFX)",
+        "id": "rbxassetid://14451121834",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "3D Rounded Orb Overlay (@ZonitoVFX)",
+        "id": "rbxassetid://14645775583",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "3D Stylized Orb (@ZonitoVFX)",
+        "id": "rbxassetid://114129466322789",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "3D Stylized Overlay (@ZonitoVFX)",
+        "id": "rbxassetid://99478975615194",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "3D Sun Overlay (@ZonitoVFX)",
+        "id": "rbxassetid://16511930894",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "3D Triangle Circle (@ZonitoVFX)",
+        "id": "rbxassetid://13280229340"
+      },
+      {
+        "name": "Absorbing Circle Thin (@ZonitoVFX)",
+        "id": "rbxassetid://14057339637",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Abstract Ball 1 8x8 (@ZonitoVFX)",
+        "id": "rbxassetid://93672135106767",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "abstract ball 2 8x8 (@ZonitoVFX)",
+        "id": "rbxassetid://111828767708751",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "abstract ball 3 4x4 (@ZonitoVFX)",
+        "id": "rbxassetid://130021752582567",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Abstract ball 4 4x4 (@ZonitoVFX)",
+        "id": "rbxassetid://108368628105085",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Abstract Circle (@ZonitoVFX)",
+        "id": "rbxassetid://14197229649"
+      },
+      {
+        "name": "Acidic Circle (@ZonitoVFX)",
+        "id": "rbxassetid://12362774632"
+      },
+      {
+        "name": "Alarm (@ZonitoVFX)",
+        "id": "rbxassetid://123314899160423"
+      },
+      {
+        "name": "Alchemy Circle (@ZonitoVFX)",
+        "id": "rbxassetid://11902406031"
+      },
+      {
+        "name": "ancient symbols (@ZonitoVFX)",
+        "id": "rbxassetid://12403126506"
+      },
+      {
+        "name": "Ankh Circle (@ZonitoVFX)",
+        "id": "rbxassetid://16511732405"
+      },
+      {
+        "name": "arrows facing opposite ways (@ZonitoVFX)",
+        "id": "rbxassetid://8158186627"
+      },
+      {
+        "name": "Asmoday (@ZonitoVFX)",
+        "id": "rbxassetid://14191651608"
+      },
+      {
+        "name": "Astaroth (@ZonitoVFX)",
+        "id": "rbxassetid://7216854028"
+      },
+      {
+        "name": "atomic model (@ZonitoVFX)",
+        "id": "rbxassetid://147741899"
+      },
+      {
+        "name": "Basic Magic Circle (@ZonitoVFX)",
+        "id": "rbxassetid://16446611978"
+      },
+      {
+        "name": "ben 10 watch (@ZonitoVFX)",
+        "id": "rbxassetid://12364091012"
+      },
+      {
+        "name": "big ring (@ZonitoVFX)",
+        "id": "rbxassetid://95193033436930"
+      },
+      {
+        "name": "Black Alchemy Circle (@ZonitoVFX)",
+        "id": "rbxassetid://511898588"
+      },
+      {
+        "name": "Black Circle (@ZonitoVFX)",
+        "id": "rbxassetid://11902281087"
+      },
+      {
+        "name": "Black Eye Circle (@ZonitoVFX)",
+        "id": "rbxassetid://11902581685"
+      },
+      {
+        "name": "Black Jagged Swirl Circle (@ZonitoVFX)",
+        "id": "rbxassetid://11902557897"
+      },
+      {
+        "name": "Black Layered Circle (@ZonitoVFX)",
+        "id": "rbxassetid://11902630396"
+      },
+      {
+        "name": "Black Layered Swirl (@ZonitoVFX)",
+        "id": "rbxassetid://11902304637"
+      },
+      {
+        "name": "Black n white layered ripple (@ZonitoVFX)",
+        "id": "rbxassetid://13794002023",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Black n White Ripple (@ZonitoVFX)",
+        "id": "rbxassetid://14476165199",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Black Pointed Ring (@ZonitoVFX)",
+        "id": "rbxassetid://12403135098"
+      },
+      {
+        "name": "Black semicircle (@ZonitoVFX)",
+        "id": "rbxassetid://2384354542"
+      },
+      {
+        "name": "Black Star Circle (@ZonitoVFX)",
+        "id": "rbxassetid://11902285919"
+      },
+      {
+        "name": "Black Star Circle 2 (@ZonitoVFX)",
+        "id": "rbxassetid://11902398938"
+      },
+      {
+        "name": "Black Swirled Thin Circle (@ZonitoVFX)",
+        "id": "rbxassetid://11902212788"
+      },
+      {
+        "name": "Black Triangle Circle (@ZonitoVFX)",
+        "id": "rbxassetid://114241902234463"
+      },
+      {
+        "name": "BlastWave3 (@ZonitoVFX)",
+        "id": "rbxassetid://74871965670304"
+      },
+      {
+        "name": "Blazing Fire Sun (@ZonitoVFX)",
+        "id": "rbxassetid://95698001603661"
+      },
+      {
+        "name": "blurred fan shaped circle (@ZonitoVFX)",
+        "id": "rbxassetid://12363671210"
+      },
+      {
+        "name": "blurred ring (@ZonitoVFX)",
+        "id": "rbxassetid://15611941586"
+      },
+      {
+        "name": "Blurred shaped circle (@ZonitoVFX)",
+        "id": "rbxassetid://12363694287"
+      },
+      {
+        "name": "Blurred Text Circle (@ZonitoVFX)",
+        "id": "rbxassetid://17630394991"
+      },
+      {
+        "name": "Blurry Black Hole (@ZonitoVFX)",
+        "id": "rbxassetid://107972524433656"
+      },
+      {
+        "name": "Blurry Warped Circle Flip 8x8 (@ZonitoVFX)",
+        "id": "rbxassetid://90550164645374",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Breaking Mirror SW (@ZonitoVFX)",
+        "id": "rbxassetid://16940454301",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Bright Magic Circle (@ZonitoVFX)",
+        "id": "rbxassetid://14197236586"
+      },
+      {
+        "name": "Bubbles Optical Illusion 4x4 (@ZonitoVFX)",
+        "id": "rbxassetid://76488007713121",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Chromatic (@ZonitoVFX)",
+        "id": "rbxassetid://14221278722"
+      },
+      {
+        "name": "Chromatic Circle 23 (@ZonitoVFX)",
+        "id": "rbxassetid://77869930049791",
+        "flipbookLayout": "2x2"
+      },
+      {
+        "name": "Chromatic Fading Circle (@ZonitoVFX)",
+        "id": "rbxassetid://18254173589",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Chunky ring split like a septagon (@ZonitoVFX)",
+        "id": "rbxassetid://12362739010"
+      },
+      {
+        "name": "circle (@ZonitoVFX)",
+        "id": "rbxassetid://14017129441"
+      },
+      {
+        "name": "Circle Crescent Extrusion Spinning 4x4 (@ZonitoVFX)",
+        "id": "rbxassetid://120987993629270",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Circle Equalizer 4x4 (@ZonitoVFX)",
+        "id": "rbxassetid://103383600871889",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Circle fading outwards (@ZonitoVFX)",
+        "id": "rbxassetid://12363692657"
+      },
+      {
+        "name": "circle filled by spikes (@ZonitoVFX)",
+        "id": "rbxassetid://12363689680"
+      },
+      {
+        "name": "Circle outlines (@ZonitoVFX)",
+        "id": "rbxassetid://93664782251648",
+        "flipbookLayout": "2x2"
+      },
+      {
+        "name": "circle separating 4 sides (@ZonitoVFX)",
+        "id": "rbxassetid://12547686379"
+      },
+      {
+        "name": "Circle shaped specs (@ZonitoVFX)",
+        "id": "rbxassetid://109230620745070",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Circle split in 10 segments (@ZonitoVFX)",
+        "id": "rbxassetid://12362750379"
+      },
+      {
+        "name": "circle split in 6 triangles (@ZonitoVFX)",
+        "id": "rbxassetid://12363688822"
+      },
+      {
+        "name": "Circle Star 33 (@ZonitoVFX)",
+        "id": "rbxassetid://12364217419"
+      },
+      {
+        "name": "circle with a chunky outline (@ZonitoVFX)",
+        "id": "rbxassetid://13273851652"
+      },
+      {
+        "name": "circle with a chunky outline 2 (@ZonitoVFX)",
+        "id": "rbxassetid://94562809294046"
+      },
+      {
+        "name": "circle with a curve on top (@ZonitoVFX)",
+        "id": "rbxassetid://12547888947"
+      },
+      {
+        "name": "circle with a star on inside (@ZonitoVFX)",
+        "id": "rbxassetid://12363776113"
+      },
+      {
+        "name": "Circle with fading Fan (@ZonitoVFX)",
+        "id": "rbxassetid://12363694579"
+      },
+      {
+        "name": "circle with fading inside (@ZonitoVFX)",
+        "id": "rbxassetid://14191271598"
+      },
+      {
+        "name": "Circle with striped other half (@ZonitoVFX)",
+        "id": "rbxassetid://12364098969"
+      },
+      {
+        "name": "circle with the top left side fading (@ZonitoVFX)",
+        "id": "rbxassetid://15814661677"
+      },
+      {
+        "name": "circle with top side missing (@ZonitoVFX)",
+        "id": "rbxassetid://12547955968"
+      },
+      {
+        "name": "circle01 (@ZonitoVFX)",
+        "id": "rbxassetid://83161739153152"
+      },
+      {
+        "name": "Circle1 (@ZonitoVFX)",
+        "id": "rbxassetid://16877832428",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Circle10 (@ZonitoVFX)",
+        "id": "rbxassetid://16877901430",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Circle105 (@ZonitoVFX)",
+        "id": "rbxassetid://14197207222"
+      },
+      {
+        "name": "Circle11 (@ZonitoVFX)",
+        "id": "rbxassetid://16877908249",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Circle12 (@ZonitoVFX)",
+        "id": "rbxassetid://16877946118"
+      },
+      {
+        "name": "Circle13 (@ZonitoVFX)",
+        "id": "rbxassetid://16877947889"
+      },
+      {
+        "name": "Circle14 (@ZonitoVFX)",
+        "id": "rbxassetid://16878069373"
+      },
+      {
+        "name": "Circle15 (@ZonitoVFX)",
+        "id": "rbxassetid://16878071396"
+      },
+      {
+        "name": "circle16 (@ZonitoVFX)",
+        "id": "rbxassetid://126587323574036"
+      },
+      {
+        "name": "Circle16 (@ZonitoVFX)",
+        "id": "rbxassetid://16878073342"
+      },
+      {
+        "name": "Circle17 (@ZonitoVFX)",
+        "id": "rbxassetid://16878076248"
+      },
+      {
+        "name": "Circle18 (@ZonitoVFX)",
+        "id": "rbxassetid://16878077936"
+      },
+      {
+        "name": "circle19 (@ZonitoVFX)",
+        "id": "rbxassetid://75703954756989"
+      },
+      {
+        "name": "Circle2 (@ZonitoVFX)",
+        "id": "rbxassetid://16877839414",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Circle20 (@ZonitoVFX)",
+        "id": "rbxassetid://16878087472"
+      },
+      {
+        "name": "Circle21 (@ZonitoVFX)",
+        "id": "rbxassetid://16878089168"
+      },
+      {
+        "name": "Circle22 (@ZonitoVFX)",
+        "id": "rbxassetid://16878090342"
+      },
+      {
+        "name": "Circle23 (@ZonitoVFX)",
+        "id": "rbxassetid://16878092209"
+      },
+      {
+        "name": "Circle24 (@ZonitoVFX)",
+        "id": "rbxassetid://16878094355"
+      },
+      {
+        "name": "Circle25 (@ZonitoVFX)",
+        "id": "rbxassetid://16878096297"
+      },
+      {
+        "name": "Circle26 (@ZonitoVFX)",
+        "id": "rbxassetid://16878097832"
+      },
+      {
+        "name": "Circle27 (@ZonitoVFX)",
+        "id": "rbxassetid://16878099408"
+      },
+      {
+        "name": "Circle28 (@ZonitoVFX)",
+        "id": "rbxassetid://16878101120"
+      },
+      {
+        "name": "Circle29 (@ZonitoVFX)",
+        "id": "rbxassetid://16878102398"
+      },
+      {
+        "name": "Circle3 (@ZonitoVFX)",
+        "id": "rbxassetid://16877842776",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Circle30 (@ZonitoVFX)",
+        "id": "rbxassetid://16878103833"
+      },
+      {
+        "name": "Circle31 (@ZonitoVFX)",
+        "id": "rbxassetid://16878105517"
+      },
+      {
+        "name": "Circle32 (@ZonitoVFX)",
+        "id": "rbxassetid://16878107410"
+      },
+      {
+        "name": "Circle33 (@ZonitoVFX)",
+        "id": "rbxassetid://16878110263"
+      },
+      {
+        "name": "Circle34 (@ZonitoVFX)",
+        "id": "rbxassetid://16878111949"
+      },
+      {
+        "name": "Circle35 (@ZonitoVFX)",
+        "id": "rbxassetid://16878113428"
+      },
+      {
+        "name": "Circle36 (@ZonitoVFX)",
+        "id": "rbxassetid://16878114843"
+      },
+      {
+        "name": "Circle37 (@ZonitoVFX)",
+        "id": "rbxassetid://16878116050"
+      },
+      {
+        "name": "Circle38 (@ZonitoVFX)",
+        "id": "rbxassetid://16878118333"
+      },
+      {
+        "name": "Circle4 (@ZonitoVFX)",
+        "id": "rbxassetid://16877851515",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Circle40 (@ZonitoVFX)",
+        "id": "rbxassetid://16878121043"
+      },
+      {
+        "name": "Circle41 (@ZonitoVFX)",
+        "id": "rbxassetid://16878122597"
+      },
+      {
+        "name": "Circle42 (@ZonitoVFX)",
+        "id": "rbxassetid://16878124655"
+      },
+      {
+        "name": "Circle43 (@ZonitoVFX)",
+        "id": "rbxassetid://16878126303"
+      },
+      {
+        "name": "Circle44 (@ZonitoVFX)",
+        "id": "rbxassetid://16878127809"
+      },
+      {
+        "name": "Circle45 (@ZonitoVFX)",
+        "id": "rbxassetid://16878129168"
+      },
+      {
+        "name": "Circle46 (@ZonitoVFX)",
+        "id": "rbxassetid://16878130833"
+      },
+      {
+        "name": "Circle47 (@ZonitoVFX)",
+        "id": "rbxassetid://16878132157"
+      },
+      {
+        "name": "Circle48 (@ZonitoVFX)",
+        "id": "rbxassetid://16878134274"
+      },
+      {
+        "name": "Circle49 (@ZonitoVFX)",
+        "id": "rbxassetid://16878135657"
+      },
+      {
+        "name": "Circle5 (@ZonitoVFX)",
+        "id": "rbxassetid://16877853821",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Circle50 (@ZonitoVFX)",
+        "id": "rbxassetid://16878137158"
+      },
+      {
+        "name": "Circle51 (@ZonitoVFX)",
+        "id": "rbxassetid://16878138551"
+      },
+      {
+        "name": "Circle52 (@ZonitoVFX)",
+        "id": "rbxassetid://16878141284"
+      },
+      {
+        "name": "Circle53 (@ZonitoVFX)",
+        "id": "rbxassetid://16878142704"
+      },
+      {
+        "name": "Circle54 (@ZonitoVFX)",
+        "id": "rbxassetid://16878148278"
+      },
+      {
+        "name": "Circle55 (@ZonitoVFX)",
+        "id": "rbxassetid://16878151803"
+      },
+      {
+        "name": "Circle56 (@ZonitoVFX)",
+        "id": "rbxassetid://16878163169"
+      },
+      {
+        "name": "Circle57 (@ZonitoVFX)",
+        "id": "rbxassetid://16878165349"
+      },
+      {
+        "name": "Circle58 (@ZonitoVFX)",
+        "id": "rbxassetid://16878166759"
+      },
+      {
+        "name": "Circle59 (@ZonitoVFX)",
+        "id": "rbxassetid://16878168153"
+      },
+      {
+        "name": "circle6 (@ZonitoVFX)",
+        "id": "rbxassetid://98946613637255"
+      },
+      {
+        "name": "Circle6 (@ZonitoVFX)",
+        "id": "rbxassetid://16877855636",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Circle60 (@ZonitoVFX)",
+        "id": "rbxassetid://16878169825"
+      },
+      {
+        "name": "Circle61 (@ZonitoVFX)",
+        "id": "rbxassetid://16878171762"
+      },
+      {
+        "name": "Circle62 (@ZonitoVFX)",
+        "id": "rbxassetid://16878173343"
+      },
+      {
+        "name": "Circle63 (@ZonitoVFX)",
+        "id": "rbxassetid://16878174995"
+      },
+      {
+        "name": "Circle64 (@ZonitoVFX)",
+        "id": "rbxassetid://16879510067"
+      },
+      {
+        "name": "Circle65 (@ZonitoVFX)",
+        "id": "rbxassetid://16879520982",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Circle66 (@ZonitoVFX)",
+        "id": "rbxassetid://16879522362",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Circle67 (@ZonitoVFX)",
+        "id": "rbxassetid://16879523862",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Circle68 (@ZonitoVFX)",
+        "id": "rbxassetid://16879526707",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Circle69 (@ZonitoVFX)",
+        "id": "rbxassetid://16879534356",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Circle7 (@ZonitoVFX)",
+        "id": "rbxassetid://16877873829",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Circle70 (@ZonitoVFX)",
+        "id": "rbxassetid://16879542075"
+      },
+      {
+        "name": "Circle71 (@ZonitoVFX)",
+        "id": "rbxassetid://16989931959",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Circle72 (@ZonitoVFX)",
+        "id": "rbxassetid://17006200673",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Circle73 (@ZonitoVFX)",
+        "id": "rbxassetid://17006206111",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Circle74 (@ZonitoVFX)",
+        "id": "rbxassetid://17070181152"
+      },
+      {
+        "name": "Circle78 (@ZonitoVFX)",
+        "id": "rbxassetid://99634001621539"
+      },
+      {
+        "name": "Circle79 (@ZonitoVFX)",
+        "id": "rbxassetid://94366814100186"
+      },
+      {
+        "name": "Circle8 (@ZonitoVFX)",
+        "id": "rbxassetid://16877883455",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Circle9 (@ZonitoVFX)",
+        "id": "rbxassetid://16877892005",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "circleFlipbook2 (@ZonitoVFX)",
+        "id": "rbxassetid://126034245450101",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "CirclesFB3 (@ZonitoVFX)",
+        "id": "rbxassetid://90048997597826",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "CirclesFB4 (@ZonitoVFX)",
+        "id": "rbxassetid://124524993547748",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "CirclesFB5 (@ZonitoVFX)",
+        "id": "rbxassetid://131834556810162",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "CirclesFlipbook01 (@ZonitoVFX)",
+        "id": "rbxassetid://140601772804997",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "CirclesFlipbook02 (@ZonitoVFX)",
+        "id": "rbxassetid://78587143742689",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "CirclesFlipBook6 (@ZonitoVFX)",
+        "id": "rbxassetid://132233428079987",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "CircleStatic01 (@ZonitoVFX)",
+        "id": "rbxassetid://89475490695352"
+      },
+      {
+        "name": "CircleStatic02 (@ZonitoVFX)",
+        "id": "rbxassetid://116476218940514"
+      },
+      {
+        "name": "Circular Impact Pop 4x4 (@ZonitoVFX)",
+        "id": "rbxassetid://97256846559452",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Circular Slashes 8x8 (@ZonitoVFX)",
+        "id": "rbxassetid://116532541616463",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "clock (@ZonitoVFX)",
+        "id": "rbxassetid://90466357093624"
+      },
+      {
+        "name": "Clock (@ZonitoVFX)",
+        "id": "rbxassetid://12547741967"
+      },
+      {
+        "name": "Clock Circle 1 (@ZonitoVFX)",
+        "id": "rbxassetid://14197297037"
+      },
+      {
+        "name": "Clock Circle 3 (@ZonitoVFX)",
+        "id": "rbxassetid://85593413197045"
+      },
+      {
+        "name": "Clock Circle 6 (@ZonitoVFX)",
+        "id": "rbxassetid://100505870999306"
+      },
+      {
+        "name": "Clock Corner (@ZonitoVFX)",
+        "id": "rbxassetid://90964239058388"
+      },
+      {
+        "name": "Clock Overlay (@ZonitoVFX)",
+        "id": "rbxassetid://130325127087986"
+      },
+      {
+        "name": "Clock Ring (@ZonitoVFX)",
+        "id": "rbxassetid://99902889120231"
+      },
+      {
+        "name": "Coin Greyscale 4x4 (@ZonitoVFX)",
+        "id": "rbxassetid://95651694133348",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Colored Circle Equalizer 4x4 (@ZonitoVFX)",
+        "id": "rbxassetid://85996593430982",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Colourful Orb (@ZonitoVFX)",
+        "id": "rbxassetid://16512031962",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Connecting circle (@ZonitoVFX)",
+        "id": "rbxassetid://9563810958"
+      },
+      {
+        "name": "cosmic circle (@ZonitoVFX)",
+        "id": "rbxassetid://13899344931"
+      },
+      {
+        "name": "cosmic circle 2 (@ZonitoVFX)",
+        "id": "rbxassetid://122202539980340"
+      },
+      {
+        "name": "Crescent moon (@ZonitoVFX)",
+        "id": "rbxassetid://12364091720"
+      },
+      {
+        "name": "Cricle with fan on inside2 (@ZonitoVFX)",
+        "id": "rbxassetid://12363670226"
+      },
+      {
+        "name": "Cross (@ZonitoVFX)",
+        "id": "rbxassetid://75733984111735"
+      },
+      {
+        "name": "Cross Circle 1 (@ZonitoVFX)",
+        "id": "rbxassetid://12403140363"
+      },
+      {
+        "name": "Cross Circle Spikey (@ZonitoVFX)",
+        "id": "rbxassetid://15268071837"
+      },
+      {
+        "name": "Cross Target (@ZonitoVFX)",
+        "id": "rbxassetid://12402871480"
+      },
+      {
+        "name": "Crossaim (@ZonitoVFX)",
+        "id": "rbxassetid://12402868275"
+      },
+      {
+        "name": "Crossaim2 (@ZonitoVFX)",
+        "id": "rbxassetid://9563592015"
+      },
+      {
+        "name": "crosshair10 (@ZonitoVFX)",
+        "id": "rbxassetid://9563810811"
+      },
+      {
+        "name": "Crosshair3 (@ZonitoVFX)",
+        "id": "rbxassetid://17426559318"
+      },
+      {
+        "name": "Crosshair4 (@ZonitoVFX)",
+        "id": "rbxassetid://12364090278"
+      },
+      {
+        "name": "Crosshair5 (@ZonitoVFX)",
+        "id": "rbxassetid://9563793649"
+      },
+      {
+        "name": "crosshair6 (@ZonitoVFX)",
+        "id": "rbxassetid://9563783938"
+      },
+      {
+        "name": "Crosshair7 (@ZonitoVFX)",
+        "id": "rbxassetid://12364090597"
+      },
+      {
+        "name": "crosshair8 (@ZonitoVFX)",
+        "id": "rbxassetid://9563594300"
+      },
+      {
+        "name": "Crosshair9 (@ZonitoVFX)",
+        "id": "rbxassetid://12690377058"
+      },
+      {
+        "name": "Crystal Circle (@ZonitoVFX)",
+        "id": "rbxassetid://16511298384",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Cube Circle Matrix Shapeshift 8x8 (@ZonitoVFX)",
+        "id": "rbxassetid://91469879009925",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Dark Ripple (@ZonitoVFX)",
+        "id": "rbxassetid://17727455731",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Darkening Energy Circle (@ZonitoVFX)",
+        "id": "rbxassetid://13655845087",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Descriptive Circle (@ZonitoVFX)",
+        "id": "rbxassetid://14191668646"
+      },
+      {
+        "name": "Detailed Abstract Circle Filled (@ZonitoVFX)",
+        "id": "rbxassetid://125462816766133"
+      },
+      {
+        "name": "Detailed Thin Circle Square (@ZonitoVFX)",
+        "id": "rbxassetid://78300633972663"
+      },
+      {
+        "name": "Diagonal Orb 3D (@ZonitoVFX)",
+        "id": "rbxassetid://14483718869",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Diamond Circle Eye (@ZonitoVFX)",
+        "id": "rbxassetid://11902545845"
+      },
+      {
+        "name": "Diamond Shape Circle (@ZonitoVFX)",
+        "id": "rbxassetid://90153176003587"
+      },
+      {
+        "name": "Disconnected Circle (@ZonitoVFX)",
+        "id": "rbxassetid://131954827538984"
+      },
+      {
+        "name": "Dot Circle (@ZonitoVFX)",
+        "id": "rbxassetid://14197223901"
+      },
+      {
+        "name": "Dotted Line Circle (@ZonitoVFX)",
+        "id": "rbxassetid://12403131901"
+      },
+      {
+        "name": "Dotted Line Circle 0 (@ZonitoVFX)",
+        "id": "rbxassetid://12362749008"
+      },
+      {
+        "name": "Dotted Outside (@ZonitoVFX)",
+        "id": "rbxassetid://12403125823"
+      },
+      {
+        "name": "Dotted Square Circle (@ZonitoVFX)",
+        "id": "rbxassetid://12362745817"
+      },
+      {
+        "name": "Double Circle (@ZonitoVFX)",
+        "id": "rbxassetid://128389339609442"
+      },
+      {
+        "name": "Double Star Circle (@ZonitoVFX)",
+        "id": "rbxassetid://14197272066"
+      },
+      {
+        "name": "Dull Circle (@ZonitoVFX)",
+        "id": "rbxassetid://111070876307110"
+      },
+      {
+        "name": "Dull Circle 4 (@ZonitoVFX)",
+        "id": "rbxassetid://14197257578"
+      },
+      {
+        "name": "Dull Pent (@ZonitoVFX)",
+        "id": "rbxassetid://7216854161"
+      },
+      {
+        "name": "Dull Simple Circle (@ZonitoVFX)",
+        "id": "rbxassetid://564847326"
+      },
+      {
+        "name": "Dull Triangular Circle (@ZonitoVFX)",
+        "id": "rbxassetid://16511726823"
+      },
+      {
+        "name": "Earth (@ZonitoVFX)",
+        "id": "rbxassetid://15441239554",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "eclipse (@ZonitoVFX)",
+        "id": "rbxassetid://10423607514"
+      },
+      {
+        "name": "eclipse ring (@ZonitoVFX)",
+        "id": "rbxassetid://7504062906"
+      },
+      {
+        "name": "Edited expansion (@ZonitoVFX)",
+        "id": "rbxassetid://16940431172",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Eight Sided Jagged Focus (@ZonitoVFX)",
+        "id": "rbxassetid://113974948433764"
+      },
+      {
+        "name": "electrified ring (@ZonitoVFX)",
+        "id": "rbxassetid://112496740337235"
+      },
+      {
+        "name": "Empty Circle (@ZonitoVFX)",
+        "id": "rbxassetid://131702476953975"
+      },
+      {
+        "name": "Energy AOE (@ZonitoVFX)",
+        "id": "rbxassetid://139489780275726",
+        "flipbookLayout": "2x2"
+      },
+      {
+        "name": "energy circle (@ZonitoVFX)",
+        "id": "rbxassetid://11037288131"
+      },
+      {
+        "name": "Erica Blur Ball 1 8x8 (@ZonitoVFX)",
+        "id": "rbxassetid://118270327379340",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Erica Wavy Ball 4x4 (@ZonitoVFX)",
+        "id": "rbxassetid://78417794391355",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Exclamation mark (@ZonitoVFX)",
+        "id": "rbxassetid://9563732807"
+      },
+      {
+        "name": "exclamation mark 2 (@ZonitoVFX)",
+        "id": "rbxassetid://6031071050"
+      },
+      {
+        "name": "Expanding Fading Circles (@ZonitoVFX)",
+        "id": "rbxassetid://16511867845",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Expanding Pixely Circle (@ZonitoVFX)",
+        "id": "rbxassetid://13811816636",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Eye Circle 2 (@ZonitoVFX)",
+        "id": "rbxassetid://14191659579"
+      },
+      {
+        "name": "Eye Circle 4 (@ZonitoVFX)",
+        "id": "rbxassetid://90642301292470"
+      },
+      {
+        "name": "Eye Star (@ZonitoVFX)",
+        "id": "rbxassetid://12403135724"
+      },
+      {
+        "name": "Faded circle with intrusions (@ZonitoVFX)",
+        "id": "rbxassetid://88904091359499"
+      },
+      {
+        "name": "Faded Clock Circle (@ZonitoVFX)",
+        "id": "rbxassetid://101423825010627"
+      },
+      {
+        "name": "Faded Detailed Magic Circle 03 (@ZonitoVFX)",
+        "id": "rbxassetid://81400439625843"
+      },
+      {
+        "name": "Faded Detailed Star Circle (@ZonitoVFX)",
+        "id": "rbxassetid://12389950520"
+      },
+      {
+        "name": "Faded Filled Magic Circle (@ZonitoVFX)",
+        "id": "rbxassetid://11902401640"
+      },
+      {
+        "name": "Faded Pointed Diamond Circle 13 (@ZonitoVFX)",
+        "id": "rbxassetid://131289392854639"
+      },
+      {
+        "name": "Fading Alchemy Circle (@ZonitoVFX)",
+        "id": "rbxassetid://18370147332",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Fading Circle (@ZonitoVFX)",
+        "id": "rbxassetid://12362702029"
+      },
+      {
+        "name": "Fading Circles (@ZonitoVFX)",
+        "id": "rbxassetid://15826927544",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Fading magic circle 3 (@ZonitoVFX)",
+        "id": "rbxassetid://18355741830",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "fading ring (@ZonitoVFX)",
+        "id": "rbxassetid://15268040323"
+      },
+      {
+        "name": "fading ring with an assymetrical circle (@ZonitoVFX)",
+        "id": "rbxassetid://12363669592"
+      },
+      {
+        "name": "fan (@ZonitoVFX)",
+        "id": "rbxassetid://10365553921"
+      },
+      {
+        "name": "fan 2 (@ZonitoVFX)",
+        "id": "rbxassetid://16501451316"
+      },
+      {
+        "name": "fan 3 (@ZonitoVFX)",
+        "id": "rbxassetid://14380641979"
+      },
+      {
+        "name": "Fancy Ripple 8x8 (@ZonitoVFX)",
+        "id": "rbxassetid://16503485900",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Fancy Shockwave (@ZonitoVFX)",
+        "id": "rbxassetid://110017652984281",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Fast polar (@ZonitoVFX)",
+        "id": "rbxassetid://11817596219",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Filled circle (@ZonitoVFX)",
+        "id": "rbxassetid://6631155345"
+      },
+      {
+        "name": "Filled Magic Circle 15 (@ZonitoVFX)",
+        "id": "rbxassetid://14197211075"
+      },
+      {
+        "name": "filled spiky circle (@ZonitoVFX)",
+        "id": "rbxassetid://12362669248"
+      },
+      {
+        "name": "Filled Star Circle 2 (@ZonitoVFX)",
+        "id": "rbxassetid://12403114323"
+      },
+      {
+        "name": "Filled Text Circle (@ZonitoVFX)",
+        "id": "rbxassetid://18746917664"
+      },
+      {
+        "name": "Fireball 4x4 (@ZonitoVFX)",
+        "id": "rbxassetid://120139636334130",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "FireBall01 (@ZonitoVFX)",
+        "id": "rbxassetid://120054022820258"
+      },
+      {
+        "name": "FireBall2 (@ZonitoVFX)",
+        "id": "rbxassetid://102778729481679"
+      },
+      {
+        "name": "FireBall3 (@ZonitoVFX)",
+        "id": "rbxassetid://97422803900038"
+      },
+      {
+        "name": "FireBall4 (@ZonitoVFX)",
+        "id": "rbxassetid://74302315879437"
+      },
+      {
+        "name": "FireBall5 (@ZonitoVFX)",
+        "id": "rbxassetid://136853217524728"
+      },
+      {
+        "name": "Five Pointed Star (@ZonitoVFX)",
+        "id": "rbxassetid://12363689305"
+      },
+      {
+        "name": "Fixed Layered Swirl (@ZonitoVFX)",
+        "id": "rbxassetid://121237221445897"
+      },
+      {
+        "name": "Fixed semicircle (@ZonitoVFX)",
+        "id": "rbxassetid://130374570072151"
+      },
+      {
+        "name": "Focus Circle (@ZonitoVFX)",
+        "id": "rbxassetid://12389949860"
+      },
+      {
+        "name": "Focus Circle 3 (@ZonitoVFX)",
+        "id": "rbxassetid://12362780784"
+      },
+      {
+        "name": "Focus Circle 9 (@ZonitoVFX)",
+        "id": "rbxassetid://100887971756500"
+      },
+      {
+        "name": "Fog Smoke Circle (@ZonitoVFX)",
+        "id": "rbxassetid://12656890572",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Foggy Circle Overlay (@ZonitoVFX)",
+        "id": "rbxassetid://81276431283103",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Four Pointed Alchemy (@ZonitoVFX)",
+        "id": "rbxassetid://11902327902"
+      },
+      {
+        "name": "Four Sided Simple Focus (@ZonitoVFX)",
+        "id": "rbxassetid://140248623110087"
+      },
+      {
+        "name": "Four Sided Target (@ZonitoVFX)",
+        "id": "rbxassetid://12362776008"
+      },
+      {
+        "name": "Galaxy Shockwave (@ZonitoVFX)",
+        "id": "rbxassetid://120465821342768",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Gear (@ZonitoVFX)",
+        "id": "rbxassetid://484211948"
+      },
+      {
+        "name": "glass ball spinning 8x8 (@ZonitoVFX)",
+        "id": "rbxassetid://138210639270354",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Glass Circle (@ZonitoVFX)",
+        "id": "rbxassetid://121665727484427"
+      },
+      {
+        "name": "glitch ring (@ZonitoVFX)",
+        "id": "rbxassetid://135407002016092"
+      },
+      {
+        "name": "Glitched Clock (@ZonitoVFX)",
+        "id": "rbxassetid://129880122276615"
+      },
+      {
+        "name": "Glitching Chromatic Circle (@ZonitoVFX)",
+        "id": "rbxassetid://101645193044837",
+        "flipbookLayout": "2x2"
+      },
+      {
+        "name": "Glitchy Circle (@ZonitoVFX)",
+        "id": "rbxassetid://16502428362",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Glowing Alchemy Circle (@ZonitoVFX)",
+        "id": "rbxassetid://104968379808371"
+      },
+      {
+        "name": "Glowing Alchemy Circle 2 (@ZonitoVFX)",
+        "id": "rbxassetid://12402888837"
+      },
+      {
+        "name": "Glowing Circle with intrusions (@ZonitoVFX)",
+        "id": "rbxassetid://110277306864999"
+      },
+      {
+        "name": "Glowing Circlular Star (@ZonitoVFX)",
+        "id": "rbxassetid://12402883115"
+      },
+      {
+        "name": "Glowing Detailed Pointed Circle (@ZonitoVFX)",
+        "id": "rbxassetid://14197243565"
+      },
+      {
+        "name": "Glowing Electric Magic Circle (@ZonitoVFX)",
+        "id": "rbxassetid://92969459116150"
+      },
+      {
+        "name": "Glowing Fang Circle (@ZonitoVFX)",
+        "id": "rbxassetid://12402882116"
+      },
+      {
+        "name": "Glowing Four Sided Circle 0 (@ZonitoVFX)",
+        "id": "rbxassetid://12402881551"
+      },
+      {
+        "name": "Glowing Medium Circle (@ZonitoVFX)",
+        "id": "rbxassetid://82195175019349"
+      },
+      {
+        "name": "glowing ring (@ZonitoVFX)",
+        "id": "rbxassetid://13580366694"
+      },
+      {
+        "name": "glowing ring 2 (@ZonitoVFX)",
+        "id": "rbxassetid://12946041355"
+      },
+      {
+        "name": "glowing ring 3 (@ZonitoVFX)",
+        "id": "rbxassetid://7216856402"
+      },
+      {
+        "name": "Glowing ring on the center (@ZonitoVFX)",
+        "id": "rbxassetid://12363692920"
+      },
+      {
+        "name": "Glowing Star Circle 2 (@ZonitoVFX)",
+        "id": "rbxassetid://14197282370"
+      },
+      {
+        "name": "Glowing Symbol Outline (@ZonitoVFX)",
+        "id": "rbxassetid://14221329252"
+      },
+      {
+        "name": "glowing target (@ZonitoVFX)",
+        "id": "rbxassetid://11037305244"
+      },
+      {
+        "name": "Glowing Thin Fading Gif (@ZonitoVFX)",
+        "id": "rbxassetid://119057920510209",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Glowing Triangle Layered Circle (@ZonitoVFX)",
+        "id": "rbxassetid://80959485106111"
+      },
+      {
+        "name": "Glowing White ring (@ZonitoVFX)",
+        "id": "rbxassetid://12363696568"
+      },
+      {
+        "name": "Gold Coin 4x4 (@ZonitoVFX)",
+        "id": "rbxassetid://118752980911128",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "golden circle (@ZonitoVFX)",
+        "id": "rbxassetid://12386383371"
+      },
+      {
+        "name": "Greyscaled Absorbing Circle (@ZonitoVFX)",
+        "id": "rbxassetid://16503522199",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Grid Overlay (@thawux)",
+        "id": "rbxassetid://100723646700899"
+      },
+      {
+        "name": "Half cube on a circle (@ZonitoVFX)",
+        "id": "rbxassetid://12547903126"
+      },
+      {
+        "name": "Halftone Circle (@ZonitoVFX)",
+        "id": "rbxassetid://128868118139297"
+      },
+      {
+        "name": "Heavy Water Ripple 4x4 (@ZonitoVFX)",
+        "id": "rbxassetid://88240114461683",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "hetagon shape with a cube on inside (@ZonitoVFX)",
+        "id": "rbxassetid://12364024030"
+      },
+      {
+        "name": "Hex Circle (@ZonitoVFX)",
+        "id": "rbxassetid://119764335151801"
+      },
+      {
+        "name": "Hexagon (@ZonitoVFX)",
+        "id": "rbxassetid://17426615364"
+      },
+      {
+        "name": "Hexagon Circle (@ZonitoVFX)",
+        "id": "rbxassetid://12402885547"
+      },
+      {
+        "name": "high contrast geommetryc symbol (@ZonitoVFX)",
+        "id": "rbxassetid://12403125031"
+      },
+      {
+        "name": "High glow shockwave (@ZonitoVFX)",
+        "id": "rbxassetid://13992202083",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "High Quality LE Ripple (@ZonitoVFX)",
+        "id": "rbxassetid://14833562946",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Hollow Eye Circle 4 (@ZonitoVFX)",
+        "id": "rbxassetid://12403137010"
+      },
+      {
+        "name": "Hollow Flare Circle (@ZonitoVFX)",
+        "id": "rbxassetid://12363693596"
+      },
+      {
+        "name": "Hollow Simple Star Circle (@ZonitoVFX)",
+        "id": "rbxassetid://12362720771"
+      },
+      {
+        "name": "Hollow Star Circle (@ZonitoVFX)",
+        "id": "rbxassetid://135228436795648"
+      },
+      {
+        "name": "Holographic Circle (@ZonitoVFX)",
+        "id": "rbxassetid://17826236534"
+      },
+      {
+        "name": "illusion circle (@ZonitoVFX)",
+        "id": "rbxassetid://16511350735",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Infinity Circle (@ZonitoVFX)",
+        "id": "rbxassetid://135141028133816"
+      },
+      {
+        "name": "Inner glow circle 14 (@ZonitoVFX)",
+        "id": "rbxassetid://13378717718",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "inward curving circle (@ZonitoVFX)",
+        "id": "rbxassetid://15267480607"
+      },
+      {
+        "name": "Inward Ripple Circle (@ZonitoVFX)",
+        "id": "rbxassetid://125490991548421",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "irregular circle (@ZonitoVFX)",
+        "id": "rbxassetid://6603835352"
+      },
+      {
+        "name": "irregular ring with dot (@ZonitoVFX)",
+        "id": "rbxassetid://13322016160"
+      },
+      {
+        "name": "Jagged Crack Circle (@ZonitoVFX)",
+        "id": "rbxassetid://16446615384"
+      },
+      {
+        "name": "Jagged Hollow Circle (@ZonitoVFX)",
+        "id": "rbxassetid://12402928708"
+      },
+      {
+        "name": "Jagged Shockwave (@ZonitoVFX)",
+        "id": "rbxassetid://13799700420",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Jagged Smokey Circle (@ZonitoVFX)",
+        "id": "rbxassetid://16878119374"
+      },
+      {
+        "name": "Jagged Swirled Circle (@ZonitoVFX)",
+        "id": "rbxassetid://111373150574454"
+      },
+      {
+        "name": "jjkrings (@ZonitoVFX)",
+        "id": "rbxassetid://75580942146606"
+      },
+      {
+        "name": "joystick like circle (@ZonitoVFX)",
+        "id": "rbxassetid://9563783751"
+      },
+      {
+        "name": "judgement (@ZonitoVFX)",
+        "id": "rbxassetid://100541957161936"
+      },
+      {
+        "name": "JunkShotCast1 (@ZonitoVFX)",
+        "id": "rbxassetid://96205156699415"
+      },
+      {
+        "name": "Layered Animated AOE (@ZonitoVFX)",
+        "id": "rbxassetid://13793478538",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Layered Blank Ripple (@ZonitoVFX)",
+        "id": "rbxassetid://11864614229",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Layered Circle (@ZonitoVFX)",
+        "id": "rbxassetid://14197309228"
+      },
+      {
+        "name": "layered circle (@ZonitoVFX)",
+        "id": "rbxassetid://17227319824"
+      },
+      {
+        "name": "layered ring with the outside fading (@ZonitoVFX)",
+        "id": "rbxassetid://12363696194"
+      },
+      {
+        "name": "layered saw (@ZonitoVFX)",
+        "id": "rbxassetid://12362687183"
+      },
+      {
+        "name": "Layered zig zag spikes (@ZonitoVFX)",
+        "id": "rbxassetid://12362662895"
+      },
+      {
+        "name": "LayeredSaw2 (@ZonitoVFX)",
+        "id": "rbxassetid://12362688973"
+      },
+      {
+        "name": "LE Fancy Halo (@ZonitoVFX)",
+        "id": "rbxassetid://13370279230",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "LE Lightning Globe (@ZonitoVFX)",
+        "id": "rbxassetid://127860061030425",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Leaf Circle (@ZonitoVFX)",
+        "id": "rbxassetid://12402912430"
+      },
+      {
+        "name": "Leaf Sigil (@ZonitoVFX)",
+        "id": "rbxassetid://12364218241"
+      },
+      {
+        "name": "Lightning like Sphere (@ZonitoVFX)",
+        "id": "rbxassetid://116048367127227"
+      },
+      {
+        "name": "Line Circle (@ZonitoVFX)",
+        "id": "rbxassetid://12403138547"
+      },
+      {
+        "name": "Lion Circle 3 (@ZonitoVFX)",
+        "id": "rbxassetid://14197333869"
+      },
+      {
+        "name": "liquid circle (@ZonitoVFX)",
+        "id": "rbxassetid://15024914905"
+      },
+      {
+        "name": "liquid circle 2 (@ZonitoVFX)",
+        "id": "rbxassetid://13712006924"
+      },
+      {
+        "name": "liquid circle 3 (@ZonitoVFX)",
+        "id": "rbxassetid://14050109275"
+      },
+      {
+        "name": "Loading bar (@ZonitoVFX)",
+        "id": "rbxassetid://10594128624"
+      },
+      {
+        "name": "Long 3D Orb (@ZonitoVFX)",
+        "id": "rbxassetid://16924371519",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Long Line Outline (@ZonitoVFX)",
+        "id": "rbxassetid://12362738407"
+      },
+      {
+        "name": "Looped Ripple (@ZonitoVFX)",
+        "id": "rbxassetid://71725986475684",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Low Quality Circle (@ZonitoVFX)",
+        "id": "rbxassetid://14119772343"
+      },
+      {
+        "name": "Low Quality Layered Circle (@ZonitoVFX)",
+        "id": "rbxassetid://18391527082"
+      },
+      {
+        "name": "Low Res Circle (@ZonitoVFX)",
+        "id": "rbxassetid://14119772788"
+      },
+      {
+        "name": "Magic Circle (@ZonitoVFX)",
+        "id": "rbxassetid://16511904372",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Magic Circle Star (@ZonitoVFX)",
+        "id": "rbxassetid://110779944307227"
+      },
+      {
+        "name": "Magic Circle Symbol Glow (@ZonitoVFX)",
+        "id": "rbxassetid://12389946314"
+      },
+      {
+        "name": "Magic Circle12 noring (@ZonitoVFX)",
+        "id": "rbxassetid://118558273816607"
+      },
+      {
+        "name": "Magic Overlay (@ZonitoVFX)",
+        "id": "rbxassetid://93425112299725",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Magic Starred Circle (@ZonitoVFX)",
+        "id": "rbxassetid://101163436678837",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Magic Symbol 4 (@ZonitoVFX)",
+        "id": "rbxassetid://13280240913"
+      },
+      {
+        "name": "magic_01-pentagon (@ZonitoVFX)",
+        "id": "rbxassetid://113456825922961"
+      },
+      {
+        "name": "magic_02-Hexagon (@ZonitoVFX)",
+        "id": "rbxassetid://105293844623669"
+      },
+      {
+        "name": "Magic_Symbols_01 (@ZonitoVFX)",
+        "id": "rbxassetid://132197076681816"
+      },
+      {
+        "name": "magical circle (@ZonitoVFX)",
+        "id": "rbxassetid://17653963471"
+      },
+      {
+        "name": "magical ring (@ZonitoVFX)",
+        "id": "rbxassetid://16924558323"
+      },
+      {
+        "name": "magiccircle (@ZonitoVFX)",
+        "id": "rbxassetid://105432133392097"
+      },
+      {
+        "name": "MagicCircle1 (@ZonitoVFX)",
+        "id": "rbxassetid://93722046601848"
+      },
+      {
+        "name": "MagicCircle10 (@ZonitoVFX)",
+        "id": "rbxassetid://84568057048947"
+      },
+      {
+        "name": "MagicCircle11 (@ZonitoVFX)",
+        "id": "rbxassetid://128411914317496"
+      },
+      {
+        "name": "MagicCircle12 (@ZonitoVFX)",
+        "id": "rbxassetid://106097407307372"
+      },
+      {
+        "name": "MagicCircle3 (@ZonitoVFX)",
+        "id": "rbxassetid://131158918204224"
+      },
+      {
+        "name": "MagicCircle4 (@ZonitoVFX)",
+        "id": "rbxassetid://127687210481707"
+      },
+      {
+        "name": "MagicCircle7 (@ZonitoVFX)",
+        "id": "rbxassetid://94989182749486"
+      },
+      {
+        "name": "MagicRing (@ZonitoVFX)",
+        "id": "rbxassetid://71683371301214"
+      },
+      {
+        "name": "MagicRing2 (@ZonitoVFX)",
+        "id": "rbxassetid://140620785894535"
+      },
+      {
+        "name": "MagicRing3 (@ZonitoVFX)",
+        "id": "rbxassetid://83036917047759"
+      },
+      {
+        "name": "MagicRing4 (@ZonitoVFX)",
+        "id": "rbxassetid://71574608271712"
+      },
+      {
+        "name": "Magma (@ZonitoVFX)",
+        "id": "rbxassetid://7207952712"
+      },
+      {
+        "name": "Marker_Tribal_01 (@ZonitoVFX)",
+        "id": "rbxassetid://123440811085444"
+      },
+      {
+        "name": "Matrix Cube 8x8 (@ZonitoVFX)",
+        "id": "rbxassetid://131725215190277",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Middle Orb Overlay 3D (@ZonitoVFX)",
+        "id": "rbxassetid://13992214801",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Mirrored Fading Noise (@ZonitoVFX)",
+        "id": "rbxassetid://140261203966626",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Mirrored Ripple Overlay (@ZonitoVFX)",
+        "id": "rbxassetid://80765513197269",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "moon (@ZonitoVFX)",
+        "id": "rbxassetid://15442573511"
+      },
+      {
+        "name": "moon 2 (@ZonitoVFX)",
+        "id": "rbxassetid://119869447323954"
+      },
+      {
+        "name": "Moon Circle 9 (@ZonitoVFX)",
+        "id": "rbxassetid://12403133283"
+      },
+      {
+        "name": "Moon_Circle_Inner (@ZonitoVFX)",
+        "id": "rbxassetid://120808333366722"
+      },
+      {
+        "name": "Motion Blur Circle (@ZonitoVFX)",
+        "id": "rbxassetid://123954096479130"
+      },
+      {
+        "name": "Moving Outline (@ZonitoVFX)",
+        "id": "rbxassetid://83109627968100",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Multilayer shockwave (@ZonitoVFX)",
+        "id": "rbxassetid://13793926944",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "necrotic halo (@ZonitoVFX)",
+        "id": "rbxassetid://15383402967"
+      },
+      {
+        "name": "necrotic halo 2 (@ZonitoVFX)",
+        "id": "rbxassetid://13254493534"
+      },
+      {
+        "name": "necrotic ring 3 (@ZonitoVFX)",
+        "id": "rbxassetid://13244082271"
+      },
+      {
+        "name": "New7 (@ZonitoVFX)",
+        "id": "rbxassetid://12363668410"
+      },
+      {
+        "name": "No Blur Magic Circle (@ZonitoVFX)",
+        "id": "rbxassetid://73396121023189"
+      },
+      {
+        "name": "No LE Fractal Halo (@ZonitoVFX)",
+        "id": "rbxassetid://14050610023",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Noisy 3D Orb (@ZonitoVFX)",
+        "id": "rbxassetid://15428810995",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Noisy Growth Circles (@ZonitoVFX)",
+        "id": "rbxassetid://17086390547",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Noisy Outlined Circle (@ZonitoVFX)",
+        "id": "rbxassetid://78475693091901",
+        "flipbookLayout": "2x2"
+      },
+      {
+        "name": "Noisy Ripple Overlay 2 (@ZonitoVFX)",
+        "id": "rbxassetid://76204681346241",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "nonagon (@ZonitoVFX)",
+        "id": "rbxassetid://12362737732"
+      },
+      {
+        "name": "Nuke symbol (@ZonitoVFX)",
+        "id": "rbxassetid://12364075518"
+      },
+      {
+        "name": "Octagon Sigil (@ZonitoVFX)",
+        "id": "rbxassetid://18731737602"
+      },
+      {
+        "name": "Octagon with empty corners (@ZonitoVFX)",
+        "id": "rbxassetid://11349514768"
+      },
+      {
+        "name": "Onesided Outline (@ZonitoVFX)",
+        "id": "rbxassetid://107563407849922"
+      },
+      {
+        "name": "Opening Circle (@ZonitoVFX)",
+        "id": "rbxassetid://12156505819",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Orb Overlay Faded (@ZonitoVFX)",
+        "id": "rbxassetid://89779528189516",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Ouroboros (@ZonitoVFX)",
+        "id": "rbxassetid://11902373427"
+      },
+      {
+        "name": "Ouroboros 2 (@ZonitoVFX)",
+        "id": "rbxassetid://14197348275"
+      },
+      {
+        "name": "outer glow with a star (@ZonitoVFX)",
+        "id": "rbxassetid://12363696822"
+      },
+      {
+        "name": "OuterRing Split in segments (@ZonitoVFX)",
+        "id": "rbxassetid://12363690107"
+      },
+      {
+        "name": "Outline Gaps (@ZonitoVFX)",
+        "id": "rbxassetid://111047838522006"
+      },
+      {
+        "name": "Outlined ripple 14 (@ZonitoVFX)",
+        "id": "rbxassetid://13793976664",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Outward Noise Shockwave (@ZonitoVFX)",
+        "id": "rbxassetid://92991665171281",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Overglow Circle (@ZonitoVFX)",
+        "id": "rbxassetid://16511918707"
+      },
+      {
+        "name": "Overlay Circle Infinity (@ZonitoVFX)",
+        "id": "rbxassetid://136999003015785"
+      },
+      {
+        "name": "Part (@ZonitoVFX)",
+        "id": "rbxassetid://12362740456"
+      },
+      {
+        "name": "partial glowing ring (@ZonitoVFX)",
+        "id": "rbxassetid://9142631906"
+      },
+      {
+        "name": "partially visible spiral (@ZonitoVFX)",
+        "id": "rbxassetid://91003672042650"
+      },
+      {
+        "name": "Pastel Chromatic Circle (@ZonitoVFX)",
+        "id": "rbxassetid://11381557354",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Pattern with radial segments (@ZonitoVFX)",
+        "id": "rbxassetid://12363848082"
+      },
+      {
+        "name": "pie chart 50 (@ZonitoVFX)",
+        "id": "rbxassetid://9563932531"
+      },
+      {
+        "name": "pie chart 75 (@ZonitoVFX)",
+        "id": "rbxassetid://9563931685"
+      },
+      {
+        "name": "pie shaped circle with a small ring inside (@ZonitoVFX)",
+        "id": "rbxassetid://12547862126"
+      },
+      {
+        "name": "PiercedCircle (@ZonitoVFX)",
+        "id": "rbxassetid://12364033665"
+      },
+      {
+        "name": "Pixel 3D Orb (@ZonitoVFX)",
+        "id": "rbxassetid://14830736372",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Pixel Circle 1 (@ZonitoVFX)",
+        "id": "rbxassetid://11902442693"
+      },
+      {
+        "name": "Pixel Circle 14 (@ZonitoVFX)",
+        "id": "rbxassetid://12402869217"
+      },
+      {
+        "name": "Pixel Circle 3 (@ZonitoVFX)",
+        "id": "rbxassetid://11902439743"
+      },
+      {
+        "name": "Pixel Circle 5 (@ZonitoVFX)",
+        "id": "rbxassetid://11902428695"
+      },
+      {
+        "name": "Pixel circle expanding 2 (@ZonitoVFX)",
+        "id": "rbxassetid://11865130475",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Pixel Circle Overlay (@ZonitoVFX)",
+        "id": "rbxassetid://8073306083",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Pixelart Circle (@ZonitoVFX)",
+        "id": "rbxassetid://11817698226",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "pixelated circle (@ZonitoVFX)",
+        "id": "rbxassetid://13425486384"
+      },
+      {
+        "name": "Pixelated Radial 2 8x8 (@ZonitoVFX)",
+        "id": "rbxassetid://111168715726613",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Pixelated Radial 8x8 (@ZonitoVFX)",
+        "id": "rbxassetid://84800541021590",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Planet (@ZonitoVFX)",
+        "id": "rbxassetid://17852245890"
+      },
+      {
+        "name": "Plant Circle (@ZonitoVFX)",
+        "id": "rbxassetid://12402911865"
+      },
+      {
+        "name": "Plus sign inside of a circle (@ZonitoVFX)",
+        "id": "rbxassetid://9563732504"
+      },
+      {
+        "name": "Plus symbol inside of a circle (@ZonitoVFX)",
+        "id": "rbxassetid://9563595028"
+      },
+      {
+        "name": "Pointed Circle (@ZonitoVFX)",
+        "id": "rbxassetid://138194271979463"
+      },
+      {
+        "name": "Pointed Circle 2 (@ZonitoVFX)",
+        "id": "rbxassetid://102790439571584"
+      },
+      {
+        "name": "Pointed Sun (@ZonitoVFX)",
+        "id": "rbxassetid://794950602"
+      },
+      {
+        "name": "Pointed Triangle Sun (@ZonitoVFX)",
+        "id": "rbxassetid://16494986663"
+      },
+      {
+        "name": "PointyCircleStatic (@ZonitoVFX)",
+        "id": "rbxassetid://89138767273103"
+      },
+      {
+        "name": "Polar Circle (@ZonitoVFX)",
+        "id": "rbxassetid://16511260690",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Portal Fog 4x4 (@ZonitoVFX)",
+        "id": "rbxassetid://137266036053635",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Portal_01 (@ZonitoVFX)",
+        "id": "rbxassetid://115962435689464"
+      },
+      {
+        "name": "Prism (@ZonitoVFX)",
+        "id": "rbxassetid://12364226061"
+      },
+      {
+        "name": "Prism Circle (@ZonitoVFX)",
+        "id": "rbxassetid://136488378522949"
+      },
+      {
+        "name": "Quick circular explosion (@ZonitoVFX)",
+        "id": "rbxassetid://13914836240",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Radar (@ZonitoVFX)",
+        "id": "rbxassetid://12363692255"
+      },
+      {
+        "name": "Radar2 (@ZonitoVFX)",
+        "id": "rbxassetid://9563793878"
+      },
+      {
+        "name": "radiant sunburst (@ZonitoVFX)",
+        "id": "rbxassetid://12363803936"
+      },
+      {
+        "name": "radiant sunburst 2 (@ZonitoVFX)",
+        "id": "rbxassetid://12363802821"
+      },
+      {
+        "name": "rainbow circle (@ZonitoVFX)",
+        "id": "rbxassetid://8581659659"
+      },
+      {
+        "name": "Rainbow Expansion (@ZonitoVFX)",
+        "id": "rbxassetid://13972693228",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Red Magic Circle (@ZonitoVFX)",
+        "id": "rbxassetid://691179887"
+      },
+      {
+        "name": "Reloading (@ZonitoVFX)",
+        "id": "rbxassetid://12362739694"
+      },
+      {
+        "name": "Reloading2 (@ZonitoVFX)",
+        "id": "rbxassetid://12676007909"
+      },
+      {
+        "name": "ring (@ZonitoVFX)",
+        "id": "rbxassetid://7394759196"
+      },
+      {
+        "name": "ring 2 (@ZonitoVFX)",
+        "id": "rbxassetid://10423603715"
+      },
+      {
+        "name": "ring 4 (@ZonitoVFX)",
+        "id": "rbxassetid://5466155927"
+      },
+      {
+        "name": "ring 5 (@ZonitoVFX)",
+        "id": "rbxassetid://12363805299"
+      },
+      {
+        "name": "ring filled with spikes on inside (@ZonitoVFX)",
+        "id": "rbxassetid://12362706897"
+      },
+      {
+        "name": "ring split in 8 parts (@ZonitoVFX)",
+        "id": "rbxassetid://9563796583"
+      },
+      {
+        "name": "ring split like a septagon (@ZonitoVFX)",
+        "id": "rbxassetid://12362755081"
+      },
+      {
+        "name": "ring with bottom left side missing (@ZonitoVFX)",
+        "id": "rbxassetid://4463059046"
+      },
+      {
+        "name": "ring with covered with half circles on the outside (@ZonitoVFX)",
+        "id": "rbxassetid://12364082625"
+      },
+      {
+        "name": "ring with glowing borders (@ZonitoVFX)",
+        "id": "rbxassetid://7185650557"
+      },
+      {
+        "name": "ring with spikes surrounding a star (@ZonitoVFX)",
+        "id": "rbxassetid://12363668868"
+      },
+      {
+        "name": "Ring with star on inside (@ZonitoVFX)",
+        "id": "rbxassetid://12362719112"
+      },
+      {
+        "name": "ring3 (@ZonitoVFX)",
+        "id": "rbxassetid://15268063791"
+      },
+      {
+        "name": "Ring_Noise_000 (@ZonitoVFX)",
+        "id": "rbxassetid://88178258223047"
+      },
+      {
+        "name": "Ring_Rad_000 (@ZonitoVFX)",
+        "id": "rbxassetid://126840657698227"
+      },
+      {
+        "name": "Ring_Sharp_000 (@ZonitoVFX)",
+        "id": "rbxassetid://75218238232479"
+      },
+      {
+        "name": "Ring_SharpBlur_000 (@ZonitoVFX)",
+        "id": "rbxassetid://113339280462714"
+      },
+      {
+        "name": "Ring_ShockWave_000 (@ZonitoVFX)",
+        "id": "rbxassetid://132583708872146"
+      },
+      {
+        "name": "Ring_ShockWave_002 (@ZonitoVFX)",
+        "id": "rbxassetid://139795953593207"
+      },
+      {
+        "name": "Ring_ShockWave_004 (@ZonitoVFX)",
+        "id": "rbxassetid://134847183873684"
+      },
+      {
+        "name": "Ring_ShockWave_005 (@ZonitoVFX)",
+        "id": "rbxassetid://88254619177754"
+      },
+      {
+        "name": "Ring_ShockWave_006 (@ZonitoVFX)",
+        "id": "rbxassetid://129807387835574"
+      },
+      {
+        "name": "Ring_Thick_001 (@ZonitoVFX)",
+        "id": "rbxassetid://98458494449735"
+      },
+      {
+        "name": "Ring_Twiri_000 (@ZonitoVFX)",
+        "id": "rbxassetid://131691584677887"
+      },
+      {
+        "name": "Ring_Twiri_001 (@ZonitoVFX)",
+        "id": "rbxassetid://95535846489996"
+      },
+      {
+        "name": "RingQ000_Tex (@ZonitoVFX)",
+        "id": "rbxassetid://73349933010612"
+      },
+      {
+        "name": "rings with split layers (@ZonitoVFX)",
+        "id": "rbxassetid://12364099972"
+      },
+      {
+        "name": "rings with split layers2 (@ZonitoVFX)",
+        "id": "rbxassetid://12364099409"
+      },
+      {
+        "name": "RingSplit in 2 parts (@ZonitoVFX)",
+        "id": "rbxassetid://12547910495"
+      },
+      {
+        "name": "ripple01 (@ZonitoVFX)",
+        "id": "rbxassetid://91195065145907",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Rippling galaxy (@ZonitoVFX)",
+        "id": "rbxassetid://108748322229474",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Rotating Disk Circle (@ZonitoVFX)",
+        "id": "rbxassetid://17517670087",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Rotating Shimmer Ripple (@ZonitoVFX)",
+        "id": "rbxassetid://12656891465",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Rotating Wind Circle (@ZonitoVFX)",
+        "id": "rbxassetid://18281460865",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Rounded Focus (@ZonitoVFX)",
+        "id": "rbxassetid://14396673907"
+      },
+      {
+        "name": "rune_11 (@ZonitoVFX)",
+        "id": "rbxassetid://71046177668087"
+      },
+      {
+        "name": "Rune_Heal_000 (@ZonitoVFX)",
+        "id": "rbxassetid://122467718088008"
+      },
+      {
+        "name": "Rune_Heal_000_Let (@ZonitoVFX)",
+        "id": "rbxassetid://132179882792986"
+      },
+      {
+        "name": "Rune_Heal_001 (@ZonitoVFX)",
+        "id": "rbxassetid://106219866693384"
+      },
+      {
+        "name": "Rune_Heal_002 (@ZonitoVFX)",
+        "id": "rbxassetid://127841007986525"
+      },
+      {
+        "name": "Rune_Heal_004 (@ZonitoVFX)",
+        "id": "rbxassetid://100106116385770"
+      },
+      {
+        "name": "Rune_Heal_004_Glow (@ZonitoVFX)",
+        "id": "rbxassetid://106857838940721"
+      },
+      {
+        "name": "Rune_Heal_004_Line (@ZonitoVFX)",
+        "id": "rbxassetid://130846420351933"
+      },
+      {
+        "name": "Rune_Heal_In003 (@ZonitoVFX)",
+        "id": "rbxassetid://133073163609304"
+      },
+      {
+        "name": "Rune_Target_Decal_000 (@ZonitoVFX)",
+        "id": "rbxassetid://105461668047147"
+      },
+      {
+        "name": "saw (@ZonitoVFX)",
+        "id": "rbxassetid://17635427457"
+      },
+      {
+        "name": "Saw (@ZonitoVFX)",
+        "id": "rbxassetid://12362690602"
+      },
+      {
+        "name": "saw-like corners with an empty circle (@ZonitoVFX)",
+        "id": "rbxassetid://12362700915"
+      },
+      {
+        "name": "Saw2 (@ZonitoVFX)",
+        "id": "rbxassetid://12362700003"
+      },
+      {
+        "name": "Sci-fi circle (@ZonitoVFX)",
+        "id": "rbxassetid://12364082150"
+      },
+      {
+        "name": "sci-fi circle (@ZonitoVFX)",
+        "id": "rbxassetid://12363689922"
+      },
+      {
+        "name": "Sci-fi circle 2 (@ZonitoVFX)",
+        "id": "rbxassetid://12363692017"
+      },
+      {
+        "name": "sci-fi circle 3 (@ZonitoVFX)",
+        "id": "rbxassetid://12364081311"
+      },
+      {
+        "name": "Segmented Circle (@ZonitoVFX)",
+        "id": "rbxassetid://12363694791"
+      },
+      {
+        "name": "Semi Dissolving Circle (@ZonitoVFX)",
+        "id": "rbxassetid://88437656979780",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Semicircle expanding (@ZonitoVFX)",
+        "id": "rbxassetid://18102802600",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Seven Sided Circle (@ZonitoVFX)",
+        "id": "rbxassetid://17426619371"
+      },
+      {
+        "name": "Shard Shaped Sun (@ZonitoVFX)",
+        "id": "rbxassetid://79014969291061"
+      },
+      {
+        "name": "Sharingan (@ZonitoVFX)",
+        "id": "rbxassetid://82090072713929"
+      },
+      {
+        "name": "sharp radial burst pattern (@ZonitoVFX)",
+        "id": "rbxassetid://12362660306"
+      },
+      {
+        "name": "Shockwave07 (@ZonitoVFX)",
+        "id": "rbxassetid://128536805124267"
+      },
+      {
+        "name": "shockwave1 (@ZonitoVFX)",
+        "id": "rbxassetid://105862326580828",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Shockwave10 (@ZonitoVFX)",
+        "id": "rbxassetid://98014703320802"
+      },
+      {
+        "name": "Shockwave13 (@ZonitoVFX)",
+        "id": "rbxassetid://118691169285755"
+      },
+      {
+        "name": "Shockwave14 (@ZonitoVFX)",
+        "id": "rbxassetid://81050253462036"
+      },
+      {
+        "name": "Shockwave15 (@ZonitoVFX)",
+        "id": "rbxassetid://106577481160172"
+      },
+      {
+        "name": "shockwave2 (@ZonitoVFX)",
+        "id": "rbxassetid://87962185594365",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Shockwave23 (@ZonitoVFX)",
+        "id": "rbxassetid://91390469136814"
+      },
+      {
+        "name": "Shockwave24 (@ZonitoVFX)",
+        "id": "rbxassetid://102446169775475"
+      },
+      {
+        "name": "Shockwave27 (@ZonitoVFX)",
+        "id": "rbxassetid://112463871231122"
+      },
+      {
+        "name": "Shockwave28 (@ZonitoVFX)",
+        "id": "rbxassetid://96985221946418"
+      },
+      {
+        "name": "Shockwave_13_centered (@ZonitoVFX)",
+        "id": "rbxassetid://117280660128652"
+      },
+      {
+        "name": "Simple Focus (@ZonitoVFX)",
+        "id": "rbxassetid://12362784177"
+      },
+      {
+        "name": "Simple Gapped Circle (@ZonitoVFX)",
+        "id": "rbxassetid://16924410706",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Simple Jagged Circle (@ZonitoVFX)",
+        "id": "rbxassetid://92606481798283"
+      },
+      {
+        "name": "Simple Layered Outline (@ZonitoVFX)",
+        "id": "rbxassetid://136756889473734"
+      },
+      {
+        "name": "Simple Square Circle (@ZonitoVFX)",
+        "id": "rbxassetid://16924969332"
+      },
+      {
+        "name": "Simple Thick Star Circle (@ZonitoVFX)",
+        "id": "rbxassetid://12403133859"
+      },
+      {
+        "name": "six trapezoidal shapes (@ZonitoVFX)",
+        "id": "rbxassetid://12402866426"
+      },
+      {
+        "name": "Sketched Diamond Circle (@ZonitoVFX)",
+        "id": "rbxassetid://94642151480448"
+      },
+      {
+        "name": "Sketched Glowing Star (@ZonitoVFX)",
+        "id": "rbxassetid://95829570716137"
+      },
+      {
+        "name": "Sketched Painted Circle (@ZonitoVFX)",
+        "id": "rbxassetid://110616238659613"
+      },
+      {
+        "name": "Sketched Semicircle (@ZonitoVFX)",
+        "id": "rbxassetid://14197216945"
+      },
+      {
+        "name": "Sketched Star Circle (@ZonitoVFX)",
+        "id": "rbxassetid://108359596251756"
+      },
+      {
+        "name": "Sketched Text Circle 3 (@ZonitoVFX)",
+        "id": "rbxassetid://14197322805"
+      },
+      {
+        "name": "Skull Circle (@ZonitoVFX)",
+        "id": "rbxassetid://12403115387"
+      },
+      {
+        "name": "Slight Chromatic Circle (@ZonitoVFX)",
+        "id": "rbxassetid://14057043166",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Slightly glowing (@ZonitoVFX)",
+        "id": "rbxassetid://14152113700",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Slow 3D Orb (@ZonitoVFX)",
+        "id": "rbxassetid://14545641289",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Slow Noise (@ZonitoVFX)",
+        "id": "rbxassetid://12656891076",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "small circle filled on the bottom (@ZonitoVFX)",
+        "id": "rbxassetid://9563784935"
+      },
+      {
+        "name": "small plus with 4 directions (@ZonitoVFX)",
+        "id": "rbxassetid://9563589412"
+      },
+      {
+        "name": "small ring (@ZonitoVFX)",
+        "id": "rbxassetid://9563784745"
+      },
+      {
+        "name": "small split circle (@ZonitoVFX)",
+        "id": "rbxassetid://12363689509"
+      },
+      {
+        "name": "Smoke circle 5 (@ZonitoVFX)",
+        "id": "rbxassetid://139445984471521",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Smoke Orb 3D (@ZonitoVFX)",
+        "id": "rbxassetid://15441247020",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Smokey Element Circle (@ZonitoVFX)",
+        "id": "rbxassetid://106866141379050"
+      },
+      {
+        "name": "Smokey Glowing Circle (@ZonitoVFX)",
+        "id": "rbxassetid://100708312805540"
+      },
+      {
+        "name": "smoky circle (@ZonitoVFX)",
+        "id": "rbxassetid://72302626415815"
+      },
+      {
+        "name": "Smooth Circle (@ZonitoVFX)",
+        "id": "rbxassetid://82634208863762"
+      },
+      {
+        "name": "Smooth Inside Circle (@ZonitoVFX)",
+        "id": "rbxassetid://110974154905533"
+      },
+      {
+        "name": "Smooth Target (@ZonitoVFX)",
+        "id": "rbxassetid://12362769346"
+      },
+      {
+        "name": "Sniper Crosshair (@ZonitoVFX)",
+        "id": "rbxassetid://12362762318"
+      },
+      {
+        "name": "Sniper Crosshair2 (@ZonitoVFX)",
+        "id": "rbxassetid://12364098558"
+      },
+      {
+        "name": "snowflake (@ZonitoVFX)",
+        "id": "rbxassetid://12402910563"
+      },
+      {
+        "name": "Snowflake Circle (@ZonitoVFX)",
+        "id": "rbxassetid://12362775289"
+      },
+      {
+        "name": "solar circle (@ZonitoVFX)",
+        "id": "rbxassetid://14202019268"
+      },
+      {
+        "name": "Solar flare (@ZonitoVFX)",
+        "id": "rbxassetid://16512044971",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "some circle 4x4 (@ZonitoVFX)",
+        "id": "rbxassetid://104029963456365",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Spaced Out Circle (@ZonitoVFX)",
+        "id": "rbxassetid://73592354394571"
+      },
+      {
+        "name": "Spaced Text Circle (@ZonitoVFX)",
+        "id": "rbxassetid://120896998850693"
+      },
+      {
+        "name": "Spawnpoint (@ZonitoVFX)",
+        "id": "rbxassetid://17426572844"
+      },
+      {
+        "name": "Spectrum Circle (@ZonitoVFX)",
+        "id": "rbxassetid://12403143548"
+      },
+      {
+        "name": "Spell Star (@ZonitoVFX)",
+        "id": "rbxassetid://17426634267"
+      },
+      {
+        "name": "Sphere_Mask_02 (@ZonitoVFX)",
+        "id": "rbxassetid://135297534254471"
+      },
+      {
+        "name": "Spiked circle (@ZonitoVFX)",
+        "id": "rbxassetid://12363695022"
+      },
+      {
+        "name": "Spiked Circle 3 (@ZonitoVFX)",
+        "id": "rbxassetid://106532762843715"
+      },
+      {
+        "name": "Spiked Ring (@ZonitoVFX)",
+        "id": "rbxassetid://574244875"
+      },
+      {
+        "name": "Spiked Sketched Circle (@ZonitoVFX)",
+        "id": "rbxassetid://76475262724303"
+      },
+      {
+        "name": "Spikes (@ZonitoVFX)",
+        "id": "rbxassetid://12362664637"
+      },
+      {
+        "name": "Spikes2 (@ZonitoVFX)",
+        "id": "rbxassetid://12362665983"
+      },
+      {
+        "name": "spiky circle (@ZonitoVFX)",
+        "id": "rbxassetid://12363670953"
+      },
+      {
+        "name": "spiky circle 2 (@ZonitoVFX)",
+        "id": "rbxassetid://12363667534"
+      },
+      {
+        "name": "spiky circle 3 (@ZonitoVFX)",
+        "id": "rbxassetid://12363668164"
+      },
+      {
+        "name": "spiky ring (@ZonitoVFX)",
+        "id": "rbxassetid://12398254928"
+      },
+      {
+        "name": "spiky ring on inside (@ZonitoVFX)",
+        "id": "rbxassetid://15268112675"
+      },
+      {
+        "name": "spiral pixelated ring (@ZonitoVFX)",
+        "id": "rbxassetid://18453281504"
+      },
+      {
+        "name": "spiral ring (@ZonitoVFX)",
+        "id": "rbxassetid://118195003770928"
+      },
+      {
+        "name": "spiral ring 2 (@ZonitoVFX)",
+        "id": "rbxassetid://10365549270"
+      },
+      {
+        "name": "spiral ring 3 (@ZonitoVFX)",
+        "id": "rbxassetid://18453513096"
+      },
+      {
+        "name": "spiral ring 4 (@ZonitoVFX)",
+        "id": "rbxassetid://112820470758894"
+      },
+      {
+        "name": "Splash Circle (@ZonitoVFX)",
+        "id": "rbxassetid://16878080262"
+      },
+      {
+        "name": "Splash03 (@ZonitoVFX)",
+        "id": "rbxassetid://135701713401270"
+      },
+      {
+        "name": "Splash04 (@ZonitoVFX)",
+        "id": "rbxassetid://122262970116832"
+      },
+      {
+        "name": "Splash13 (@ZonitoVFX)",
+        "id": "rbxassetid://123118018337175"
+      },
+      {
+        "name": "Split rings with 4 spikes (@ZonitoVFX)",
+        "id": "rbxassetid://12364091387"
+      },
+      {
+        "name": "SplitCircle filled downwards (@ZonitoVFX)",
+        "id": "rbxassetid://12364099656"
+      },
+      {
+        "name": "Square Cross Circle 13 (@ZonitoVFX)",
+        "id": "rbxassetid://18391493666"
+      },
+      {
+        "name": "Square Middle Circle (@ZonitoVFX)",
+        "id": "rbxassetid://11902410656"
+      },
+      {
+        "name": "Squashed Circle (@ZonitoVFX)",
+        "id": "rbxassetid://112282882729962"
+      },
+      {
+        "name": "Squashed Magic Circle 2 (@ZonitoVFX)",
+        "id": "rbxassetid://12362783431"
+      },
+      {
+        "name": "Star Circle 1 (@ZonitoVFX)",
+        "id": "rbxassetid://81591229555708"
+      },
+      {
+        "name": "Star Circle 2 (@ZonitoVFX)",
+        "id": "rbxassetid://90657399709937"
+      },
+      {
+        "name": "Star with filled background (@ZonitoVFX)",
+        "id": "rbxassetid://12362721759"
+      },
+      {
+        "name": "Star with layered rings (@ZonitoVFX)",
+        "id": "rbxassetid://12362727886"
+      },
+      {
+        "name": "Star-like shaped inside of a circle (@ZonitoVFX)",
+        "id": "rbxassetid://12403123478"
+      },
+      {
+        "name": "stop sign (@ZonitoVFX)",
+        "id": "rbxassetid://9563585363"
+      },
+      {
+        "name": "Stop sign2 (@ZonitoVFX)",
+        "id": "rbxassetid://9563798159"
+      },
+      {
+        "name": "Stop signs 3 (@ZonitoVFX)",
+        "id": "rbxassetid://6034439645"
+      },
+      {
+        "name": "Strange eye (@ZonitoVFX)",
+        "id": "rbxassetid://12403146983"
+      },
+      {
+        "name": "Stretched Star Circle (@ZonitoVFX)",
+        "id": "rbxassetid://223123319"
+      },
+      {
+        "name": "Stylized Broken Roman Numerals Circle (@ZonitoVFX)",
+        "id": "rbxassetid://70580261303939"
+      },
+      {
+        "name": "Stylized Circle Poof 4x4 (@ZonitoVFX)",
+        "id": "rbxassetid://133155618757901",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Stylized pyramid (@ZonitoVFX)",
+        "id": "rbxassetid://12403122907"
+      },
+      {
+        "name": "Stylized Roman Numerals Circle (@ZonitoVFX)",
+        "id": "rbxassetid://91180482009206"
+      },
+      {
+        "name": "Stylized Star Circle (@ZonitoVFX)",
+        "id": "rbxassetid://97366037024521"
+      },
+      {
+        "name": "Sun (@ZonitoVFX)",
+        "id": "rbxassetid://15044756997"
+      },
+      {
+        "name": "Sun Circle 2 (@ZonitoVFX)",
+        "id": "rbxassetid://12402884790"
+      },
+      {
+        "name": "Sun Realistic (@ZonitoVFX)",
+        "id": "rbxassetid://11037288610"
+      },
+      {
+        "name": "Swirled Alchemy Circle 2 (@ZonitoVFX)",
+        "id": "rbxassetid://14197254601"
+      },
+      {
+        "name": "Swirled Circle (@ZonitoVFX)",
+        "id": "rbxassetid://14191644242"
+      },
+      {
+        "name": "Swirled Four Point (@ZonitoVFX)",
+        "id": "rbxassetid://12403155274"
+      },
+      {
+        "name": "Swirled Jagged Circle (@ZonitoVFX)",
+        "id": "rbxassetid://12547629571"
+      },
+      {
+        "name": "Swirly Circle 3 (@ZonitoVFX)",
+        "id": "rbxassetid://13799487197",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Swirly_Shockwave_01 (@ZonitoVFX)",
+        "id": "rbxassetid://74805997475448"
+      },
+      {
+        "name": "Symbol Circle 12 (@ZonitoVFX)",
+        "id": "rbxassetid://83949941285638"
+      },
+      {
+        "name": "Symbol Circle 2 (@ZonitoVFX)",
+        "id": "rbxassetid://15109315424"
+      },
+      {
+        "name": "Symob_06_Circle (@ZonitoVFX)",
+        "id": "rbxassetid://108165170977070"
+      },
+      {
+        "name": "Target (@ZonitoVFX)",
+        "id": "rbxassetid://12362688080"
+      },
+      {
+        "name": "Target Circle 0 (@ZonitoVFX)",
+        "id": "rbxassetid://12362766880"
+      },
+      {
+        "name": "Target shaped circle (@ZonitoVFX)",
+        "id": "rbxassetid://9563933005"
+      },
+      {
+        "name": "Target Sigil (@ZonitoVFX)",
+        "id": "rbxassetid://8214518976"
+      },
+      {
+        "name": "target with glowing outline (@ZonitoVFX)",
+        "id": "rbxassetid://7216854285"
+      },
+      {
+        "name": "Target2 (@ZonitoVFX)",
+        "id": "rbxassetid://8360620314"
+      },
+      {
+        "name": "Tech Circle (@ZonitoVFX)",
+        "id": "rbxassetid://140276501876592",
+        "flipbookLayout": "2x2"
+      },
+      {
+        "name": "techcircle (@ZonitoVFX)",
+        "id": "rbxassetid://137647028972932"
+      },
+      {
+        "name": "Technological Circle (@ZonitoVFX)",
+        "id": "rbxassetid://16510916342",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Text Circle 0 (@ZonitoVFX)",
+        "id": "rbxassetid://100396643636322"
+      },
+      {
+        "name": "Text Circle 1 (@ZonitoVFX)",
+        "id": "rbxassetid://16397769425"
+      },
+      {
+        "name": "Text Circle 14 (@ZonitoVFX)",
+        "id": "rbxassetid://139136564191390"
+      },
+      {
+        "name": "Text Circle 7 (@ZonitoVFX)",
+        "id": "rbxassetid://136674083788994"
+      },
+      {
+        "name": "Text Circle Barrier (@ZonitoVFX)",
+        "id": "rbxassetid://99168122269093"
+      },
+      {
+        "name": "Text Circle Small (@ZonitoVFX)",
+        "id": "rbxassetid://111589920618215"
+      },
+      {
+        "name": "Thaw Shaded Shockwave (@thawux)",
+        "id": "rbxassetid://126845689584571",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Thick Layered Breaking (@ZonitoVFX)",
+        "id": "rbxassetid://16509197144",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Thick Looped Smoke (@ZonitoVFX)",
+        "id": "rbxassetid://11355816590",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Thick Pixel Circle (@ZonitoVFX)",
+        "id": "rbxassetid://14162037963",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "thick ring (@ZonitoVFX)",
+        "id": "rbxassetid://4936211373"
+      },
+      {
+        "name": "thick ring 2 (@ZonitoVFX)",
+        "id": "rbxassetid://15058135927"
+      },
+      {
+        "name": "thick ring 3 (@ZonitoVFX)",
+        "id": "rbxassetid://15268062056"
+      },
+      {
+        "name": "thick ring 5 (@ZonitoVFX)",
+        "id": "rbxassetid://6654271542"
+      },
+      {
+        "name": "Thick Target (@ZonitoVFX)",
+        "id": "rbxassetid://111724750239368"
+      },
+      {
+        "name": "Thin Animated Circle (@ZonitoVFX)",
+        "id": "rbxassetid://72695959330064",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Thin Basic Circle (@ZonitoVFX)",
+        "id": "rbxassetid://12403130595"
+      },
+      {
+        "name": "Thin blurred expanding (@ZonitoVFX)",
+        "id": "rbxassetid://15014002418",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Thin Bulky Circle (@ZonitoVFX)",
+        "id": "rbxassetid://123621823431078"
+      },
+      {
+        "name": "Thin Descriptive Circle (@ZonitoVFX)",
+        "id": "rbxassetid://120180279691243"
+      },
+      {
+        "name": "Thin Diamond Circle 2 (@ZonitoVFX)",
+        "id": "rbxassetid://18921751176"
+      },
+      {
+        "name": "Thin Dotted Outline 3 (@ZonitoVFX)",
+        "id": "rbxassetid://119187610315484"
+      },
+      {
+        "name": "Thin Layered Circle 0 (@ZonitoVFX)",
+        "id": "rbxassetid://102367309102388"
+      },
+      {
+        "name": "Thin Star Outline (@ZonitoVFX)",
+        "id": "rbxassetid://11902268345"
+      },
+      {
+        "name": "Thin Symbol Circle 0 (@ZonitoVFX)",
+        "id": "rbxassetid://16618677089"
+      },
+      {
+        "name": "Three Sided Circle (@ZonitoVFX)",
+        "id": "rbxassetid://12389949289"
+      },
+      {
+        "name": "Three Sided Dotted Target (@ZonitoVFX)",
+        "id": "rbxassetid://224019254"
+      },
+      {
+        "name": "Three Sided Target (@ZonitoVFX)",
+        "id": "rbxassetid://17426553699"
+      },
+      {
+        "name": "Threshold_Twirl_01 (@ZonitoVFX)",
+        "id": "rbxassetid://138099923953963"
+      },
+      {
+        "name": "TigerCircle_01 (@ZonitoVFX)",
+        "id": "rbxassetid://92683650000997"
+      },
+      {
+        "name": "TigerCircle_Clock_01 (@ZonitoVFX)",
+        "id": "rbxassetid://116965592503914"
+      },
+      {
+        "name": "Tire (@ZonitoVFX)",
+        "id": "rbxassetid://12363669800"
+      },
+      {
+        "name": "Tire2 (@ZonitoVFX)",
+        "id": "rbxassetid://12364081650"
+      },
+      {
+        "name": "Top left filled circle (@ZonitoVFX)",
+        "id": "rbxassetid://9563932795"
+      },
+      {
+        "name": "Transparency Overlay (@ZonitoVFX)",
+        "id": "rbxassetid://95513716693179",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "trapezoidal shapes (@ZonitoVFX)",
+        "id": "rbxassetid://12362755653"
+      },
+      {
+        "name": "Triangle Cog Circle (@ZonitoVFX)",
+        "id": "rbxassetid://12403146281"
+      },
+      {
+        "name": "Triangle Hourglass Circle (@ZonitoVFX)",
+        "id": "rbxassetid://17426622391"
+      },
+      {
+        "name": "Triangle Sigil (@ZonitoVFX)",
+        "id": "rbxassetid://12364191712"
+      },
+      {
+        "name": "Two Layers Circle (@ZonitoVFX)",
+        "id": "rbxassetid://12364075145"
+      },
+      {
+        "name": "Two Sided Target (@ZonitoVFX)",
+        "id": "rbxassetid://12362765032"
+      },
+      {
+        "name": "UFOshapedStatic (@ZonitoVFX)",
+        "id": "rbxassetid://89718351305619"
+      },
+      {
+        "name": "Unique Ball 1 4x4 (@ZonitoVFX)",
+        "id": "rbxassetid://100791167815894",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Unique Chromatic Radial 8x8 (@ZonitoVFX)",
+        "id": "rbxassetid://78089798195644",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Unique Radial 8x8 (@ZonitoVFX)",
+        "id": "rbxassetid://73117415911788",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Unique Water Blob 4x4 (@ZonitoVFX)",
+        "id": "rbxassetid://78890310536392",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Vertically Split circle (@ZonitoVFX)",
+        "id": "rbxassetid://12363694442"
+      },
+      {
+        "name": "Wall Clock Circle (@ZonitoVFX)",
+        "id": "rbxassetid://90649252477858"
+      },
+      {
+        "name": "Warped Circle Flip 8x8 (@ZonitoVFX)",
+        "id": "rbxassetid://133302018898797",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Water Ball 4x4 (@ZonitoVFX)",
+        "id": "rbxassetid://70612466200254",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Water Blob 8x8 (@ZonitoVFX)",
+        "id": "rbxassetid://95270010685394",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Water Blob Greyscale 8x8 (@ZonitoVFX)",
+        "id": "rbxassetid://73197068370901",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Water Circle (@ZonitoVFX)",
+        "id": "rbxassetid://95039190584185"
+      },
+      {
+        "name": "Water Circle 15 (@ZonitoVFX)",
+        "id": "rbxassetid://111623010592158"
+      },
+      {
+        "name": "Waveform_001_-_ (@ZonitoVFX)",
+        "id": "rbxassetid://93452518559136"
+      },
+      {
+        "name": "wavy bubble flip 2 8x8 (@ZonitoVFX)",
+        "id": "rbxassetid://117016199782034",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "wavy bubble flip 4x4 (@ZonitoVFX)",
+        "id": "rbxassetid://121597568132490",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "wavy circle (@ZonitoVFX)",
+        "id": "rbxassetid://140448995422099"
+      },
+      {
+        "name": "wavy circular form with parallel lines (@ZonitoVFX)",
+        "id": "rbxassetid://12362685876"
+      },
+      {
+        "name": "Wavy Glowing Electric Magic Circle 4x4 (@ZonitoVFX)",
+        "id": "rbxassetid://75068583085656",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Wavy horizontal lines inside a circle (@ZonitoVFX)",
+        "id": "rbxassetid://12364083458"
+      },
+      {
+        "name": "wavy small ring (@ZonitoVFX)",
+        "id": "rbxassetid://15846262285"
+      },
+      {
+        "name": "wavy small ring 2 (@ZonitoVFX)",
+        "id": "rbxassetid://15846220330"
+      },
+      {
+        "name": "Wavy Water Circle (@ZonitoVFX)",
+        "id": "rbxassetid://125635154866742"
+      },
+      {
+        "name": "WavyCirclesFlipBook (@ZonitoVFX)",
+        "id": "rbxassetid://83627180154255",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "WhiteCircle (@ZonitoVFX)",
+        "id": "rbxassetid://12363695319"
+      },
+      {
+        "name": "Wind Impact Circle (@ZonitoVFX)",
+        "id": "rbxassetid://85362844633530"
+      },
+      {
+        "name": "Wind Lines (@ZonitoVFX)",
+        "id": "rbxassetid://13189665112",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "wire ball frame 4x4 (@ZonitoVFX)",
+        "id": "rbxassetid://105269807079160",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "wire ball frame spinning 4x4 (@ZonitoVFX)",
+        "id": "rbxassetid://136811103075091",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Wireframe 1 (@ZonitoVFX)",
+        "id": "rbxassetid://17635317689"
+      },
+      {
+        "name": "Wireframe 10 (@ZonitoVFX)",
+        "id": "rbxassetid://17635312578"
+      },
+      {
+        "name": "Wireframe 11 (@ZonitoVFX)",
+        "id": "rbxassetid://17635295880"
+      },
+      {
+        "name": "Wireframe 12 (@ZonitoVFX)",
+        "id": "rbxassetid://17635294295"
+      },
+      {
+        "name": "Wireframe 13 (@ZonitoVFX)",
+        "id": "rbxassetid://17635320860"
+      },
+      {
+        "name": "Wireframe 2 (@ZonitoVFX)",
+        "id": "rbxassetid://17635297585"
+      },
+      {
+        "name": "Wireframe 3 (@ZonitoVFX)",
+        "id": "rbxassetid://17635304103"
+      },
+      {
+        "name": "Wireframe 4 (@ZonitoVFX)",
+        "id": "rbxassetid://17635322146"
+      },
+      {
+        "name": "Wireframe 5 (@ZonitoVFX)",
+        "id": "rbxassetid://17635299550"
+      },
+      {
+        "name": "Wireframe 6 (@ZonitoVFX)",
+        "id": "rbxassetid://17635315140"
+      },
+      {
+        "name": "Wireframe 7 (@ZonitoVFX)",
+        "id": "rbxassetid://17635311371"
+      },
+      {
+        "name": "Wireframe 8 (@ZonitoVFX)",
+        "id": "rbxassetid://17635301675"
+      },
+      {
+        "name": "Wireframe 9 (@ZonitoVFX)",
+        "id": "rbxassetid://17635302684"
+      },
+      {
+        "name": "Wispy Sphere 4x4 (@ZonitoVFX)",
+        "id": "rbxassetid://115949955697406",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "worn out ring with a star inside (@ZonitoVFX)",
+        "id": "rbxassetid://12362718461"
+      },
+      {
+        "name": "yin yang brushed (@ZonitoVFX)",
+        "id": "rbxassetid://90442929248276"
+      },
+      {
+        "name": "Ying yang (@ZonitoVFX)",
+        "id": "rbxassetid://12547641625"
+      }
+    ]
+  }
+]

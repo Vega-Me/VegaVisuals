@@ -1,0 +1,92 @@
+[
+  {
+    "name": "Light09",
+    "content": [
+      {
+        "name": "Aura24 (@Light09)",
+        "id": "rbxassetid://94432468003344",
+        "flipbookLayout": "2x2"
+      },
+      {
+        "name": "Aura27 (@Light09)",
+        "id": "rbxassetid://137422781460149",
+        "flipbookLayout": "2x2"
+      },
+      {
+        "name": "Aura30 (@Light09)",
+        "id": "rbxassetid://70514367978796",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Aura41 (@Light09)",
+        "id": "rbxassetid://85818000014622",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Aura43 (@Light09)",
+        "id": "rbxassetid://117632533197133",
+        "flipbookLayout": "2x2"
+      },
+      {
+        "name": "BrolyStar (@Light09)",
+        "id": "rbxassetid://77377738193796"
+      },
+      {
+        "name": "Cross Impact (@Light09)",
+        "id": "rbxassetid://135690160721179",
+        "flipbookLayout": "2x2"
+      },
+      {
+        "name": "FireBeam (@Light09)",
+        "id": "rbxassetid://96850187794446"
+      },
+      {
+        "name": "GradientHit (@Light09)",
+        "id": "rbxassetid://92795794254371",
+        "flipbookLayout": "2x2"
+      },
+      {
+        "name": "GradientHit2 (@Light09)",
+        "id": "rbxassetid://117007319902349",
+        "flipbookLayout": "2x2"
+      },
+      {
+        "name": "GradientHit3 (@Light09)",
+        "id": "rbxassetid://119134101090365",
+        "flipbookLayout": "2x2"
+      },
+      {
+        "name": "GreyScribble2 (@Light09)",
+        "id": "rbxassetid://85687834589929",
+        "flipbookLayout": "2x2"
+      },
+      {
+        "name": "KameLine (@Light09)",
+        "id": "rbxassetid://85107719256526"
+      },
+      {
+        "name": "KameLine2 (@Light09)",
+        "id": "rbxassetid://113440220220839"
+      },
+      {
+        "name": "ScribbleGrey (@Light09)",
+        "id": "rbxassetid://86988108206279",
+        "flipbookLayout": "2x2"
+      },
+      {
+        "name": "ScribbleWhite (@Light09)",
+        "id": "rbxassetid://107681326212935",
+        "flipbookLayout": "2x2"
+      },
+      {
+        "name": "SimplerLine (@Light09)",
+        "id": "rbxassetid://126470998420827"
+      },
+      {
+        "name": "StardustBreaker (@Light09)",
+        "id": "rbxassetid://107291937137909",
+        "flipbookLayout": "8x8"
+      }
+    ]
+  }
+]

@@ -1,0 +1,809 @@
+[
+  {
+    "name": "Swirl",
+    "content": [
+      {
+        "name": "Absorbing Fixed (@ZonitoVFX)",
+        "id": "rbxassetid://116489954770690",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Absorbing LE (@ZonitoVFX)",
+        "id": "rbxassetid://10536262477",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Arrow 1 (@ZonitoVFX)",
+        "id": "rbxassetid://9563929150"
+      },
+      {
+        "name": "Arrow 2 (@ZonitoVFX)",
+        "id": "rbxassetid://9563928814"
+      },
+      {
+        "name": "Blackhole swirl (@ZonitoVFX)",
+        "id": "rbxassetid://73047393905693",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Blank Swirl 1 (@ZonitoVFX)",
+        "id": "rbxassetid://8133326767"
+      },
+      {
+        "name": "Blank Swirl 2 (@ZonitoVFX)",
+        "id": "rbxassetid://12656836563"
+      },
+      {
+        "name": "Blank Swirl 3 (@ZonitoVFX)",
+        "id": "rbxassetid://7447854952"
+      },
+      {
+        "name": "blue swirl (@ZonitoVFX)",
+        "id": "rbxassetid://12362825943"
+      },
+      {
+        "name": "Blurred Swirl (@ZonitoVFX)",
+        "id": "rbxassetid://14590122278"
+      },
+      {
+        "name": "blurred swirl (@ZonitoVFX)",
+        "id": "rbxassetid://110469202363763"
+      },
+      {
+        "name": "blurred swirl2 (@ZonitoVFX)",
+        "id": "rbxassetid://11037470938"
+      },
+      {
+        "name": "Blurred Thick Swirl (@ZonitoVFX)",
+        "id": "rbxassetid://11037475284"
+      },
+      {
+        "name": "bright swirl (@ZonitoVFX)",
+        "id": "rbxassetid://11037471389"
+      },
+      {
+        "name": "cartoonish swirl (@ZonitoVFX)",
+        "id": "rbxassetid://321556991"
+      },
+      {
+        "name": "Charging swirl 2 (@ZonitoVFX)",
+        "id": "rbxassetid://14197070443",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Circular Swirl (@ZonitoVFX)",
+        "id": "rbxassetid://10352554571"
+      },
+      {
+        "name": "Colour removed swirl (@ZonitoVFX)",
+        "id": "rbxassetid://13765047699",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Condensed Swirl (@ZonitoVFX)",
+        "id": "rbxassetid://15232727384"
+      },
+      {
+        "name": "cosmic swirl (@ZonitoVFX)",
+        "id": "rbxassetid://99819905288900"
+      },
+      {
+        "name": "cosmic swirl 2 (@ZonitoVFX)",
+        "id": "rbxassetid://13401485317"
+      },
+      {
+        "name": "cyan swirl (@ZonitoVFX)",
+        "id": "rbxassetid://12362825740"
+      },
+      {
+        "name": "cyan swirl2 (@ZonitoVFX)",
+        "id": "rbxassetid://12362825073"
+      },
+      {
+        "name": "dark blue swirl (@ZonitoVFX)",
+        "id": "rbxassetid://17066801130"
+      },
+      {
+        "name": "dark gray swirl (@ZonitoVFX)",
+        "id": "rbxassetid://136170711471701"
+      },
+      {
+        "name": "Deep Swirl (@ZonitoVFX)",
+        "id": "rbxassetid://12362673556"
+      },
+      {
+        "name": "Distorted Spiked Swirl (@ZonitoVFX)",
+        "id": "rbxassetid://12362684546"
+      },
+      {
+        "name": "Drawn Swirl (@ZonitoVFX)",
+        "id": "rbxassetid://14186707980"
+      },
+      {
+        "name": "Dual Swirl (@ZonitoVFX)",
+        "id": "rbxassetid://917188138"
+      },
+      {
+        "name": "Empty Swirl (@ZonitoVFX)",
+        "id": "rbxassetid://11037472969"
+      },
+      {
+        "name": "Energy Swirl (@ZonitoVFX)",
+        "id": "rbxassetid://91555031263035",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Energy Swirl LE (@ZonitoVFX)",
+        "id": "rbxassetid://97518256801166",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Faint Glowing Chromatic Thin Swirl (@ZonitoVFX)",
+        "id": "rbxassetid://91532131325213"
+      },
+      {
+        "name": "Faint Glowing Thin Swirl (@ZonitoVFX)",
+        "id": "rbxassetid://70842498426410"
+      },
+      {
+        "name": "Fire Swirl (@ZonitoVFX)",
+        "id": "rbxassetid://8581583042"
+      },
+      {
+        "name": "Flipping Swirls 4x4 (@ZonitoVFX)",
+        "id": "rbxassetid://70954704378115",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "foggy swirl (@ZonitoVFX)",
+        "id": "rbxassetid://11037784515"
+      },
+      {
+        "name": "foggy swirl 3 (@ZonitoVFX)",
+        "id": "rbxassetid://11037471932"
+      },
+      {
+        "name": "foggy swirl 4 (@ZonitoVFX)",
+        "id": "rbxassetid://11037478866"
+      },
+      {
+        "name": "foggy swirl2 (@ZonitoVFX)",
+        "id": "rbxassetid://14050423054"
+      },
+      {
+        "name": "Full Foggy Swirl (@ZonitoVFX)",
+        "id": "rbxassetid://14050169911"
+      },
+      {
+        "name": "Full Swirl (@ZonitoVFX)",
+        "id": "rbxassetid://11037474586"
+      },
+      {
+        "name": "Fuller Swirl (@ZonitoVFX)",
+        "id": "rbxassetid://16501446985"
+      },
+      {
+        "name": "fur swirl (@ZonitoVFX)",
+        "id": "rbxassetid://11037470566"
+      },
+      {
+        "name": "Galaxy Swirl (@ZonitoVFX)",
+        "id": "rbxassetid://112418500538896",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Gap filled swirl (@ZonitoVFX)",
+        "id": "rbxassetid://15011471927",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Ghost Swirl (@ZonitoVFX)",
+        "id": "rbxassetid://851544940"
+      },
+      {
+        "name": "Glass Swirl (@ZonitoVFX)",
+        "id": "rbxassetid://100518888489538",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Glowing Swirl (@ZonitoVFX)",
+        "id": "rbxassetid://13989966715",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Glowing Swirl (@ZonitoVFX) 2",
+        "id": "rbxassetid://70787349885775",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Glowing Swirl 2 (@ZonitoVFX)",
+        "id": "rbxassetid://11192758174"
+      },
+      {
+        "name": "golden swirl (@ZonitoVFX)",
+        "id": "rbxassetid://12362825255"
+      },
+      {
+        "name": "gray swirl (@ZonitoVFX)",
+        "id": "rbxassetid://341277531"
+      },
+      {
+        "name": "green swirl (@ZonitoVFX)",
+        "id": "rbxassetid://12362824903"
+      },
+      {
+        "name": "Grey Energy Swirl (@ZonitoVFX)",
+        "id": "rbxassetid://105620597187485"
+      },
+      {
+        "name": "Growing swirl explosion (@ZonitoVFX)",
+        "id": "rbxassetid://16047576636",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Large Swirl (@ZonitoVFX)",
+        "id": "rbxassetid://1233066225"
+      },
+      {
+        "name": "Layered Audio (@ZonitoVFX)",
+        "id": "rbxassetid://12363855306"
+      },
+      {
+        "name": "Layered Audio 10 (@ZonitoVFX)",
+        "id": "rbxassetid://12363857500"
+      },
+      {
+        "name": "Layered Audio 11 (@ZonitoVFX)",
+        "id": "rbxassetid://15264947927"
+      },
+      {
+        "name": "Layered Audio 12 (@ZonitoVFX)",
+        "id": "rbxassetid://12363856104"
+      },
+      {
+        "name": "Layered Audio 13 (@ZonitoVFX)",
+        "id": "rbxassetid://12363855871"
+      },
+      {
+        "name": "Layered Audio 14 (@ZonitoVFX)",
+        "id": "rbxassetid://15416410678"
+      },
+      {
+        "name": "Layered Audio 2 (@ZonitoVFX)",
+        "id": "rbxassetid://12363857176"
+      },
+      {
+        "name": "Layered Audio 3 (@ZonitoVFX)",
+        "id": "rbxassetid://12363854533"
+      },
+      {
+        "name": "Layered Audio 4 (@ZonitoVFX)",
+        "id": "rbxassetid://12363853508"
+      },
+      {
+        "name": "Layered Audio 5 (@ZonitoVFX)",
+        "id": "rbxassetid://12363854289"
+      },
+      {
+        "name": "Layered Audio 6 (@ZonitoVFX)",
+        "id": "rbxassetid://12363857726"
+      },
+      {
+        "name": "Layered Audio 7 (@ZonitoVFX)",
+        "id": "rbxassetid://12363855562"
+      },
+      {
+        "name": "Layered Audio 8 (@ZonitoVFX)",
+        "id": "rbxassetid://12363856995"
+      },
+      {
+        "name": "Layered Audio 9 (@ZonitoVFX)",
+        "id": "rbxassetid://12363852982"
+      },
+      {
+        "name": "light blue swirl (@ZonitoVFX)",
+        "id": "rbxassetid://12362824631"
+      },
+      {
+        "name": "lime swirl (@ZonitoVFX)",
+        "id": "rbxassetid://12362825510"
+      },
+      {
+        "name": "Low-Res Swirl (@ZonitoVFX)",
+        "id": "rbxassetid://11037473245"
+      },
+      {
+        "name": "Medium Water Swirl (@ZonitoVFX)",
+        "id": "rbxassetid://129640137230481",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Orange Energy Swirl (@ZonitoVFX)",
+        "id": "rbxassetid://12362824448"
+      },
+      {
+        "name": "Overlayed swirl (@ZonitoVFX)",
+        "id": "rbxassetid://15755035567",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Painted Fire Swirl (@ZonitoVFX)",
+        "id": "rbxassetid://836035207"
+      },
+      {
+        "name": "Painted White Swirl (@ZonitoVFX)",
+        "id": "rbxassetid://14242386178"
+      },
+      {
+        "name": "purple swirl (@ZonitoVFX)",
+        "id": "rbxassetid://12362824138"
+      },
+      {
+        "name": "realistic swirl (@ZonitoVFX)",
+        "id": "rbxassetid://11037470119"
+      },
+      {
+        "name": "Retro Swirl (@ZonitoVFX)",
+        "id": "rbxassetid://2048097307"
+      },
+      {
+        "name": "Rounded Swirl (@ZonitoVFX)",
+        "id": "rbxassetid://12362693908"
+      },
+      {
+        "name": "Shaded Shiny Swirl (@ZonitoVFX)",
+        "id": "rbxassetid://5171039460"
+      },
+      {
+        "name": "Shaded Swirl (@ZonitoVFX)",
+        "id": "rbxassetid://11037474174"
+      },
+      {
+        "name": "Shaded Wave (@ZonitoVFX)",
+        "id": "rbxassetid://12363854794"
+      },
+      {
+        "name": "Simple Glowing Swirl (@ZonitoVFX)",
+        "id": "rbxassetid://13580356111"
+      },
+      {
+        "name": "Simple Glowing Swirl 2 (@ZonitoVFX)",
+        "id": "rbxassetid://13580356644"
+      },
+      {
+        "name": "Simple Stylized Swirl (@ZonitoVFX)",
+        "id": "rbxassetid://118331182227573"
+      },
+      {
+        "name": "Simplest Swirl (@ZonitoVFX)",
+        "id": "rbxassetid://12614438050"
+      },
+      {
+        "name": "simplistic swirl (@ZonitoVFX)",
+        "id": "rbxassetid://10423611313"
+      },
+      {
+        "name": "simplistic swirl 2 (@ZonitoVFX)",
+        "id": "rbxassetid://281625948"
+      },
+      {
+        "name": "simplistic swirl 3 (@ZonitoVFX)",
+        "id": "rbxassetid://1244829143"
+      },
+      {
+        "name": "Small Swirl (@ZonitoVFX)",
+        "id": "rbxassetid://16510052092"
+      },
+      {
+        "name": "small swirl (@ZonitoVFX)",
+        "id": "rbxassetid://13548578562"
+      },
+      {
+        "name": "Small Watery Swirl (@ZonitoVFX)",
+        "id": "rbxassetid://124967409054278",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Smoke Swirl (@ZonitoVFX)",
+        "id": "rbxassetid://71132652922022",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Smoke Swirl 2 (@ZonitoVFX)",
+        "id": "rbxassetid://15634469903"
+      },
+      {
+        "name": "Smoke Swirl Thin (@ZonitoVFX)",
+        "id": "rbxassetid://94849858570765",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "smoke-like swirl (@ZonitoVFX)",
+        "id": "rbxassetid://14475273913"
+      },
+      {
+        "name": "Space Tech Vortex (@ZonitoVFX)",
+        "id": "rbxassetid://82759514957325",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Spark Vortex (@ZonitoVFX)",
+        "id": "rbxassetid://135336871909366",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Spiked Flower (@ZonitoVFX)",
+        "id": "rbxassetid://12362661645"
+      },
+      {
+        "name": "Spiked Flower 2 (@ZonitoVFX)",
+        "id": "rbxassetid://12362654779"
+      },
+      {
+        "name": "Spiked Spawnlocation (@ZonitoVFX)",
+        "id": "rbxassetid://12362674683"
+      },
+      {
+        "name": "spiky swirl (@ZonitoVFX)",
+        "id": "rbxassetid://17511002885"
+      },
+      {
+        "name": "Spiral Illusion (@ZonitoVFX)",
+        "id": "rbxassetid://122639020165715",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Spiral Illusion 2 (@ZonitoVFX)",
+        "id": "rbxassetid://131715477139301",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Stylized Dragon Swirl (@ZonitoVFX)",
+        "id": "rbxassetid://111637327825426"
+      },
+      {
+        "name": "Stylized Flame Swirl (@ZonitoVFX)",
+        "id": "rbxassetid://109447813202662"
+      },
+      {
+        "name": "Stylized Wind Vortex (@ZonitoVFX)",
+        "id": "rbxassetid://115840471631637"
+      },
+      {
+        "name": "swirl (@ZonitoVFX)",
+        "id": "rbxassetid://13580353396"
+      },
+      {
+        "name": "swirl 10 (@ZonitoVFX)",
+        "id": "rbxassetid://14050133507"
+      },
+      {
+        "name": "swirl 11 (@ZonitoVFX)",
+        "id": "rbxassetid://14050094484"
+      },
+      {
+        "name": "swirl 12 (@ZonitoVFX)",
+        "id": "rbxassetid://14050146678"
+      },
+      {
+        "name": "swirl 5 (@ZonitoVFX)",
+        "id": "rbxassetid://14050102591"
+      },
+      {
+        "name": "swirl 6 (@ZonitoVFX)",
+        "id": "rbxassetid://15265627476"
+      },
+      {
+        "name": "swirl 7 (@ZonitoVFX)",
+        "id": "rbxassetid://12728141088"
+      },
+      {
+        "name": "swirl 8 (@ZonitoVFX)",
+        "id": "rbxassetid://14050124950"
+      },
+      {
+        "name": "swirl 9 (@ZonitoVFX)",
+        "id": "rbxassetid://14050424199"
+      },
+      {
+        "name": "Swirl Again (@ZonitoVFX)",
+        "id": "rbxassetid://13739512481",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Swirl Outline (@ZonitoVFX)",
+        "id": "rbxassetid://106231215266919",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "swirl with a hole on the middle (@ZonitoVFX)",
+        "id": "rbxassetid://14242123773"
+      },
+      {
+        "name": "swirl with a huge gap (@ZonitoVFX)",
+        "id": "rbxassetid://17492085149"
+      },
+      {
+        "name": "swirl with sparkles (@ZonitoVFX)",
+        "id": "rbxassetid://8210105100"
+      },
+      {
+        "name": "swirl2 (@ZonitoVFX)",
+        "id": "rbxassetid://76056597100004"
+      },
+      {
+        "name": "swirl3 (@ZonitoVFX)",
+        "id": "rbxassetid://95981596731268"
+      },
+      {
+        "name": "swirl4 (@ZonitoVFX)",
+        "id": "rbxassetid://126203834853784"
+      },
+      {
+        "name": "Swirling InOut (@ZonitoVFX)",
+        "id": "rbxassetid://111209754502342",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Swirling overlay (@ZonitoVFX)",
+        "id": "rbxassetid://15810716118",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Swirling Slashes (@ZonitoVFX)",
+        "id": "rbxassetid://78007374660873",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Swirling Sparks (@ZonitoVFX)",
+        "id": "rbxassetid://87975821435206",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Swirls1 (@ZonitoVFX)",
+        "id": "rbxassetid://76837787912373"
+      },
+      {
+        "name": "Swirls10 (@ZonitoVFX)",
+        "id": "rbxassetid://105389335615373"
+      },
+      {
+        "name": "Swirls11 (@ZonitoVFX)",
+        "id": "rbxassetid://72531587777063"
+      },
+      {
+        "name": "Swirls12 (@ZonitoVFX)",
+        "id": "rbxassetid://102501924203243",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Swirls13 (@ZonitoVFX)",
+        "id": "rbxassetid://134384899875611"
+      },
+      {
+        "name": "Swirls14 (@ZonitoVFX)",
+        "id": "rbxassetid://138923760615400",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Swirls15 (@ZonitoVFX)",
+        "id": "rbxassetid://125315542080455"
+      },
+      {
+        "name": "Swirls16 (@ZonitoVFX)",
+        "id": "rbxassetid://81909554389446"
+      },
+      {
+        "name": "Swirls17 (@ZonitoVFX)",
+        "id": "rbxassetid://86747291022053",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Swirls18 (@ZonitoVFX)",
+        "id": "rbxassetid://109861185498326"
+      },
+      {
+        "name": "Swirls19 (@ZonitoVFX)",
+        "id": "rbxassetid://131715289371065"
+      },
+      {
+        "name": "Swirls2 (@ZonitoVFX)",
+        "id": "rbxassetid://112534150791266"
+      },
+      {
+        "name": "Swirls20 (@ZonitoVFX)",
+        "id": "rbxassetid://122386861359557"
+      },
+      {
+        "name": "Swirls21 (@ZonitoVFX)",
+        "id": "rbxassetid://121951082575709"
+      },
+      {
+        "name": "Swirls22 (@ZonitoVFX)",
+        "id": "rbxassetid://130275026276053"
+      },
+      {
+        "name": "Swirls23 (@ZonitoVFX)",
+        "id": "rbxassetid://71667687428593"
+      },
+      {
+        "name": "Swirls24 (@ZonitoVFX)",
+        "id": "rbxassetid://113396696715156"
+      },
+      {
+        "name": "Swirls25 (@ZonitoVFX)",
+        "id": "rbxassetid://132104215282447",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Swirls26 (@ZonitoVFX)",
+        "id": "rbxassetid://113851034993546",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Swirls27 (@ZonitoVFX)",
+        "id": "rbxassetid://101795579020586"
+      },
+      {
+        "name": "Swirls28 (@ZonitoVFX)",
+        "id": "rbxassetid://127784224445658"
+      },
+      {
+        "name": "Swirls29 (@ZonitoVFX)",
+        "id": "rbxassetid://135190266136069"
+      },
+      {
+        "name": "Swirls3 (@ZonitoVFX)",
+        "id": "rbxassetid://71471490981713"
+      },
+      {
+        "name": "Swirls30 (@ZonitoVFX)",
+        "id": "rbxassetid://76945224384237"
+      },
+      {
+        "name": "Swirls31 (@ZonitoVFX)",
+        "id": "rbxassetid://131719429354175"
+      },
+      {
+        "name": "Swirls32 (@ZonitoVFX)",
+        "id": "rbxassetid://126210087056584"
+      },
+      {
+        "name": "Swirls33 (@ZonitoVFX)",
+        "id": "rbxassetid://137470528415577"
+      },
+      {
+        "name": "Swirls36 (@ZonitoVFX)",
+        "id": "rbxassetid://74174863626781"
+      },
+      {
+        "name": "Swirls37 (@ZonitoVFX)",
+        "id": "rbxassetid://81599636911424"
+      },
+      {
+        "name": "Swirls38 (@ZonitoVFX)",
+        "id": "rbxassetid://137282478020057"
+      },
+      {
+        "name": "Swirls39 (@ZonitoVFX)",
+        "id": "rbxassetid://123255036338820"
+      },
+      {
+        "name": "Swirls4 (@ZonitoVFX)",
+        "id": "rbxassetid://96804865965117"
+      },
+      {
+        "name": "Swirls5 (@ZonitoVFX)",
+        "id": "rbxassetid://87312114105689",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Swirls6 (@ZonitoVFX)",
+        "id": "rbxassetid://89486235528411"
+      },
+      {
+        "name": "Swirls7 (@ZonitoVFX)",
+        "id": "rbxassetid://110310905039842"
+      },
+      {
+        "name": "Swirls8 (@ZonitoVFX)",
+        "id": "rbxassetid://127505721201182"
+      },
+      {
+        "name": "Swirls9 (@ZonitoVFX)",
+        "id": "rbxassetid://136503215400480"
+      },
+      {
+        "name": "Thick Rounded Swirl (@ZonitoVFX)",
+        "id": "rbxassetid://12362696518"
+      },
+      {
+        "name": "Thick Short Swirl (@ZonitoVFX)",
+        "id": "rbxassetid://123082215907442",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Thick Swirl (@ZonitoVFX)",
+        "id": "rbxassetid://116105100026597",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Thick Swirl 2 (@ZonitoVFX)",
+        "id": "rbxassetid://11037476813"
+      },
+      {
+        "name": "Thicker Swirl (@ZonitoVFX)",
+        "id": "rbxassetid://11037473679"
+      },
+      {
+        "name": "Thin FX (@ZonitoVFX)",
+        "id": "rbxassetid://17113590856",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Thin Line Swirl (@ZonitoVFX)",
+        "id": "rbxassetid://1084969997"
+      },
+      {
+        "name": "thin swirl (@ZonitoVFX)",
+        "id": "rbxassetid://134911108569224"
+      },
+      {
+        "name": "Thin Swirl (@ZonitoVFX)",
+        "id": "rbxassetid://120334411657288",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Thin swirl 3 (@ZonitoVFX)",
+        "id": "rbxassetid://136104048569538",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Thinner Spiked Spawnlocation (@ZonitoVFX)",
+        "id": "rbxassetid://12362671392"
+      },
+      {
+        "name": "Thinning Spiked Swirl (@ZonitoVFX)",
+        "id": "rbxassetid://12362672519"
+      },
+      {
+        "name": "Thinning Swirl (@ZonitoVFX)",
+        "id": "rbxassetid://13928158260"
+      },
+      {
+        "name": "Tiny Swirl (@ZonitoVFX)",
+        "id": "rbxassetid://12362691597"
+      },
+      {
+        "name": "Tri Shuriken (@ZonitoVFX)",
+        "id": "rbxassetid://12362658430"
+      },
+      {
+        "name": "Triangular Spiked Spawnlocation (@ZonitoVFX)",
+        "id": "rbxassetid://12362695688"
+      },
+      {
+        "name": "Triple Swirl Details (@ZonitoVFX)",
+        "id": "rbxassetid://15394187273"
+      },
+      {
+        "name": "Watery Swirl (@ZonitoVFX)",
+        "id": "rbxassetid://97914028323378",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Whole swirl (@ZonitoVFX)",
+        "id": "rbxassetid://17612139917",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Wide Swirl (@ZonitoVFX)",
+        "id": "rbxassetid://12362659321"
+      },
+      {
+        "name": "Windy Swirl (@ZonitoVFX)",
+        "id": "rbxassetid://18568837159"
+      }
+    ]
+  }
+]

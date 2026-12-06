@@ -1,0 +1,1204 @@
+[
+  {
+    "name": "Crescents",
+    "content": [
+      {
+        "name": "Basic (@ZonitoVFX)",
+        "id": "rbxassetid://14242056438"
+      },
+      {
+        "name": "Basic Expanding Crescent (@ZonitoVFX)",
+        "id": "rbxassetid://13350524267",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Blue Crescent (@ZonitoVFX)",
+        "id": "rbxassetid://14117822736",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Blur 2 (@ZonitoVFX)",
+        "id": "rbxassetid://15728405620"
+      },
+      {
+        "name": "Blur 3 (@ZonitoVFX)",
+        "id": "rbxassetid://12402863039"
+      },
+      {
+        "name": "Blurred (@ZonitoVFX)",
+        "id": "rbxassetid://8490559232"
+      },
+      {
+        "name": "Blurry Crescent Water (@ZonitoVFX)",
+        "id": "rbxassetid://118490842148615",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Chromatic (@ZonitoVFX)",
+        "id": "rbxassetid://14200086275"
+      },
+      {
+        "name": "Chromatic2 (@ZonitoVFX)",
+        "id": "rbxassetid://13972642464",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Crescent1 (@ZonitoVFX)",
+        "id": "rbxassetid://17388368201"
+      },
+      {
+        "name": "Crescent10 (@ZonitoVFX)",
+        "id": "rbxassetid://17388367001"
+      },
+      {
+        "name": "Crescent11 (@ZonitoVFX)",
+        "id": "rbxassetid://17388366823"
+      },
+      {
+        "name": "Crescent12 (@ZonitoVFX)",
+        "id": "rbxassetid://17388366674"
+      },
+      {
+        "name": "Crescent13 (@ZonitoVFX)",
+        "id": "rbxassetid://17388366478"
+      },
+      {
+        "name": "Crescent14 (@ZonitoVFX)",
+        "id": "rbxassetid://17388366339"
+      },
+      {
+        "name": "Crescent15 (@ZonitoVFX)",
+        "id": "rbxassetid://17388366135"
+      },
+      {
+        "name": "Crescent16 (@ZonitoVFX)",
+        "id": "rbxassetid://17388366010"
+      },
+      {
+        "name": "Crescent17 (@ZonitoVFX)",
+        "id": "rbxassetid://17388365888"
+      },
+      {
+        "name": "Crescent18 (@ZonitoVFX)",
+        "id": "rbxassetid://17388365742"
+      },
+      {
+        "name": "Crescent19 (@ZonitoVFX)",
+        "id": "rbxassetid://17388365582"
+      },
+      {
+        "name": "Crescent2 (@ZonitoVFX)",
+        "id": "rbxassetid://17388368090"
+      },
+      {
+        "name": "Crescent20 (@ZonitoVFX)",
+        "id": "rbxassetid://17388365404"
+      },
+      {
+        "name": "Crescent21 (@ZonitoVFX)",
+        "id": "rbxassetid://17388365063"
+      },
+      {
+        "name": "Crescent22 (@ZonitoVFX)",
+        "id": "rbxassetid://17388416763"
+      },
+      {
+        "name": "Crescent23 (@ZonitoVFX)",
+        "id": "rbxassetid://17388416918"
+      },
+      {
+        "name": "Crescent24 (@ZonitoVFX)",
+        "id": "rbxassetid://17388417083"
+      },
+      {
+        "name": "Crescent25 (@ZonitoVFX)",
+        "id": "rbxassetid://17388417211"
+      },
+      {
+        "name": "Crescent26 (@ZonitoVFX)",
+        "id": "rbxassetid://17388417332"
+      },
+      {
+        "name": "Crescent27 (@ZonitoVFX)",
+        "id": "rbxassetid://17388444725"
+      },
+      {
+        "name": "Crescent28 (@ZonitoVFX)",
+        "id": "rbxassetid://17388444841"
+      },
+      {
+        "name": "Crescent29 (@ZonitoVFX)",
+        "id": "rbxassetid://17388445124"
+      },
+      {
+        "name": "Crescent3 (@ZonitoVFX)",
+        "id": "rbxassetid://17388367991"
+      },
+      {
+        "name": "Crescent30 (@ZonitoVFX)",
+        "id": "rbxassetid://17388445418"
+      },
+      {
+        "name": "Crescent31 (@ZonitoVFX)",
+        "id": "rbxassetid://17388445570"
+      },
+      {
+        "name": "Crescent32 (@ZonitoVFX)",
+        "id": "rbxassetid://17388445727"
+      },
+      {
+        "name": "Crescent33 (@ZonitoVFX)",
+        "id": "rbxassetid://17388445822"
+      },
+      {
+        "name": "Crescent34 (@ZonitoVFX)",
+        "id": "rbxassetid://17388445951"
+      },
+      {
+        "name": "Crescent35 (@ZonitoVFX)",
+        "id": "rbxassetid://17388446073"
+      },
+      {
+        "name": "Crescent36 (@ZonitoVFX)",
+        "id": "rbxassetid://17388446222"
+      },
+      {
+        "name": "Crescent37 (@ZonitoVFX)",
+        "id": "rbxassetid://17388446327"
+      },
+      {
+        "name": "Crescent38 (@ZonitoVFX)",
+        "id": "rbxassetid://17388446484"
+      },
+      {
+        "name": "Crescent39 (@ZonitoVFX)",
+        "id": "rbxassetid://17388447239"
+      },
+      {
+        "name": "Crescent4 (@ZonitoVFX)",
+        "id": "rbxassetid://17388367856"
+      },
+      {
+        "name": "Crescent5 (@ZonitoVFX)",
+        "id": "rbxassetid://17388367693"
+      },
+      {
+        "name": "Crescent6 (@ZonitoVFX)",
+        "id": "rbxassetid://17388367578"
+      },
+      {
+        "name": "Crescent7 (@ZonitoVFX)",
+        "id": "rbxassetid://17388367459"
+      },
+      {
+        "name": "Crescent8 (@ZonitoVFX)",
+        "id": "rbxassetid://17388367329"
+      },
+      {
+        "name": "Crescent9 (@ZonitoVFX)",
+        "id": "rbxassetid://17388367183"
+      },
+      {
+        "name": "Darkening Crescent (@ZonitoVFX)",
+        "id": "rbxassetid://13237253135",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Detailed (@ZonitoVFX)",
+        "id": "rbxassetid://122460061985642"
+      },
+      {
+        "name": "Dissapearing Crescent (@ZonitoVFX)",
+        "id": "rbxassetid://87180053247428",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Drawn Crescent (@ZonitoVFX)",
+        "id": "rbxassetid://14973797453",
+        "flipbookLayout": "2x2"
+      },
+      {
+        "name": "Energy Crescent (@ZonitoVFX)",
+        "id": "rbxassetid://14006737380",
+        "flipbookLayout": "2x2"
+      },
+      {
+        "name": "Expanding Energy (@ZonitoVFX)",
+        "id": "rbxassetid://13378750401",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Fading Blurred Crescent (@ZonitoVFX)",
+        "id": "rbxassetid://13917040265",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Fading Layered Crescent (@ZonitoVFX)",
+        "id": "rbxassetid://16511756795",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Fading Skinny Crescent (@ZonitoVFX)",
+        "id": "rbxassetid://13405807158",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Fading Small Crescent (@ZonitoVFX)",
+        "id": "rbxassetid://15077160455",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Fancy Crescent (@ZonitoVFX)",
+        "id": "rbxassetid://139364238294193",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Fancy Crescent 2 (@ZonitoVFX)",
+        "id": "rbxassetid://13580370268",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Fast Crescent (@ZonitoVFX)",
+        "id": "rbxassetid://13450910969",
+        "flipbookLayout": "2x2"
+      },
+      {
+        "name": "Fire Crescent (@ZonitoVFX)",
+        "id": "rbxassetid://14028720860",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Firing Crescent (@ZonitoVFX)",
+        "id": "rbxassetid://89057266603649",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Gap Crescent (@ZonitoVFX)",
+        "id": "rbxassetid://117233312299691",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Glowing Faded Crescent (@ZonitoVFX)",
+        "id": "rbxassetid://15124481454",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Grey Fading Crescent (@ZonitoVFX)",
+        "id": "rbxassetid://14106674607",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Growing Crescent (@ZonitoVFX)",
+        "id": "rbxassetid://94349201909210",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Layered 2 (@ZonitoVFX)",
+        "id": "rbxassetid://6250126210"
+      },
+      {
+        "name": "Layered 3 (@ZonitoVFX)",
+        "id": "rbxassetid://13580376896"
+      },
+      {
+        "name": "Layered 4 (@ZonitoVFX)",
+        "id": "rbxassetid://11037066843"
+      },
+      {
+        "name": "LE Crescent Dusty (@ZonitoVFX)",
+        "id": "rbxassetid://113002044854369",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Long Fading Crescent (@ZonitoVFX)",
+        "id": "rbxassetid://16924658929",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Low Res Crescent (@ZonitoVFX)",
+        "id": "rbxassetid://14820074083",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Low Res Expansion (@ZonitoVFX)",
+        "id": "rbxassetid://15076330989",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Low Res Fading Crescent (@ZonitoVFX)",
+        "id": "rbxassetid://12817881196",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "New1 (@ZonitoVFX)",
+        "id": "rbxassetid://12922845759"
+      },
+      {
+        "name": "New10 (@ZonitoVFX)",
+        "id": "rbxassetid://138761801923749"
+      },
+      {
+        "name": "New100 (@ZonitoVFX)",
+        "id": "rbxassetid://12389942313"
+      },
+      {
+        "name": "New101 (@ZonitoVFX)",
+        "id": "rbxassetid://16511969009"
+      },
+      {
+        "name": "New102 (@ZonitoVFX)",
+        "id": "rbxassetid://15268221891"
+      },
+      {
+        "name": "New103 (@ZonitoVFX)",
+        "id": "rbxassetid://18231592394"
+      },
+      {
+        "name": "New104 (@ZonitoVFX)",
+        "id": "rbxassetid://15232758525"
+      },
+      {
+        "name": "New11 (@ZonitoVFX)",
+        "id": "rbxassetid://12386374115"
+      },
+      {
+        "name": "New12 (@ZonitoVFX)",
+        "id": "rbxassetid://8944405134"
+      },
+      {
+        "name": "New121 (@ZonitoVFX)",
+        "id": "rbxassetid://8047796070"
+      },
+      {
+        "name": "New125 (@ZonitoVFX)",
+        "id": "rbxassetid://18453224778"
+      },
+      {
+        "name": "New126 (@ZonitoVFX)",
+        "id": "rbxassetid://8944260642"
+      },
+      {
+        "name": "New127 (@ZonitoVFX)",
+        "id": "rbxassetid://14734941171"
+      },
+      {
+        "name": "New128 (@ZonitoVFX)",
+        "id": "rbxassetid://19000059361"
+      },
+      {
+        "name": "New129 (@ZonitoVFX)",
+        "id": "rbxassetid://9563708138"
+      },
+      {
+        "name": "New13 (@ZonitoVFX)",
+        "id": "rbxassetid://10335155912"
+      },
+      {
+        "name": "New130 (@ZonitoVFX)",
+        "id": "rbxassetid://13492803558"
+      },
+      {
+        "name": "New131 (@ZonitoVFX)",
+        "id": "rbxassetid://8944257586"
+      },
+      {
+        "name": "New132 (@ZonitoVFX)",
+        "id": "rbxassetid://18838818398"
+      },
+      {
+        "name": "New134 (@ZonitoVFX)",
+        "id": "rbxassetid://3916186365"
+      },
+      {
+        "name": "New135 (@ZonitoVFX)",
+        "id": "rbxassetid://17721975843"
+      },
+      {
+        "name": "New136 (@ZonitoVFX)",
+        "id": "rbxassetid://12506449597"
+      },
+      {
+        "name": "New137 (@ZonitoVFX)",
+        "id": "rbxassetid://13280169445"
+      },
+      {
+        "name": "New138 (@ZonitoVFX)",
+        "id": "rbxassetid://1084963972"
+      },
+      {
+        "name": "New139 (@ZonitoVFX)",
+        "id": "rbxassetid://376023896"
+      },
+      {
+        "name": "New14 (@ZonitoVFX)",
+        "id": "rbxassetid://16924973213"
+      },
+      {
+        "name": "New140 (@ZonitoVFX)",
+        "id": "rbxassetid://10927170198"
+      },
+      {
+        "name": "New141 (@ZonitoVFX)",
+        "id": "rbxassetid://13580373276"
+      },
+      {
+        "name": "New142 (@ZonitoVFX)",
+        "id": "rbxassetid://16520870801"
+      },
+      {
+        "name": "New143 (@ZonitoVFX)",
+        "id": "rbxassetid://13695135137"
+      },
+      {
+        "name": "New144 (@ZonitoVFX)",
+        "id": "rbxassetid://14734862876"
+      },
+      {
+        "name": "New145 (@ZonitoVFX)",
+        "id": "rbxassetid://12491910850"
+      },
+      {
+        "name": "New146 (@ZonitoVFX)",
+        "id": "rbxassetid://13556796799"
+      },
+      {
+        "name": "New147 (@ZonitoVFX)",
+        "id": "rbxassetid://5726444189"
+      },
+      {
+        "name": "New148 (@ZonitoVFX)",
+        "id": "rbxassetid://15268219678"
+      },
+      {
+        "name": "New149 (@ZonitoVFX)",
+        "id": "rbxassetid://13367229656"
+      },
+      {
+        "name": "New15 (@ZonitoVFX)",
+        "id": "rbxassetid://12403113489"
+      },
+      {
+        "name": "New150 (@ZonitoVFX)",
+        "id": "rbxassetid://11192866186"
+      },
+      {
+        "name": "New151 (@ZonitoVFX)",
+        "id": "rbxassetid://10558510611"
+      },
+      {
+        "name": "New152 (@Qwinkletee)",
+        "id": "rbxassetid://13539864728"
+      },
+      {
+        "name": "New153 (@ZonitoVFX)",
+        "id": "rbxassetid://7216847656"
+      },
+      {
+        "name": "New154 (@ZonitoVFX)",
+        "id": "rbxassetid://13280160427"
+      },
+      {
+        "name": "New156 (@ZonitoVFX)",
+        "id": "rbxassetid://12491910703"
+      },
+      {
+        "name": "New158 (@ZonitoVFX)",
+        "id": "rbxassetid://6863041721"
+      },
+      {
+        "name": "New159 (@ZonitoVFX)",
+        "id": "rbxassetid://14197927959"
+      },
+      {
+        "name": "New16 (@ZonitoVFX)",
+        "id": "rbxassetid://11037067294"
+      },
+      {
+        "name": "New160 (@ZonitoVFX)",
+        "id": "rbxassetid://7216852306"
+      },
+      {
+        "name": "New161 (@ZonitoVFX)",
+        "id": "rbxassetid://18450708444"
+      },
+      {
+        "name": "New162 (@ZonitoVFX)",
+        "id": "rbxassetid://12491910393"
+      },
+      {
+        "name": "New163 (@ZonitoVFX)",
+        "id": "rbxassetid://15268220856"
+      },
+      {
+        "name": "New164 (@ZonitoVFX)",
+        "id": "rbxassetid://12470406098"
+      },
+      {
+        "name": "New165 (@ZonitoVFX)",
+        "id": "rbxassetid://13280151063"
+      },
+      {
+        "name": "New166 (@ZonitoVFX)",
+        "id": "rbxassetid://11037067793"
+      },
+      {
+        "name": "New167 (@ZonitoVFX)",
+        "id": "rbxassetid://15190416756"
+      },
+      {
+        "name": "New168 (@ZonitoVFX)",
+        "id": "rbxassetid://12402891438"
+      },
+      {
+        "name": "New169 (@ZonitoVFX)",
+        "id": "rbxassetid://10031303479"
+      },
+      {
+        "name": "New170 (@ZonitoVFX)",
+        "id": "rbxassetid://16310651343"
+      },
+      {
+        "name": "New171 (@ZonitoVFX)",
+        "id": "rbxassetid://5700002424"
+      },
+      {
+        "name": "New172 (@ZonitoVFX)",
+        "id": "rbxassetid://11636552631"
+      },
+      {
+        "name": "New173 (@ZonitoVFX)",
+        "id": "rbxassetid://7265755321"
+      },
+      {
+        "name": "New174 (@ZonitoVFX)",
+        "id": "rbxassetid://11037069395"
+      },
+      {
+        "name": "New175 (@ZonitoVFX)",
+        "id": "rbxassetid://10263067827"
+      },
+      {
+        "name": "New176 (@ZonitoVFX)",
+        "id": "rbxassetid://15232761257"
+      },
+      {
+        "name": "New177 (@ZonitoVFX)",
+        "id": "rbxassetid://13366360838"
+      },
+      {
+        "name": "New178 (@ZonitoVFX)",
+        "id": "rbxassetid://6700009083"
+      },
+      {
+        "name": "New179 (@ZonitoVFX)",
+        "id": "rbxassetid://13580369388"
+      },
+      {
+        "name": "New18 (@ZonitoVFX)",
+        "id": "rbxassetid://12363668639"
+      },
+      {
+        "name": "New181 (@ZonitoVFX)",
+        "id": "rbxassetid://13556694436"
+      },
+      {
+        "name": "New182 (@ZonitoVFX)",
+        "id": "rbxassetid://7216847514"
+      },
+      {
+        "name": "New184 (@ZonitoVFX)",
+        "id": "rbxassetid://13366366767"
+      },
+      {
+        "name": "New185 (@ZonitoVFX)",
+        "id": "rbxassetid://1266209505"
+      },
+      {
+        "name": "New186 (@ZonitoVFX)",
+        "id": "rbxassetid://7216852121"
+      },
+      {
+        "name": "New187 (@Qwinkletee)",
+        "id": "rbxassetid://15149886056"
+      },
+      {
+        "name": "New188 (@Qwinkletee)",
+        "id": "rbxassetid://11037068537"
+      },
+      {
+        "name": "New189 (@ZonitoVFX)",
+        "id": "rbxassetid://11037068992"
+      },
+      {
+        "name": "New19 (@ZonitoVFX)",
+        "id": "rbxassetid://15268215353"
+      },
+      {
+        "name": "New190 (@ZonitoVFX)",
+        "id": "rbxassetid://10558425570"
+      },
+      {
+        "name": "New191 (@ZonitoVFX)",
+        "id": "rbxassetid://7415024711"
+      },
+      {
+        "name": "New192 (@ZonitoVFX)",
+        "id": "rbxassetid://12104767407"
+      },
+      {
+        "name": "New193 (@ZonitoVFX)",
+        "id": "rbxassetid://5700002681"
+      },
+      {
+        "name": "New194 (@ZonitoVFX)",
+        "id": "rbxassetid://13580374991"
+      },
+      {
+        "name": "New195 (@ZonitoVFX)",
+        "id": "rbxassetid://7216847765"
+      },
+      {
+        "name": "New196 (@ZonitoVFX)",
+        "id": "rbxassetid://15270200015"
+      },
+      {
+        "name": "New197 (@ZonitoVFX)",
+        "id": "rbxassetid://13388189030"
+      },
+      {
+        "name": "New198 (@ZonitoVFX)",
+        "id": "rbxassetid://8047533775"
+      },
+      {
+        "name": "New199 (@ZonitoVFX)",
+        "id": "rbxassetid://13556736725"
+      },
+      {
+        "name": "New2 (@ZonitoVFX)",
+        "id": "rbxassetid://6897810667"
+      },
+      {
+        "name": "New20 (@ZonitoVFX)",
+        "id": "rbxassetid://16434901408"
+      },
+      {
+        "name": "New200 (@ZonitoVFX)",
+        "id": "rbxassetid://1266209745"
+      },
+      {
+        "name": "New201 (@ZonitoVFX)",
+        "id": "rbxassetid://13272096695"
+      },
+      {
+        "name": "New202 (@ZonitoVFX)",
+        "id": "rbxassetid://18625401193"
+      },
+      {
+        "name": "New203 (@ZonitoVFX)",
+        "id": "rbxassetid://7848213224"
+      },
+      {
+        "name": "New204 (@ZonitoVFX)",
+        "id": "rbxassetid://11037069779"
+      },
+      {
+        "name": "New205 (@ZonitoVFX)",
+        "id": "rbxassetid://12402896266"
+      },
+      {
+        "name": "New206 (@ZonitoVFX)",
+        "id": "rbxassetid://8819682608"
+      },
+      {
+        "name": "New208 (@ZonitoVFX)",
+        "id": "rbxassetid://14163204987"
+      },
+      {
+        "name": "New209 (@ZonitoVFX)",
+        "id": "rbxassetid://14054635072"
+      },
+      {
+        "name": "New21 (@ZonitoVFX)",
+        "id": "rbxassetid://10214381323"
+      },
+      {
+        "name": "New211 (@ZonitoVFX)",
+        "id": "rbxassetid://8077816591"
+      },
+      {
+        "name": "New213 (@ZonitoVFX)",
+        "id": "rbxassetid://7216852206"
+      },
+      {
+        "name": "New215 (@ZonitoVFX)",
+        "id": "rbxassetid://13520098330"
+      },
+      {
+        "name": "New216 (@ZonitoVFX)",
+        "id": "rbxassetid://13556793224"
+      },
+      {
+        "name": "New217 (@ZonitoVFX)",
+        "id": "rbxassetid://13819755999"
+      },
+      {
+        "name": "New219 (@ZonitoVFX)",
+        "id": "rbxassetid://12402858850"
+      },
+      {
+        "name": "New22 (@ZonitoVFX)",
+        "id": "rbxassetid://13269732671"
+      },
+      {
+        "name": "New220 (@ZonitoVFX)",
+        "id": "rbxassetid://12402894729"
+      },
+      {
+        "name": "New221 (@ZonitoVFX)",
+        "id": "rbxassetid://7530718892"
+      },
+      {
+        "name": "New222 (@ZonitoVFX)",
+        "id": "rbxassetid://1266209618"
+      },
+      {
+        "name": "New223 (@ZonitoVFX)",
+        "id": "rbxassetid://9841238252"
+      },
+      {
+        "name": "New224 (@ZonitoVFX)",
+        "id": "rbxassetid://11973936966"
+      },
+      {
+        "name": "New225 (@Qwinkletee)",
+        "id": "rbxassetid://14221277745"
+      },
+      {
+        "name": "New23 (@ZonitoVFX)",
+        "id": "rbxassetid://14765899912"
+      },
+      {
+        "name": "New24 (@ZonitoVFX)",
+        "id": "rbxassetid://135596833550213"
+      },
+      {
+        "name": "New25 (@ZonitoVFX)",
+        "id": "rbxassetid://17223603454"
+      },
+      {
+        "name": "New26 (@ZonitoVFX)",
+        "id": "rbxassetid://8096189152"
+      },
+      {
+        "name": "New27 (@ZonitoVFX)",
+        "id": "rbxassetid://7092071889"
+      },
+      {
+        "name": "New28 (@ZonitoVFX)",
+        "id": "rbxassetid://13688982493"
+      },
+      {
+        "name": "New29 (@ZonitoVFX)",
+        "id": "rbxassetid://11724390442"
+      },
+      {
+        "name": "New3 (@ZonitoVFX)",
+        "id": "rbxassetid://12690450233"
+      },
+      {
+        "name": "New30 (@ZonitoVFX)",
+        "id": "rbxassetid://117762823938872"
+      },
+      {
+        "name": "New31 (@ZonitoVFX)",
+        "id": "rbxassetid://8944251417"
+      },
+      {
+        "name": "New32 (@ZonitoVFX)",
+        "id": "rbxassetid://9563708576"
+      },
+      {
+        "name": "New33 (@ZonitoVFX)",
+        "id": "rbxassetid://9533204017"
+      },
+      {
+        "name": "New34 (@ZonitoVFX)",
+        "id": "rbxassetid://11724291829"
+      },
+      {
+        "name": "New36 (@ZonitoVFX)",
+        "id": "rbxassetid://12706180171"
+      },
+      {
+        "name": "New37 (@ZonitoVFX)",
+        "id": "rbxassetid://10423609590"
+      },
+      {
+        "name": "New38 (@ZonitoVFX)",
+        "id": "rbxassetid://10423599002"
+      },
+      {
+        "name": "New39 (@ZonitoVFX)",
+        "id": "rbxassetid://13712006632"
+      },
+      {
+        "name": "New4 (@ZonitoVFX)",
+        "id": "rbxassetid://551638771"
+      },
+      {
+        "name": "New40 (@ZonitoVFX)",
+        "id": "rbxassetid://18453345631"
+      },
+      {
+        "name": "New41 (@ZonitoVFX)",
+        "id": "rbxassetid://13276348686"
+      },
+      {
+        "name": "New42 (@ZonitoVFX)",
+        "id": "rbxassetid://15552205113"
+      },
+      {
+        "name": "New43 (@ZonitoVFX)",
+        "id": "rbxassetid://8247973361"
+      },
+      {
+        "name": "New44 (@ZonitoVFX)",
+        "id": "rbxassetid://12713358087"
+      },
+      {
+        "name": "New45 (@ZonitoVFX)",
+        "id": "rbxassetid://2058077944"
+      },
+      {
+        "name": "New46 (@ZonitoVFX)",
+        "id": "rbxassetid://16924640817"
+      },
+      {
+        "name": "New47 (@ZonitoVFX)",
+        "id": "rbxassetid://1084977655"
+      },
+      {
+        "name": "New49 (@ZonitoVFX)",
+        "id": "rbxassetid://1084996536"
+      },
+      {
+        "name": "New5 (@ZonitoVFX)",
+        "id": "rbxassetid://11037486231"
+      },
+      {
+        "name": "New50 (@ZonitoVFX)",
+        "id": "rbxassetid://13388206804"
+      },
+      {
+        "name": "New51 (@ZonitoVFX)",
+        "id": "rbxassetid://12386371530"
+      },
+      {
+        "name": "New52 (@ZonitoVFX)",
+        "id": "rbxassetid://13556795459"
+      },
+      {
+        "name": "New53 (@ZonitoVFX)",
+        "id": "rbxassetid://15268211593"
+      },
+      {
+        "name": "New54 (@ZonitoVFX)",
+        "id": "rbxassetid://13580336752"
+      },
+      {
+        "name": "New55 (@ZonitoVFX)",
+        "id": "rbxassetid://15694390666"
+      },
+      {
+        "name": "New56 (@ZonitoVFX)",
+        "id": "rbxassetid://14322954718"
+      },
+      {
+        "name": "New57 (@ZonitoVFX)",
+        "id": "rbxassetid://15510257064"
+      },
+      {
+        "name": "New58 (@ZonitoVFX)",
+        "id": "rbxassetid://80239165383797"
+      },
+      {
+        "name": "New59 (@ZonitoVFX)",
+        "id": "rbxassetid://13539863591"
+      },
+      {
+        "name": "New6 (@ZonitoVFX)",
+        "id": "rbxassetid://12402878232"
+      },
+      {
+        "name": "New60 (@ZonitoVFX)",
+        "id": "rbxassetid://13938473088"
+      },
+      {
+        "name": "New61 (@ZonitoVFX)",
+        "id": "rbxassetid://90157353623073"
+      },
+      {
+        "name": "New62 (@ZonitoVFX)",
+        "id": "rbxassetid://82073447716302"
+      },
+      {
+        "name": "New63 (@ZonitoVFX)",
+        "id": "rbxassetid://18453206591"
+      },
+      {
+        "name": "New64 (@ZonitoVFX)",
+        "id": "rbxassetid://15683692190"
+      },
+      {
+        "name": "New65 (@ZonitoVFX)",
+        "id": "rbxassetid://15683693744"
+      },
+      {
+        "name": "New66 (@ZonitoVFX)",
+        "id": "rbxassetid://13832097149"
+      },
+      {
+        "name": "New67 (@ZonitoVFX)",
+        "id": "rbxassetid://8084911316"
+      },
+      {
+        "name": "New69 (@ZonitoVFX)",
+        "id": "rbxassetid://10365549704"
+      },
+      {
+        "name": "New70 (@ZonitoVFX)",
+        "id": "rbxassetid://15811547630"
+      },
+      {
+        "name": "New71 (@ZonitoVFX)",
+        "id": "rbxassetid://6569118042"
+      },
+      {
+        "name": "New72 (@ZonitoVFX)",
+        "id": "rbxassetid://16445026823"
+      },
+      {
+        "name": "New73 (@ZonitoVFX)",
+        "id": "rbxassetid://11037501236"
+      },
+      {
+        "name": "New74 (@ZonitoVFX)",
+        "id": "rbxassetid://10195815698"
+      },
+      {
+        "name": "New75 (@ZonitoVFX)",
+        "id": "rbxassetid://11037782236"
+      },
+      {
+        "name": "New76 (@ZonitoVFX)",
+        "id": "rbxassetid://9541054718"
+      },
+      {
+        "name": "New77 (@ZonitoVFX)",
+        "id": "rbxassetid://8821337290"
+      },
+      {
+        "name": "New78 (@ZonitoVFX)",
+        "id": "rbxassetid://8944247946"
+      },
+      {
+        "name": "New79 (@ZonitoVFX)",
+        "id": "rbxassetid://8618373035"
+      },
+      {
+        "name": "New8 (@ZonitoVFX)",
+        "id": "rbxassetid://16370338279"
+      },
+      {
+        "name": "New80 (@ZonitoVFX)",
+        "id": "rbxassetid://9670499279"
+      },
+      {
+        "name": "New81 (@ZonitoVFX)",
+        "id": "rbxassetid://11669829539"
+      },
+      {
+        "name": "New82 (@ZonitoVFX)",
+        "id": "rbxassetid://16511965818"
+      },
+      {
+        "name": "New83 (@Qwinkletee)",
+        "id": "rbxassetid://15232756680"
+      },
+      {
+        "name": "New84 (@ZonitoVFX)",
+        "id": "rbxassetid://18450683871"
+      },
+      {
+        "name": "New85 (@ZonitoVFX)",
+        "id": "rbxassetid://4543893907"
+      },
+      {
+        "name": "New86 (@ZonitoVFX)",
+        "id": "rbxassetid://8187307109"
+      },
+      {
+        "name": "New87 (@ZonitoVFX)",
+        "id": "rbxassetid://6246398215"
+      },
+      {
+        "name": "New89 (@Qwinkletee)",
+        "id": "rbxassetid://17612135754"
+      },
+      {
+        "name": "New9 (@ZonitoVFX)",
+        "id": "rbxassetid://10352551950"
+      },
+      {
+        "name": "New90 (@Qwinkletee)",
+        "id": "rbxassetid://17612097993"
+      },
+      {
+        "name": "New91 (@Qwinkletee)",
+        "id": "rbxassetid://96351874787069"
+      },
+      {
+        "name": "New92 (@Qwinkletee)",
+        "id": "rbxassetid://87520821677529"
+      },
+      {
+        "name": "New93 (@Qwinkletee)",
+        "id": "rbxassetid://127353288690632"
+      },
+      {
+        "name": "New94 (@ZonitoVFX)",
+        "id": "rbxassetid://9563708852"
+      },
+      {
+        "name": "New95 (@ZonitoVFX)",
+        "id": "rbxassetid://11037286476"
+      },
+      {
+        "name": "New96 (@ZonitoVFX)",
+        "id": "rbxassetid://10335159416"
+      },
+      {
+        "name": "New97 (@ZonitoVFX)",
+        "id": "rbxassetid://7387037753"
+      },
+      {
+        "name": "New98 (@ZonitoVFX)",
+        "id": "rbxassetid://7387058218"
+      },
+      {
+        "name": "New99 (@ZonitoVFX)",
+        "id": "rbxassetid://14187131206"
+      },
+      {
+        "name": "Noisy Crescents (@ZonitoVFX)",
+        "id": "rbxassetid://76060187978111",
+        "flipbookLayout": "2x2"
+      },
+      {
+        "name": "Noisy Fading Crescent (@ZonitoVFX)",
+        "id": "rbxassetid://86398684443004",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Onesided Crescent (@ZonitoVFX)",
+        "id": "rbxassetid://13393479327",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Onesided Crescent Expansion (@ZonitoVFX)",
+        "id": "rbxassetid://13550807043",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Orange Crescent (@ZonitoVFX)",
+        "id": "rbxassetid://14083067299",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Pixelled Crescent (@ZonitoVFX)",
+        "id": "rbxassetid://14522749246",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Quick Crescent (@ZonitoVFX)",
+        "id": "rbxassetid://12018086505",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Seamless Crescent (@ZonitoVFX)",
+        "id": "rbxassetid://14186183265",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Shadow (@ZonitoVFX)",
+        "id": "rbxassetid://9324968005"
+      },
+      {
+        "name": "Smoked Crescent (@ZonitoVFX)",
+        "id": "rbxassetid://16511002856",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Smokey Crescent (@ZonitoVFX)",
+        "id": "rbxassetid://17085222506",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Smoother Fading Slash (@ZonitoVFX)",
+        "id": "rbxassetid://13412718273",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Thin (@ZonitoVFX)",
+        "id": "rbxassetid://107279202345971"
+      },
+      {
+        "name": "Thin Fading Crescent 2 (@ZonitoVFX)",
+        "id": "rbxassetid://16940415246",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Thin Glowing Line (@ZonitoVFX)",
+        "id": "rbxassetid://133464665351316",
+        "flipbookLayout": "2x2"
+      },
+      {
+        "name": "Thin Pulse (@ZonitoVFX)",
+        "id": "rbxassetid://12169768457",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Thinner Crescent Fading (@ZonitoVFX)",
+        "id": "rbxassetid://12194043668",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Top (@ZonitoVFX)",
+        "id": "rbxassetid://13280227271"
+      },
+      {
+        "name": "Two (@ZonitoVFX)",
+        "id": "rbxassetid://13548576250"
+      },
+      {
+        "name": "Very Thin Crescent (@ZonitoVFX)",
+        "id": "rbxassetid://13553050928",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Water (@Qwinkletee)",
+        "id": "rbxassetid://77775297425294"
+      },
+      {
+        "name": "Watery Crescent (@ZonitoVFX)",
+        "id": "rbxassetid://82798669195289",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Wind Crescent (@ZonitoVFX)",
+        "id": "rbxassetid://13580347517",
+        "flipbookLayout": "4x4"
+      }
+    ]
+  }
+]

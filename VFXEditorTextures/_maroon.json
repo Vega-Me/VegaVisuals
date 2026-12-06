@@ -1,0 +1,32 @@
+[
+  {
+    "name": "_maroon",
+    "content": [
+      {
+        "name": "Blurred Glowing Slash (@_maroon)",
+        "id": "rbxassetid://140405538853166",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Maroon Ember 1 (@_maroon)",
+        "id": "rbxassetid://97922883255649",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Maroon Ember 2 (@_maroon)",
+        "id": "rbxassetid://97374425539458",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Maroon Firey Slash (@_maroon)",
+        "id": "rbxassetid://81169998666591",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Maroon Ground Crack (@_maroon)",
+        "id": "rbxassetid://106964246716821",
+        "flipbookLayout": "4x4"
+      }
+    ]
+  }
+]

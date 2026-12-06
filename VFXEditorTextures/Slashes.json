@@ -1,0 +1,1346 @@
+[
+  {
+    "name": "Slashes",
+    "content": [
+      {
+        "name": "360 Slash (@ZonitoVFX)",
+        "id": "rbxassetid://76655342066208",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "360 Slash 2 (@ZonitoVFX)",
+        "id": "rbxassetid://74195762101554",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "AOE Slash (@ZonitoVFX)",
+        "id": "rbxassetid://15606777441",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "AOE Slash 2 (@ZonitoVFX)",
+        "id": "rbxassetid://15441079125",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "AOE Slash 3 (@ZonitoVFX)",
+        "id": "rbxassetid://13603608421",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Black n White Slash (@ZonitoVFX)",
+        "id": "rbxassetid://14721383428",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Black Slash (@ZonitoVFX)",
+        "id": "rbxassetid://15640022727",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Blue Slash (@ZonitoVFX)",
+        "id": "rbxassetid://13780281187",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Blue Slash (@ZonitoVFX) 2",
+        "id": "rbxassetid://81172090013378",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Blurple Slash (@ZonitoVFX)",
+        "id": "rbxassetid://13805828128",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Blurred Slash (@ZonitoVFX)",
+        "id": "rbxassetid://17087191375",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Blurry Slash (@ZonitoVFX)",
+        "id": "rbxassetid://123522575031715",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Blurry Thin Chromatic Slash (@ZonitoVFX)",
+        "id": "rbxassetid://137271201477981",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Chromatic Energy Slash (@ZonitoVFX)",
+        "id": "rbxassetid://77965205489008",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Chromatic Glitching Line Slash (@ZonitoVFX)",
+        "id": "rbxassetid://84324997861606",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Chromatic Glowing Slash (@ZonitoVFX)",
+        "id": "rbxassetid://125392484648382",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Chromatic Shaded Slash (@ZonitoVFX)",
+        "id": "rbxassetid://95185012543861",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Chromatic Slash (@ZonitoVFX)",
+        "id": "rbxassetid://131352525551508",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Chromatic Slash (@ZonitoVFX) 2",
+        "id": "rbxassetid://135667646891512",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Chromatic Slash 1 (@ZonitoVFX)",
+        "id": "rbxassetid://115619822404280",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Chromatic Slash 2 (@ZonitoVFX)",
+        "id": "rbxassetid://73162633982558",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Chromatic Slash 3 (@ZonitoVFX)",
+        "id": "rbxassetid://129912486431894",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Chromatic Slash 4 (@ZonitoVFX)",
+        "id": "rbxassetid://105127588352883",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Chromatic Slash 5 (@ZonitoVFX)",
+        "id": "rbxassetid://73722668960906",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Chromatic Swap Energy Slash (@ZonitoVFX)",
+        "id": "rbxassetid://94179440426423",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Clean Slash (@ZonitoVFX)",
+        "id": "rbxassetid://106026865867667",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Clean Solid Dark Slash (@ZonitoVFX)",
+        "id": "rbxassetid://96539412839713",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Colored Water Slash (@ZonitoVFX)",
+        "id": "rbxassetid://90722344408573",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Coloured Slash (@ZonitoVFX)",
+        "id": "rbxassetid://15374461494",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Colourful Slash (@ZonitoVFX)",
+        "id": "rbxassetid://71653090105281",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Crayon Slash (@ZonitoVFX)",
+        "id": "rbxassetid://121925926852545",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Dark Blue Slash (@ZonitoVFX)",
+        "id": "rbxassetid://132395520838872",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Dark Glitchy Chromatic Slash (@ZonitoVFX)",
+        "id": "rbxassetid://71395313051147",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Dark Glowing Energy Slash (@ZonitoVFX)",
+        "id": "rbxassetid://130966341311174",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Dark Sketched Slash (@ZonitoVFX)",
+        "id": "rbxassetid://16761119102",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Dark Slash (@ZonitoVFX)",
+        "id": "rbxassetid://83450112691185",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Darkness Slash (@ZonitoVFX)",
+        "id": "rbxassetid://133739394432473",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Diagonal Slash (@ZonitoVFX)",
+        "id": "rbxassetid://15441066093",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Dotted Slash (@ZonitoVFX)",
+        "id": "rbxassetid://13804726357",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Drawn Outlined Slash (@ZonitoVFX)",
+        "id": "rbxassetid://15730883980",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Drawn Slash (@ZonitoVFX)",
+        "id": "rbxassetid://89721091901462",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Drawn Slash (@ZonitoVFX) 2",
+        "id": "rbxassetid://80275361728655",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Energy Slash (@ZonitoVFX)",
+        "id": "rbxassetid://13806159635",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Faded Slash (@ZonitoVFX)",
+        "id": "rbxassetid://13580369561",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Fading Dark Slash (@ZonitoVFX)",
+        "id": "rbxassetid://84332905699898",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Fast Slash (@ZonitoVFX)",
+        "id": "rbxassetid://13580369776",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Filled Energy Slash (@ZonitoVFX)",
+        "id": "rbxassetid://13806175054",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Fire Slash 1 (@ZonitoVFX)",
+        "id": "rbxassetid://140014737889744",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Fire Slash 2 (@ZonitoVFX)",
+        "id": "rbxassetid://102469367617599",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Fire Slash 3 (@ZonitoVFX)",
+        "id": "rbxassetid://71704067650627",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Galaxy Slash 1 (@ZonitoVFX)",
+        "id": "rbxassetid://124116643511953",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Galaxy Slash 2 (@ZonitoVFX)",
+        "id": "rbxassetid://81551162539232",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Galaxy Slash 3 (@ZonitoVFX)",
+        "id": "rbxassetid://98183323275280",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Glitching Line Slash (@ZonitoVFX)",
+        "id": "rbxassetid://127744431244136",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Glitchy Chromatic Slash (@ZonitoVFX)",
+        "id": "rbxassetid://96963259443072",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Glowing Angle (@ZonitoVFX)",
+        "id": "rbxassetid://123040837502189",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Glowing Blurred Slash (@ZonitoVFX)",
+        "id": "rbxassetid://87333577017587",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Glowing Dark Slash (@ZonitoVFX)",
+        "id": "rbxassetid://92176785465115",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Glowing Fire Slash (@ZonitoVFX)",
+        "id": "rbxassetid://91414861884931",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Glowing Simple Slash (@ZonitoVFX)",
+        "id": "rbxassetid://84932265458993",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Glowing Simple Slash 2 (@ZonitoVFX)",
+        "id": "rbxassetid://112992912425881",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Glowing Slash (@ZonitoVFX)",
+        "id": "rbxassetid://13580352351",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Glowing Spark Slash (@ZonitoVFX)",
+        "id": "rbxassetid://98549349211436",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Glowing Square Slash (@ZonitoVFX)",
+        "id": "rbxassetid://84478368623578",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Glowing Stylized Energy Slash (@ZonitoVFX)",
+        "id": "rbxassetid://132317034274952",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Golden LE Slash (@ZonitoVFX)",
+        "id": "rbxassetid://10843348496",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Golden Slash (@ZonitoVFX)",
+        "id": "rbxassetid://17000888013",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Grey Slash 1 (@ZonitoVFX)",
+        "id": "rbxassetid://119559786648387",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Grey Slash 2 (@ZonitoVFX)",
+        "id": "rbxassetid://81933089813046",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Grey Slash 3 (@ZonitoVFX)",
+        "id": "rbxassetid://100815195597443",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Grey Slash 4 (@ZonitoVFX)",
+        "id": "rbxassetid://84127812322926",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Grey Slash 5 (@ZonitoVFX)",
+        "id": "rbxassetid://91484430772310",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Grey Slash 6 (@ZonitoVFX)",
+        "id": "rbxassetid://131703689322934",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Greyscale Slash 1 (@ZonitoVFX)",
+        "id": "rbxassetid://16924704235",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Greyscaled Inferno Slash (@ZonitoVFX)",
+        "id": "rbxassetid://14820078557",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Halftone Slash (@ZonitoVFX)",
+        "id": "rbxassetid://109458178949724",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Inferno Slash (@ZonitoVFX)",
+        "id": "rbxassetid://13804657607",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Jagged Slash (@ZonitoVFX)",
+        "id": "rbxassetid://13580350719",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Jagged Slash (@ZonitoVFX) 2",
+        "id": "rbxassetid://71361063421189",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Layered Dark Slash (@ZonitoVFX)",
+        "id": "rbxassetid://13805841956",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Layered Round Slash (@ZonitoVFX)",
+        "id": "rbxassetid://16285219607",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Layered Slash (@ZonitoVFX)",
+        "id": "rbxassetid://9181472195",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Layered Slash whitegreyblack (@ZonitoVFX)",
+        "id": "rbxassetid://13780268621",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "LE Slash (@ZonitoVFX)",
+        "id": "rbxassetid://15271392570",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "LE Slash 2 (@ZonitoVFX)",
+        "id": "rbxassetid://14820090230",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Line Slash (@ZonitoVFX)",
+        "id": "rbxassetid://15270167019",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Line Slash 1 (@ZonitoVFX)",
+        "id": "rbxassetid://82856471581299",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Line Slash 2 (@ZonitoVFX)",
+        "id": "rbxassetid://79866102229542",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Line Slash 3 (@ZonitoVFX)",
+        "id": "rbxassetid://118331368549029",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Line Slash 4 (@ZonitoVFX)",
+        "id": "rbxassetid://119373840389661",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Line Slash 5 (@ZonitoVFX)",
+        "id": "rbxassetid://139253740860582",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Line Slashing (@ZonitoVFX)",
+        "id": "rbxassetid://90770164255552",
+        "flipbookLayout": "2x2"
+      },
+      {
+        "name": "Linear Slash (@ZonitoVFX)",
+        "id": "rbxassetid://16504138094",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Medium Chromatic Slash (@ZonitoVFX)",
+        "id": "rbxassetid://74039042585753",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Medium Glowing Dark Slash (@ZonitoVFX)",
+        "id": "rbxassetid://107491452097107",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Noisy Slash (@ZonitoVFX)",
+        "id": "rbxassetid://109854717749756",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Noisy Slash 3 (@ZonitoVFX)",
+        "id": "rbxassetid://15657359362",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Normal Basic Slash (@ZonitoVFX)",
+        "id": "rbxassetid://138831433653132",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Normal Basic Slash 2 (@ZonitoVFX)",
+        "id": "rbxassetid://125934554957599",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Normal Basic Slash 3 (@ZonitoVFX)",
+        "id": "rbxassetid://101629517034147",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Patchy Crescent (@ZonitoVFX)",
+        "id": "rbxassetid://109326101118222",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Pixel Slash 1 (@ZonitoVFX)",
+        "id": "rbxassetid://91977763860568",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Pixel Slash 2 (@ZonitoVFX)",
+        "id": "rbxassetid://99877251433223",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Polar Slash (@ZonitoVFX)",
+        "id": "rbxassetid://133852922536854",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Repeat Slash (@ZonitoVFX)",
+        "id": "rbxassetid://131625073452369",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Rich Slash (@ZonitoVFX)",
+        "id": "rbxassetid://121393952517457",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Round Slash (@ZonitoVFX)",
+        "id": "rbxassetid://13084191700",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Rounding Slash (@ZonitoVFX)",
+        "id": "rbxassetid://15451516340",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Scarlet Slash (@ZonitoVFX)",
+        "id": "rbxassetid://15547440125",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Shaded Chromatic Slash (@ZonitoVFX)",
+        "id": "rbxassetid://104431763964797",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Shaded Chromatic Slash 2 (@ZonitoVFX)",
+        "id": "rbxassetid://117487421159630",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Shaded Chromatic Slash 3 (@ZonitoVFX)",
+        "id": "rbxassetid://72770250491157",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Shaded Slash 1 (@ZonitoVFX)",
+        "id": "rbxassetid://75247711479210",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Shaded Slash 10 (@ZonitoVFX)",
+        "id": "rbxassetid://116849465974948",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Shaded Slash 11 (@ZonitoVFX)",
+        "id": "rbxassetid://101561328300995",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Shaded Slash 14 (@ZonitoVFX)",
+        "id": "rbxassetid://88404973464701",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Shaded Slash 15 (@ZonitoVFX)",
+        "id": "rbxassetid://136315316167770",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Shaded Slash 16 (@ZonitoVFX)",
+        "id": "rbxassetid://76013724178480",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Shaded Slash 17 (@ZonitoVFX)",
+        "id": "rbxassetid://74423014151204",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Shaded Slash 18 (@ZonitoVFX)",
+        "id": "rbxassetid://119702213596443",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Shaded Slash 19 (@ZonitoVFX)",
+        "id": "rbxassetid://83263477437805",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Shaded Slash 2 (@ZonitoVFX)",
+        "id": "rbxassetid://83683445831101",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Shaded Slash 20 (@ZonitoVFX)",
+        "id": "rbxassetid://138063304806493",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Shaded Slash 21 (@ZonitoVFX)",
+        "id": "rbxassetid://71045195015818",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Shaded Slash 22 (@ZonitoVFX)",
+        "id": "rbxassetid://134226181918698",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Shaded Slash 23 (@ZonitoVFX)",
+        "id": "rbxassetid://99727014400489",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Shaded Slash 24 (@ZonitoVFX)",
+        "id": "rbxassetid://104528372666221",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Shaded Slash 25 (@ZonitoVFX)",
+        "id": "rbxassetid://100317751602936",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Shaded Slash 26 (@ZonitoVFX)",
+        "id": "rbxassetid://94861951141388",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Shaded Slash 27 (@ZonitoVFX)",
+        "id": "rbxassetid://130097206288159",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Shaded Slash 28 (@ZonitoVFX)",
+        "id": "rbxassetid://139123885500807",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Shaded Slash 29 (@ZonitoVFX)",
+        "id": "rbxassetid://118251807413202",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Shaded Slash 3 (@ZonitoVFX)",
+        "id": "rbxassetid://109175499924375",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Shaded Slash 30 (@ZonitoVFX)",
+        "id": "rbxassetid://125226300136414",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Shaded Slash 31 (@ZonitoVFX)",
+        "id": "rbxassetid://129640072915112",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Shaded Slash 32 (@ZonitoVFX)",
+        "id": "rbxassetid://92734188583690",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Shaded Slash 33 (@ZonitoVFX)",
+        "id": "rbxassetid://95407544631692",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Shaded Slash 34 (@ZonitoVFX)",
+        "id": "rbxassetid://98166519752327",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Shaded Slash 35 (@ZonitoVFX)",
+        "id": "rbxassetid://114945404399183",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Shaded Slash 36 (@ZonitoVFX)",
+        "id": "rbxassetid://105733880797585",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Shaded Slash 37 (@ZonitoVFX)",
+        "id": "rbxassetid://82262001551435",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Shaded Slash 38 (@ZonitoVFX)",
+        "id": "rbxassetid://113474313020316",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Shaded Slash 39 (@ZonitoVFX)",
+        "id": "rbxassetid://86826619607510",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Shaded Slash 4 (@ZonitoVFX)",
+        "id": "rbxassetid://81370745056400",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Shaded Slash 40 (@ZonitoVFX)",
+        "id": "rbxassetid://103225460949908",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Shaded Slash 41 (@ZonitoVFX)",
+        "id": "rbxassetid://79737349822939",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Shaded Slash 42 (@ZonitoVFX)",
+        "id": "rbxassetid://120914030499305",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Shaded Slash 43 (@ZonitoVFX)",
+        "id": "rbxassetid://136470222168949",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Shaded Slash 44 (@ZonitoVFX)",
+        "id": "rbxassetid://85960591929408",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Shaded Slash 45 (@ZonitoVFX)",
+        "id": "rbxassetid://102535427668333",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Shaded Slash 46 (@ZonitoVFX)",
+        "id": "rbxassetid://98405518358081",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Shaded Slash 47 (@ZonitoVFX)",
+        "id": "rbxassetid://110724091903733",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Shaded Slash 48 (@ZonitoVFX)",
+        "id": "rbxassetid://132886377224050",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Shaded Slash 49 (@ZonitoVFX)",
+        "id": "rbxassetid://126666286126659",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Shaded Slash 5 (@ZonitoVFX)",
+        "id": "rbxassetid://118897571793559",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Shaded Slash 50 (@ZonitoVFX)",
+        "id": "rbxassetid://104817409304094",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Shaded Slash 6 (@ZonitoVFX)",
+        "id": "rbxassetid://118244592066552",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Shaded Slash 7 (@ZonitoVFX)",
+        "id": "rbxassetid://130482516760381",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Shaded Slash 7 Thicker (@ZonitoVFX)",
+        "id": "rbxassetid://120457052393459",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Shaded Slash 8 (@ZonitoVFX)",
+        "id": "rbxassetid://132917188912055",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Shaded Slash 9 (@ZonitoVFX)",
+        "id": "rbxassetid://99447486690214",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Short Slash 1 (@ZonitoVFX)",
+        "id": "rbxassetid://72026093442655",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Simple Chromatic Slash (@ZonitoVFX)",
+        "id": "rbxassetid://127087388329713",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Simple Dark Slash (@ZonitoVFX)",
+        "id": "rbxassetid://90466536189029",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Simple Medium Chromatic Slash (@ZonitoVFX)",
+        "id": "rbxassetid://85267322690769",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Simple Slash (@ZonitoVFX)",
+        "id": "rbxassetid://13830994797",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Simple Slash (@ZonitoVFX) 2",
+        "id": "rbxassetid://70626665050216",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Simple Slash 2 (@ZonitoVFX)",
+        "id": "rbxassetid://128406796622865",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Simple Small Chromatic Slash (@ZonitoVFX)",
+        "id": "rbxassetid://105915368495700",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Simple Smokey Slash (@ZonitoVFX)",
+        "id": "rbxassetid://92099944816424",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Simple Unlayered Slash (@ZonitoVFX)",
+        "id": "rbxassetid://16940401365",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Simple Wide Dark Slash (@ZonitoVFX)",
+        "id": "rbxassetid://136336100439013",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Sketched Slash (@ZonitoVFX)",
+        "id": "rbxassetid://16761105206",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Slash1 (@ZonitoVFX)",
+        "id": "rbxassetid://17062560458",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Slash10 (@ZonitoVFX)",
+        "id": "rbxassetid://17069520163",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Slash11 (@ZonitoVFX)",
+        "id": "rbxassetid://17069520541",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Slash12 (@ZonitoVFX)",
+        "id": "rbxassetid://17069520876",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Slash13 (@ZonitoVFX)",
+        "id": "rbxassetid://17069521113",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Slash14 (@ZonitoVFX)",
+        "id": "rbxassetid://17069522501",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Slash15 (@ZonitoVFX)",
+        "id": "rbxassetid://17069523504",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Slash16 (@ZonitoVFX)",
+        "id": "rbxassetid://17069553087",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Slash17 (@ZonitoVFX)",
+        "id": "rbxassetid://17069553225",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Slash18 (@ZonitoVFX)",
+        "id": "rbxassetid://17069553571",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Slash19 (@ZonitoVFX)",
+        "id": "rbxassetid://17069553420",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Slash2 (@ZonitoVFX)",
+        "id": "rbxassetid://17062564588",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Slash20 (@ZonitoVFX)",
+        "id": "rbxassetid://17070219282",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Slash21 (@ZonitoVFX)",
+        "id": "rbxassetid://17388321567",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Slash22 (@ZonitoVFX)",
+        "id": "rbxassetid://121148164489745",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Slash23 (@ZonitoVFX)",
+        "id": "rbxassetid://109190615782079",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Slash24 (@ZonitoVFX)",
+        "id": "rbxassetid://113078518155504",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Slash25 (@ZonitoVFX)",
+        "id": "rbxassetid://138307887351883",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Slash26 (@ZonitoVFX)",
+        "id": "rbxassetid://118101158436772",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Slash27 (@ZonitoVFX)",
+        "id": "rbxassetid://83869898921645",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Slash28 (@ZonitoVFX)",
+        "id": "rbxassetid://99925185052573",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Slash29 (@ZonitoVFX)",
+        "id": "rbxassetid://95760739419304",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Slash3 (@ZonitoVFX)",
+        "id": "rbxassetid://17062564754",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Slash31 (@ZonitoVFX)",
+        "id": "rbxassetid://91842381194398",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Slash32 (@ZonitoVFX)",
+        "id": "rbxassetid://109119355334757",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Slash33 (@ZonitoVFX)",
+        "id": "rbxassetid://129396511735929",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Slash34 (@ZonitoVFX)",
+        "id": "rbxassetid://78267222277920",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Slash4 (@ZonitoVFX)",
+        "id": "rbxassetid://17062568640",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Slash5 (@ZonitoVFX)",
+        "id": "rbxassetid://17062568784",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Slash6 (@ZonitoVFX)",
+        "id": "rbxassetid://17069418783",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Slash7 (@ZonitoVFX)",
+        "id": "rbxassetid://17069418990",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Slash8 (@ZonitoVFX)",
+        "id": "rbxassetid://17069519664",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Slash9 (@ZonitoVFX)",
+        "id": "rbxassetid://17069519875",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Slight Shading Slash (@ZonitoVFX)",
+        "id": "rbxassetid://121034388528864",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Small Dark Slash (@ZonitoVFX)",
+        "id": "rbxassetid://73124501841006",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Small Flame Slash (@ZonitoVFX)",
+        "id": "rbxassetid://101469925472369",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Small Glitchy Chromatic Slash (@ZonitoVFX)",
+        "id": "rbxassetid://123007234119221",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Small Rounded Slash (@ZonitoVFX)",
+        "id": "rbxassetid://15145682383",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Small Simple Chromatic Slash (@ZonitoVFX)",
+        "id": "rbxassetid://115084026332573",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Small Slash (@ZonitoVFX)",
+        "id": "rbxassetid://13580362430",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Small Slash (@ZonitoVFX) 2",
+        "id": "rbxassetid://75216686943735",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Smaller Slash (@ZonitoVFX)",
+        "id": "rbxassetid://15110768126",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Smokey Slash 1 (@ZonitoVFX)",
+        "id": "rbxassetid://115519129367487",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Smokey Slash 2 (@ZonitoVFX)",
+        "id": "rbxassetid://99129082742397",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Smooth Glowing Slash (@ZonitoVFX)",
+        "id": "rbxassetid://13580352561",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Solid Dark Slash (@ZonitoVFX)",
+        "id": "rbxassetid://130817789143587",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Spark Slash (@ZonitoVFX)",
+        "id": "rbxassetid://71599203500188",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Square Slash (@ZonitoVFX)",
+        "id": "rbxassetid://109708295005977",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Square Slash 2 (@ZonitoVFX)",
+        "id": "rbxassetid://90021674730302",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Strange Static Slash (@ZonitoVFX)",
+        "id": "rbxassetid://71150882197769",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Strange Stylized Slash (@ZonitoVFX)",
+        "id": "rbxassetid://80282018841259",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Strange Stylized Slash 2 (@ZonitoVFX)",
+        "id": "rbxassetid://99293561449709",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Stylized Dark Energy Slash (@ZonitoVFX)",
+        "id": "rbxassetid://109058369881332",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Stylized Energy Slash (@ZonitoVFX)",
+        "id": "rbxassetid://93140607979000",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Stylized Fire Slash (@ZonitoVFX)",
+        "id": "rbxassetid://124528317992705",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Thaw Slash 1 (@thawux)",
+        "id": "rbxassetid://108967544246860"
+      },
+      {
+        "name": "Thaw Slash 2 (@thawux)",
+        "id": "rbxassetid://113116577242444"
+      },
+      {
+        "name": "Thaw Slash 3 (@thawux)",
+        "id": "rbxassetid://122147594169660"
+      },
+      {
+        "name": "Thaw Slash 4 (@thawux)",
+        "id": "rbxassetid://136889398201194"
+      },
+      {
+        "name": "Thaw Slash 5 (@thawux)",
+        "id": "rbxassetid://140570653077776"
+      },
+      {
+        "name": "Thaw Slash 6 (@thawux)",
+        "id": "rbxassetid://74614345770705"
+      },
+      {
+        "name": "Thaw Slash 7 (@thawux)",
+        "id": "rbxassetid://79984918570971",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Thick Dark Fire Slash (@limited_qj2)",
+        "id": "rbxassetid://124020904579345",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Thick Dark Slash (@ZonitoVFX)",
+        "id": "rbxassetid://134816804451781",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Thick Fading Slash (@ZonitoVFX)",
+        "id": "rbxassetid://105935863672807",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Thick Flame Slash (@ZonitoVFX)",
+        "id": "rbxassetid://88707519893186",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Thick Flashy Slash (@limited_qj2)",
+        "id": "rbxassetid://95484479669715",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Thick Slash (@ZonitoVFX)",
+        "id": "rbxassetid://13466174548",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Thick Stylized Fire Slash (@limited_qj2)",
+        "id": "rbxassetid://133087069076054",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Thick Wispy Stylized Slash (@limited_qj2)",
+        "id": "rbxassetid://91177557611983",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Thin Basic Slash (@ZonitoVFX)",
+        "id": "rbxassetid://85263893313331",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Thin Blur Chromatic Slash (@ZonitoVFX)",
+        "id": "rbxassetid://114411271060480",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Thin Chromatic Slash (@ZonitoVFX)",
+        "id": "rbxassetid://124418454611041",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Thin Line Slash (@ZonitoVFX)",
+        "id": "rbxassetid://17635402158",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Thin Line Slash 8x8 (@ZonitoVFX)",
+        "id": "rbxassetid://17635401139",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Thin Slash (@ZonitoVFX)",
+        "id": "rbxassetid://16940408555",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Turbulent Slash (@ZonitoVFX)",
+        "id": "rbxassetid://13580357521",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "TV Static Slash (@ZonitoVFX)",
+        "id": "rbxassetid://127099799414921",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Twin Slash (@ZonitoVFX)",
+        "id": "rbxassetid://17612096503",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Unfinished Slash (@ZonitoVFX)",
+        "id": "rbxassetid://13350500478",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Very Pixelated Slash (@ZonitoVFX)",
+        "id": "rbxassetid://13819794054",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Water Slash (@ZonitoVFX)",
+        "id": "rbxassetid://15999331354",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Water Slash (@ZonitoVFX) 2",
+        "id": "rbxassetid://113872215729966",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Water Slash 1 (@ZonitoVFX)",
+        "id": "rbxassetid://96029866958956",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Water Slash 2 (@ZonitoVFX)",
+        "id": "rbxassetid://15081467386",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Water Slash 2 (@ZonitoVFX) 2",
+        "id": "rbxassetid://132379451763059",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Water Slash 3 (@ZonitoVFX)",
+        "id": "rbxassetid://15379124700",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Water Slash 3 (@ZonitoVFX) 2",
+        "id": "rbxassetid://72047749366423",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Water Slash 4 (@ZonitoVFX)",
+        "id": "rbxassetid://112669314917215",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Water Slash 5 (@ZonitoVFX)",
+        "id": "rbxassetid://95870663221025",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Water Slash 6 (@ZonitoVFX)",
+        "id": "rbxassetid://113337891788520",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "White Slash (@ZonitoVFX)",
+        "id": "rbxassetid://13712001094",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Wide Chromatic Slash (@ZonitoVFX)",
+        "id": "rbxassetid://129250574898298",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Wide Dark Slash (@ZonitoVFX)",
+        "id": "rbxassetid://104673447334638",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Wispy Glowing Slash (@ZonitoVFX)",
+        "id": "rbxassetid://121638687248235",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Wispy Slash (@ZonitoVFX)",
+        "id": "rbxassetid://95661643509594",
+        "flipbookLayout": "4x4"
+      }
+    ]
+  }
+]

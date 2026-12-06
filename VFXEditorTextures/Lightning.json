@@ -1,0 +1,1344 @@
+[
+  {
+    "name": "Lightning",
+    "content": [
+      {
+        "name": "AOE Lightning Grey (@ZonitoVFX)",
+        "id": "rbxassetid://14197133127",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Arc Lightning (@ZonitoVFX)",
+        "id": "rbxassetid://12939163871",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Basic Chromatic Thunder Spark (@ZonitoVFX)",
+        "id": "rbxassetid://90243287711388"
+      },
+      {
+        "name": "Basic Heavy Thunder Spark (@ZonitoVFX)",
+        "id": "rbxassetid://137778702549634"
+      },
+      {
+        "name": "Basic Thunder Spark (@ZonitoVFX)",
+        "id": "rbxassetid://111290199087497"
+      },
+      {
+        "name": "Bezier Lightning (@ZonitoVFX)",
+        "id": "rbxassetid://14367526987",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Black flash 1 (@ZonitoVFX)",
+        "id": "rbxassetid://127225310823038",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Black flash 2 (@ZonitoVFX)",
+        "id": "rbxassetid://113685804342215",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Black Lightning Shock 8x8 (@ZonitoVFX)",
+        "id": "rbxassetid://78341135395647",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Blue Lightning (@ZonitoVFX)",
+        "id": "rbxassetid://11593142512",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Blue Orb Lightning (@ZonitoVFX)",
+        "id": "rbxassetid://10767845491",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Blurring Lightning (@ZonitoVFX)",
+        "id": "rbxassetid://13778471930",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Blurry Arc Lightning (@ZonitoVFX)",
+        "id": "rbxassetid://13778464872",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Blurry Chromatic Lightning Jolt 4x4 (@ZonitoVFX)",
+        "id": "rbxassetid://100769589581570",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Bolt 2x2 (@ZonitoVFX)",
+        "id": "rbxassetid://12800313372",
+        "flipbookLayout": "2x2"
+      },
+      {
+        "name": "Breaking Apart Dark (@ZonitoVFX)",
+        "id": "rbxassetid://86661686280797",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Breaking Apart Lightning (@ZonitoVFX)",
+        "id": "rbxassetid://126275989641021",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Breaking Lightning (@ZonitoVFX)",
+        "id": "rbxassetid://9232398267",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Bright Lightning (@ZonitoVFX)",
+        "id": "rbxassetid://9173485470",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Chain Lightning (@ZonitoVFX)",
+        "id": "rbxassetid://14197086122",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Chain Lightning AOE (@ZonitoVFX)",
+        "id": "rbxassetid://10546862157",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Chromatic Bent Lightning Strike 8x8 (@ZonitoVFX)",
+        "id": "rbxassetid://138578435414356",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Chromatic Dark Lightning (@ZonitoVFX)",
+        "id": "rbxassetid://98618135145428",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Chromatic lightning i1 (@ZonitoVFX)",
+        "id": "rbxassetid://127424545722929",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Chromatic lightning i2 (@ZonitoVFX)",
+        "id": "rbxassetid://139139478227931",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Chromatic Lightning Jolt 4x4 (@ZonitoVFX)",
+        "id": "rbxassetid://115389524857108",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Chromatic Lightning Shock 1 8x8 (@ZonitoVFX)",
+        "id": "rbxassetid://126208621423975",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Chromatic Lightning Shock 2 4x4 (@ZonitoVFX)",
+        "id": "rbxassetid://126845960949149",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Chromatic Lightning Shock 4x4 (@ZonitoVFX)",
+        "id": "rbxassetid://139504353969947",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Chromatic Lightning Shock 8x8 (@ZonitoVFX)",
+        "id": "rbxassetid://136146012911365",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Chromatic Lightning Spark 2 4x4 (@ZonitoVFX)",
+        "id": "rbxassetid://84710949381617",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Chromatic Lightning Spark 3 4x4 (@ZonitoVFX)",
+        "id": "rbxassetid://137493898029098",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Chromatic Lightning Spark 4 8x8 (@ZonitoVFX)",
+        "id": "rbxassetid://140684322507163",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Chromatic Lightning Spark 4x4 (@ZonitoVFX)",
+        "id": "rbxassetid://115842495300727",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Chromatic Lightning Spark 5 4x4 (@ZonitoVFX)",
+        "id": "rbxassetid://113843721838025",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Chromatic Lightning Spark 6 4x4 (@ZonitoVFX)",
+        "id": "rbxassetid://139864220786011",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Chromatic Lightning Spark 7 4x4 (@ZonitoVFX)",
+        "id": "rbxassetid://80791144817460",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Chromatic Lightning Spark 8 4x4 (@ZonitoVFX)",
+        "id": "rbxassetid://120444848516218",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Chromatic Lightning Spark 8x8 (@ZonitoVFX)",
+        "id": "rbxassetid://126432043875890",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Chromatic Lightning Spark Impact 4x4 (@ZonitoVFX)",
+        "id": "rbxassetid://127702908392582",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Chromatic Lightning Strike 2 8x8 (@ZonitoVFX)",
+        "id": "rbxassetid://121375253723713",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Chromatic Lightning Strike 4x4 (@ZonitoVFX)",
+        "id": "rbxassetid://113101377496227",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Chromatic strange lightning (@ZonitoVFX)",
+        "id": "rbxassetid://112638787534456",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Circling lightning2 (@ZonitoVFX)",
+        "id": "rbxassetid://14367406033",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Clean Lightning (@ZonitoVFX)",
+        "id": "rbxassetid://104933213624042",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Coloured Lightning 1 (@ZonitoVFX)",
+        "id": "rbxassetid://569507523"
+      },
+      {
+        "name": "Coloured Lightning 10 (@ZonitoVFX)",
+        "id": "rbxassetid://6369896729"
+      },
+      {
+        "name": "Coloured Lightning 11 (@ZonitoVFX)",
+        "id": "rbxassetid://6354867625"
+      },
+      {
+        "name": "Coloured Lightning 12 (@ZonitoVFX)",
+        "id": "rbxassetid://480483982"
+      },
+      {
+        "name": "Coloured Lightning 13 (@ZonitoVFX)",
+        "id": "rbxassetid://243043091"
+      },
+      {
+        "name": "Coloured Lightning 14 (@ZonitoVFX)",
+        "id": "rbxassetid://7948617084"
+      },
+      {
+        "name": "Coloured Lightning 15 (@ZonitoVFX)",
+        "id": "rbxassetid://7948619931"
+      },
+      {
+        "name": "Coloured Lightning 2 (@ZonitoVFX)",
+        "id": "rbxassetid://6963246954"
+      },
+      {
+        "name": "Coloured Lightning 3 (@ZonitoVFX)",
+        "id": "rbxassetid://6963247592"
+      },
+      {
+        "name": "Coloured Lightning 4 (@ZonitoVFX)",
+        "id": "rbxassetid://243043229"
+      },
+      {
+        "name": "Coloured Lightning 5 (@ZonitoVFX)",
+        "id": "rbxassetid://567497792"
+      },
+      {
+        "name": "Coloured Lightning 6 (@ZonitoVFX)",
+        "id": "rbxassetid://7948621618"
+      },
+      {
+        "name": "Coloured Lightning 7 (@ZonitoVFX)",
+        "id": "rbxassetid://7948618410"
+      },
+      {
+        "name": "Coloured Lightning 8 (@ZonitoVFX)",
+        "id": "rbxassetid://278520320"
+      },
+      {
+        "name": "Coloured Lightning 9 (@ZonitoVFX)",
+        "id": "rbxassetid://7948615986"
+      },
+      {
+        "name": "Colourless sparks (@ZonitoVFX)",
+        "id": "rbxassetid://14197130288",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Curved 2x2 Lightning (@ZonitoVFX)",
+        "id": "rbxassetid://12800315821",
+        "flipbookLayout": "2x2"
+      },
+      {
+        "name": "Dark Glow Lightning L (@ZonitoVFX)",
+        "id": "rbxassetid://90909109192803",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Dark Glow Version (@ZonitoVFX)",
+        "id": "rbxassetid://13670411508",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Dark inside lightning (@ZonitoVFX)",
+        "id": "rbxassetid://133251338098969",
+        "flipbookLayout": "2x2"
+      },
+      {
+        "name": "Dark Lightning (@ZonitoVFX)",
+        "id": "rbxassetid://16034333422",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Dark Lightning Bolt 4x4 (@ZonitoVFX)",
+        "id": "rbxassetid://111131922121895",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Dark Lightning Glow Round (@ZonitoVFX)",
+        "id": "rbxassetid://14068947349",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Dark Lightning Jolt 4x4 (@ZonitoVFX)",
+        "id": "rbxassetid://70442057311627",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Dark Lightning Spark 4x4 (@ZonitoVFX)",
+        "id": "rbxassetid://71122977274711",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Dark Lightning Strike 4x4 (@ZonitoVFX)",
+        "id": "rbxassetid://114966117624522",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Dark Round Lightning (@ZonitoVFX)",
+        "id": "rbxassetid://132799872893839",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Dark shadow linear lightning 2 (@ZonitoVFX)",
+        "id": "rbxassetid://11861841517",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Deep Blue Lightning (@ZonitoVFX)",
+        "id": "rbxassetid://10546953217",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Diagonal LE Lightning 2 (@ZonitoVFX)",
+        "id": "rbxassetid://12939135233",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Diagonal Lightning 2 (@ZonitoVFX)",
+        "id": "rbxassetid://138353277257048",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Diamond Burst (@ZonitoVFX)",
+        "id": "rbxassetid://127905207342396",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Different Lightning (@ZonitoVFX)",
+        "id": "rbxassetid://140718057216444",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Double Lightning (@ZonitoVFX)",
+        "id": "rbxassetid://130816273370709",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Drawn Lightning 2x2 (@ZonitoVFX)",
+        "id": "rbxassetid://12800316456",
+        "flipbookLayout": "2x2"
+      },
+      {
+        "name": "Expanding Realism (@ZonitoVFX)",
+        "id": "rbxassetid://10546914001",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Fancy Spinning Lightning (@ZonitoVFX)",
+        "id": "rbxassetid://125214381397274",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Fast Lightning (@ZonitoVFX)",
+        "id": "rbxassetid://16503943370",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Flashing Lightning (@ZonitoVFX)",
+        "id": "rbxassetid://11862032588",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Flickering lightning (@ZonitoVFX)",
+        "id": "rbxassetid://72147769146797",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Flickering line of lightning (@ZonitoVFX)",
+        "id": "rbxassetid://13771935078",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Foursided Lightning (@ZonitoVFX)",
+        "id": "rbxassetid://100512814535493",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Glowing Black Lightning Shock 8x8 (@ZonitoVFX)",
+        "id": "rbxassetid://82190074337602",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Glowing Chromatic Lightning Spark 4x4 (@ZonitoVFX)",
+        "id": "rbxassetid://134032960413584",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Glowing Chromatic Spark 8x8 (@ZonitoVFX)",
+        "id": "rbxassetid://117162671770782",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Glowing Detailed Lightning 8x8 (@ZonitoVFX)",
+        "id": "rbxassetid://14197083420",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Glowing Lightning Shock 2x2 (@ZonitoVFX)",
+        "id": "rbxassetid://81949933192755",
+        "flipbookLayout": "2x2"
+      },
+      {
+        "name": "Glowing Lightning Shock 8x8 (@ZonitoVFX)",
+        "id": "rbxassetid://120345380857184",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Glowing Lightning Spark 1 4x4 (@ZonitoVFX)",
+        "id": "rbxassetid://97440557104928",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Glowing Lightning Spark 4x4 (@ZonitoVFX)",
+        "id": "rbxassetid://137980368276753",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Glowing Saturated LE (@ZonitoVFX)",
+        "id": "rbxassetid://10546888337",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Greyscale Lightning 1 (@ZonitoVFX)",
+        "id": "rbxassetid://12626820807"
+      },
+      {
+        "name": "Greyscale Lightning 10 (@ZonitoVFX)",
+        "id": "rbxassetid://8223451413"
+      },
+      {
+        "name": "Greyscale Lightning 11 (@ZonitoVFX)",
+        "id": "rbxassetid://11736666805"
+      },
+      {
+        "name": "Greyscale Lightning 12 (@ZonitoVFX)",
+        "id": "rbxassetid://14198039702"
+      },
+      {
+        "name": "Greyscale Lightning 13 (@ZonitoVFX)",
+        "id": "rbxassetid://12781881514"
+      },
+      {
+        "name": "Greyscale Lightning 14 (@ZonitoVFX)",
+        "id": "rbxassetid://1084959583"
+      },
+      {
+        "name": "Greyscale Lightning 15 (@ZonitoVFX)",
+        "id": "rbxassetid://12402856928"
+      },
+      {
+        "name": "Greyscale Lightning 16 (@ZonitoVFX)",
+        "id": "rbxassetid://8944326677"
+      },
+      {
+        "name": "Greyscale Lightning 17 (@ZonitoVFX)",
+        "id": "rbxassetid://332491482"
+      },
+      {
+        "name": "Greyscale Lightning 18 (@ZonitoVFX)",
+        "id": "rbxassetid://6479313834"
+      },
+      {
+        "name": "Greyscale Lightning 19 (@ZonitoVFX)",
+        "id": "rbxassetid://12402855052"
+      },
+      {
+        "name": "Greyscale Lightning 2 (@ZonitoVFX)",
+        "id": "rbxassetid://5210454496"
+      },
+      {
+        "name": "Greyscale Lightning 20 (@ZonitoVFX)",
+        "id": "rbxassetid://6127835958"
+      },
+      {
+        "name": "Greyscale Lightning 21 (@ZonitoVFX)",
+        "id": "rbxassetid://13477491866"
+      },
+      {
+        "name": "Greyscale Lightning 22 (@ZonitoVFX)",
+        "id": "rbxassetid://243098098"
+      },
+      {
+        "name": "Greyscale Lightning 23 (@ZonitoVFX)",
+        "id": "rbxassetid://280271984"
+      },
+      {
+        "name": "Greyscale Lightning 24 (@ZonitoVFX)",
+        "id": "rbxassetid://914595092"
+      },
+      {
+        "name": "Greyscale Lightning 25 (@ZonitoVFX)",
+        "id": "rbxassetid://8944323917"
+      },
+      {
+        "name": "Greyscale Lightning 26 (@ZonitoVFX)",
+        "id": "rbxassetid://7216850429"
+      },
+      {
+        "name": "Greyscale Lightning 27 (@ZonitoVFX)",
+        "id": "rbxassetid://8944317062"
+      },
+      {
+        "name": "Greyscale Lightning 28 (@ZonitoVFX)",
+        "id": "rbxassetid://8189653993"
+      },
+      {
+        "name": "Greyscale Lightning 29 (@ZonitoVFX)",
+        "id": "rbxassetid://8944330604"
+      },
+      {
+        "name": "Greyscale Lightning 3 (@ZonitoVFX)",
+        "id": "rbxassetid://10395250849"
+      },
+      {
+        "name": "Greyscale Lightning 30 (@ZonitoVFX)",
+        "id": "rbxassetid://1463939561"
+      },
+      {
+        "name": "Greyscale Lightning 31 (@ZonitoVFX)",
+        "id": "rbxassetid://11037511953"
+      },
+      {
+        "name": "Greyscale Lightning 32 (@ZonitoVFX)",
+        "id": "rbxassetid://125780429587180"
+      },
+      {
+        "name": "Greyscale Lightning 4 (@ZonitoVFX)",
+        "id": "rbxassetid://15267598529"
+      },
+      {
+        "name": "Greyscale Lightning 5 (@ZonitoVFX)",
+        "id": "rbxassetid://8187307323"
+      },
+      {
+        "name": "Greyscale Lightning 6 (@ZonitoVFX)",
+        "id": "rbxassetid://1084959312"
+      },
+      {
+        "name": "Greyscale Lightning 7 (@ZonitoVFX)",
+        "id": "rbxassetid://1084959112"
+      },
+      {
+        "name": "Greyscale Lightning 8 (@ZonitoVFX)",
+        "id": "rbxassetid://2719787647"
+      },
+      {
+        "name": "Greyscale Lightning 9 (@ZonitoVFX)",
+        "id": "rbxassetid://12402856027"
+      },
+      {
+        "name": "Greyscaled No LE Lightning (@ZonitoVFX)",
+        "id": "rbxassetid://16503876723",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "High Glow 2x2 (@ZonitoVFX)",
+        "id": "rbxassetid://11189071174",
+        "flipbookLayout": "2x2"
+      },
+      {
+        "name": "High Glow Lightning (@ZonitoVFX)",
+        "id": "rbxassetid://14197139100",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "High Pixel Lightning (@ZonitoVFX)",
+        "id": "rbxassetid://11864126141",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "High Pixel Lightning 2 (@ZonitoVFX)",
+        "id": "rbxassetid://11864126298",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Inverted flat lightning (@ZonitoVFX)",
+        "id": "rbxassetid://128541726613667",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Inverted lightning overlay (@ZonitoVFX)",
+        "id": "rbxassetid://80106878786029",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "LE Blue Lightning (@ZonitoVFX)",
+        "id": "rbxassetid://12231042454",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "LE Light Blue (@ZonitoVFX)",
+        "id": "rbxassetid://10258532371",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Light Grey Lightning (@ZonitoVFX)",
+        "id": "rbxassetid://89116956652289",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Lightning Beam (@ZonitoVFX)",
+        "id": "rbxassetid://15317802227",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Lightning blast (@ZonitoVFX)",
+        "id": "rbxassetid://92768572926768",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Lightning Bolt Zap Emoji 4x4 (@ZonitoVFX)",
+        "id": "rbxassetid://136917901932499",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Lightning Bursting Up 4x4 (@ZonitoVFX)",
+        "id": "rbxassetid://138801624540634",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Lightning emoji (@ZonitoVFX)",
+        "id": "rbxassetid://92009790060817",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Lightning glow slow (@ZonitoVFX)",
+        "id": "rbxassetid://14197135879",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Lightning Impact (@ZonitoVFX)",
+        "id": "rbxassetid://14366190868",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Lightning Impact 2 (@ZonitoVFX)",
+        "id": "rbxassetid://14953431234",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Lightning impact 2 (@ZonitoVFX)",
+        "id": "rbxassetid://125495493425085",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Lightning Impact LE (@ZonitoVFX)",
+        "id": "rbxassetid://10524184224",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Lightning Line 2x2 (@ZonitoVFX)",
+        "id": "rbxassetid://12800316260",
+        "flipbookLayout": "2x2"
+      },
+      {
+        "name": "Lightning Orb (@ZonitoVFX)",
+        "id": "rbxassetid://18765294301",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Lightning Radius (@ZonitoVFX)",
+        "id": "rbxassetid://15011441052",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Lightning recreation (@ZonitoVFX)",
+        "id": "rbxassetid://14999219540",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Lightning Scribble 4x4 (@ZonitoVFX)",
+        "id": "rbxassetid://137202180073755",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Lightning Shock 8x8 (@ZonitoVFX)",
+        "id": "rbxassetid://92476581229777",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Lightning Spark 4x4 (@ZonitoVFX)",
+        "id": "rbxassetid://127057910167957",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Lightning Storm (@ZonitoVFX)",
+        "id": "rbxassetid://126022786564513"
+      },
+      {
+        "name": "Lightning Streaks (@ZonitoVFX)",
+        "id": "rbxassetid://118880401580486"
+      },
+      {
+        "name": "Lightning Strike 2 (@ZonitoVFX)",
+        "id": "rbxassetid://10547286472",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Lightning swirl 3 (@ZonitoVFX)",
+        "id": "rbxassetid://14197126377",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Lightning Tower (@ZonitoVFX)",
+        "id": "rbxassetid://70391591954811",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Lightning Whip (@ZonitoVFX)",
+        "id": "rbxassetid://131946373681101",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Lightning1 (@ZonitoVFX)",
+        "id": "rbxassetid://16997494937",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Lightning10 (@ZonitoVFX)",
+        "id": "rbxassetid://17005504268",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Lightning11 (@ZonitoVFX)",
+        "id": "rbxassetid://17005508236",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Lightning12 (@ZonitoVFX)",
+        "id": "rbxassetid://17005511675",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Lightning13 (@ZonitoVFX)",
+        "id": "rbxassetid://17005515456",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Lightning14 (@ZonitoVFX)",
+        "id": "rbxassetid://17005515346",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Lightning15 (@ZonitoVFX)",
+        "id": "rbxassetid://17005520296",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Lightning16 (@ZonitoVFX)",
+        "id": "rbxassetid://17005520147",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Lightning19 (@ZonitoVFX)",
+        "id": "rbxassetid://17005524119",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Lightning2 (@ZonitoVFX)",
+        "id": "rbxassetid://16997580376",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Lightning20 (@ZonitoVFX)",
+        "id": "rbxassetid://17005527371",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Lightning21 (@ZonitoVFX)",
+        "id": "rbxassetid://17005530166",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Lightning22 (@ZonitoVFX)",
+        "id": "rbxassetid://17005532550",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Lightning23 (@ZonitoVFX)",
+        "id": "rbxassetid://17005538321",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Lightning24 (@ZonitoVFX)",
+        "id": "rbxassetid://17005836128",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Lightning25 (@ZonitoVFX)",
+        "id": "rbxassetid://17005839768",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Lightning26 (@ZonitoVFX)",
+        "id": "rbxassetid://17005844682",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Lightning27 (@ZonitoVFX)",
+        "id": "rbxassetid://17005846780",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Lightning28 (@ZonitoVFX)",
+        "id": "rbxassetid://17005851315",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Lightning29 (@ZonitoVFX)",
+        "id": "rbxassetid://17005853287",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Lightning3 (@ZonitoVFX)",
+        "id": "rbxassetid://17005474307",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Lightning30 (@ZonitoVFX)",
+        "id": "rbxassetid://17005865240",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Lightning31 (@ZonitoVFX)",
+        "id": "rbxassetid://17005871351",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Lightning32 (@ZonitoVFX)",
+        "id": "rbxassetid://17005873820",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Lightning33 (@ZonitoVFX)",
+        "id": "rbxassetid://17005876540",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Lightning34 (@ZonitoVFX)",
+        "id": "rbxassetid://17005881987",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Lightning35 (@ZonitoVFX)",
+        "id": "rbxassetid://17005919529",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Lightning36 (@ZonitoVFX)",
+        "id": "rbxassetid://17005919677",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Lightning37 (@ZonitoVFX)",
+        "id": "rbxassetid://17005919820",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Lightning38 (@ZonitoVFX)",
+        "id": "rbxassetid://17005933398",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Lightning39 (@ZonitoVFX)",
+        "id": "rbxassetid://17006132463",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Lightning4 (@ZonitoVFX)",
+        "id": "rbxassetid://17005480412",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Lightning40 (@ZonitoVFX)",
+        "id": "rbxassetid://17006190392",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Lightning41 (@ZonitoVFX)",
+        "id": "rbxassetid://17006195686",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Lightning42 (@ZonitoVFX)",
+        "id": "rbxassetid://17061857191",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Lightning43 (@ZonitoVFX)",
+        "id": "rbxassetid://17061859426",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Lightning44 (@ZonitoVFX)",
+        "id": "rbxassetid://17061859571",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Lightning45 (@ZonitoVFX)",
+        "id": "rbxassetid://17061879904",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Lightning5 (@ZonitoVFX)",
+        "id": "rbxassetid://17005486894",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Lightning6 (@ZonitoVFX)",
+        "id": "rbxassetid://17005489531",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Lightning7 (@ZonitoVFX)",
+        "id": "rbxassetid://17005492589",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Lightning8 (@ZonitoVFX)",
+        "id": "rbxassetid://17005496956",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Lightning9 (@ZonitoVFX)",
+        "id": "rbxassetid://17005501598",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "LightningNew1 (@ZonitoVFX)",
+        "id": "rbxassetid://94116152816626",
+        "flipbookLayout": "2x2"
+      },
+      {
+        "name": "LightningNew2 (@ZonitoVFX)",
+        "id": "rbxassetid://86186431822396",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "LightningNew3 (@ZonitoVFX)",
+        "id": "rbxassetid://79593708822934",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "LightningNew4 (@ZonitoVFX)",
+        "id": "rbxassetid://108660964501526",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "LightningNew5 (@ZonitoVFX)",
+        "id": "rbxassetid://124398600036558",
+        "flipbookLayout": "2x2"
+      },
+      {
+        "name": "LightningNew6 (@ZonitoVFX)",
+        "id": "rbxassetid://139406395271055",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "LightningNew7 (@ZonitoVFX)",
+        "id": "rbxassetid://80483412687191",
+        "flipbookLayout": "2x2"
+      },
+      {
+        "name": "Low Res 8x8 (@ZonitoVFX)",
+        "id": "rbxassetid://12800315318",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Low Res Burst (@ZonitoVFX)",
+        "id": "rbxassetid://12800314817",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Low Res Hori Lightning (@ZonitoVFX)",
+        "id": "rbxassetid://109732628845362",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Low Res Realistic Blue Strike (@ZonitoVFX)",
+        "id": "rbxassetid://10547087675",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Mob lightning (@ZonitoVFX)",
+        "id": "rbxassetid://72704615822887",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Motion Lightning (@ZonitoVFX)",
+        "id": "rbxassetid://115846753587357",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Moving Fade Lightning (@ZonitoVFX)",
+        "id": "rbxassetid://14128969222",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Noisy Lightning 4x4 (@ZonitoVFX)",
+        "id": "rbxassetid://16924751496",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Off centered LE (@ZonitoVFX)",
+        "id": "rbxassetid://9173514669",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Offcenter Stylized Lightning Spark 2 (@ZonitoVFX)",
+        "id": "rbxassetid://75524928030603"
+      },
+      {
+        "name": "Offcentered (@ZonitoVFX)",
+        "id": "rbxassetid://16504008650",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Offcentered lightning bolt symbol (@ZonitoVFX)",
+        "id": "rbxassetid://117027323479014"
+      },
+      {
+        "name": "Pixel Lightning (@ZonitoVFX)",
+        "id": "rbxassetid://13931232259",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Pixel Lightning Beam (@ZonitoVFX)",
+        "id": "rbxassetid://11864126449",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Pixel Lightning Remake (@ZonitoVFX)",
+        "id": "rbxassetid://15703772837",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Pixel Sparks (@ZonitoVFX)",
+        "id": "rbxassetid://11864126734",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Pixelated Lightning Spark 2 4x4 (@ZonitoVFX)",
+        "id": "rbxassetid://103605008207308",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Pixelated Lightning Spark 3 4x4 (@ZonitoVFX)",
+        "id": "rbxassetid://140473150728544",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Pixelated Lightning Spark 4 4x4 (@ZonitoVFX)",
+        "id": "rbxassetid://110038205790554",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Pixelated Lightning Spark 4x4 (@ZonitoVFX)",
+        "id": "rbxassetid://76952547242340",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Point lightning (@ZonitoVFX)",
+        "id": "rbxassetid://121722681077222",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Purple LE Lightning (@ZonitoVFX)",
+        "id": "rbxassetid://11381706270",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Random Lightning (@ZonitoVFX)",
+        "id": "rbxassetid://14006234837",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Random Lightning Arcs (@ZonitoVFX)",
+        "id": "rbxassetid://10546855182",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Realism Shaking Lightning (@ZonitoVFX)",
+        "id": "rbxassetid://9732664178",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Realistic Strike (@ZonitoVFX)",
+        "id": "rbxassetid://10547263850",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Red Lightning (@ZonitoVFX)",
+        "id": "rbxassetid://16047072510",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Rendered Lightning (@ZonitoVFX)",
+        "id": "rbxassetid://16503257599",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Rotated Lightning (@ZonitoVFX)",
+        "id": "rbxassetid://15691415178",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Rotating Lightning (@ZonitoVFX)",
+        "id": "rbxassetid://88301471259954",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Shadow lightning 2x2 (@ZonitoVFX)",
+        "id": "rbxassetid://12800314611",
+        "flipbookLayout": "2x2"
+      },
+      {
+        "name": "Sharp Lightning (@ZonitoVFX)",
+        "id": "rbxassetid://102541977737859",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Shocked (@ZonitoVFX)",
+        "id": "rbxassetid://139759126655001",
+        "flipbookLayout": "2x2"
+      },
+      {
+        "name": "Shocked Circle (@ZonitoVFX)",
+        "id": "rbxassetid://10767784446",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Short lightning animation (@ZonitoVFX)",
+        "id": "rbxassetid://103792228352076",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Short Lightning Sequence (@ZonitoVFX)",
+        "id": "rbxassetid://10547093732",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Short Upward LE Lightning (@ZonitoVFX)",
+        "id": "rbxassetid://10762235290",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Simple (@ZonitoVFX)",
+        "id": "rbxassetid://12800316081",
+        "flipbookLayout": "2x2"
+      },
+      {
+        "name": "Simple Chromatic Lightning Spark 4x4 (@ZonitoVFX)",
+        "id": "rbxassetid://90473195102029",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Simple Glowing Lightning Spark 2x2 (@ZonitoVFX)",
+        "id": "rbxassetid://104126711457379",
+        "flipbookLayout": "2x2"
+      },
+      {
+        "name": "Simple Lightning Spark 4x4 (@ZonitoVFX)",
+        "id": "rbxassetid://89776131944370",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Sketched Lightning (@ZonitoVFX)",
+        "id": "rbxassetid://88372363219378",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Slightly Diagonal (@ZonitoVFX)",
+        "id": "rbxassetid://11861802341",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Small Chromatic Lightning Sparks 8x8 (@ZonitoVFX)",
+        "id": "rbxassetid://108397243500982",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Small Lightning LE (@ZonitoVFX)",
+        "id": "rbxassetid://9173494396",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Sparks (@ZonitoVFX)",
+        "id": "rbxassetid://10546930830",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Spiraling LE Lightning (@ZonitoVFX)",
+        "id": "rbxassetid://131631878006398",
+        "flipbookLayout": "2x2"
+      },
+      {
+        "name": "Spiraling Lightning (@ZonitoVFX)",
+        "id": "rbxassetid://12800312263",
+        "flipbookLayout": "2x2"
+      },
+      {
+        "name": "Squashing lightnijng (@ZonitoVFX)",
+        "id": "rbxassetid://129286822073195",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Stylized Chromatic Lightning Flash 4x4 (@ZonitoVFX)",
+        "id": "rbxassetid://136343486822298",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Stylized Dark Lightning Flash 4x4 (@ZonitoVFX)",
+        "id": "rbxassetid://94226968127691",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Stylized Glowing Lightning Burst 4x4 (@ZonitoVFX)",
+        "id": "rbxassetid://73136185419092",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Stylized Lightning 1 (@ZonitoVFX)",
+        "id": "rbxassetid://125534813704777"
+      },
+      {
+        "name": "Stylized Lightning Flash 4x4 (@ZonitoVFX)",
+        "id": "rbxassetid://101289867391066",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Stylized Lightning Spark 1 (@ZonitoVFX)",
+        "id": "rbxassetid://113361490631660"
+      },
+      {
+        "name": "Stylized Lightning Spark 2 (@ZonitoVFX)",
+        "id": "rbxassetid://123005034895659"
+      },
+      {
+        "name": "Sudden lightning 8x8 (@ZonitoVFX)",
+        "id": "rbxassetid://14197156344",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Tall lightning 3 (@ZonitoVFX)",
+        "id": "rbxassetid://11613913346",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Thin Lightning (@ZonitoVFX)",
+        "id": "rbxassetid://116860496113626"
+      },
+      {
+        "name": "Tiny Lightning (@ZonitoVFX)",
+        "id": "rbxassetid://16503965065",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Unmatched Lightning (@ZonitoVFX)",
+        "id": "rbxassetid://9178507829",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Unsmooth Red Lightning (@ZonitoVFX)",
+        "id": "rbxassetid://16034517924",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Updown 2x2 Lightning (@ZonitoVFX)",
+        "id": "rbxassetid://12800315509",
+        "flipbookLayout": "2x2"
+      },
+      {
+        "name": "Weird Lightning Overlay (@ZonitoVFX)",
+        "id": "rbxassetid://110621216170957",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Wide Burst (@ZonitoVFX)",
+        "id": "rbxassetid://13780092154",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Wiggled Lightning (@ZonitoVFX)",
+        "id": "rbxassetid://82608837273553",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Zap (@ZonitoVFX)",
+        "id": "rbxassetid://16511312107",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Zigzag to circle (@ZonitoVFX)",
+        "id": "rbxassetid://87356396916700",
+        "flipbookLayout": "4x4"
+      }
+    ]
+  }
+]

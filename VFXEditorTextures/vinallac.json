@@ -1,0 +1,22 @@
+[
+  {
+    "name": "vinallac",
+    "content": [
+      {
+        "name": "Animated Blink (@vinallac)",
+        "id": "rbxassetid://135358828000703",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Animated Shove (@vinallac)",
+        "id": "rbxassetid://106501538097843",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Flickered Star (@vinallac)",
+        "id": "rbxassetid://76257792639040",
+        "flipbookLayout": "4x4"
+      }
+    ]
+  }
+]

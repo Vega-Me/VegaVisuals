@@ -1,0 +1,388 @@
+[
+  {
+    "name": "thawux",
+    "content": [
+      {
+        "name": "Alchemy Circle Fractal (@thawux)",
+        "id": "rbxassetid://80330930472831",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Animated Lens Flare (@thawux)",
+        "id": "rbxassetid://124157999322948"
+      },
+      {
+        "name": "Basic Noise Star (@thawux)",
+        "id": "rbxassetid://122216763005332"
+      },
+      {
+        "name": "Bright Dissolving Star (@thawux)",
+        "id": "rbxassetid://93662549113734"
+      },
+      {
+        "name": "Cartoon Swirl (@thawux)",
+        "id": "rbxassetid://72018203072434",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Dissolving Clover (@thawux)",
+        "id": "rbxassetid://76195273202868"
+      },
+      {
+        "name": "Dissolving Clover 2 (@thawux)",
+        "id": "rbxassetid://108626479273703"
+      },
+      {
+        "name": "Dissolving Energy (@thawux)",
+        "id": "rbxassetid://138192793162807"
+      },
+      {
+        "name": "Dissolving Spec 1 (@thawux)",
+        "id": "rbxassetid://73920826021024",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Dissolving Spec 2 (@thawux)",
+        "id": "rbxassetid://87270245132006",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Dissolving Spec 3 (@thawux)",
+        "id": "rbxassetid://84937385372220",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Dissolving Spec 4 (@thawux)",
+        "id": "rbxassetid://134646414821180",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Dissolving Spec 5 (@thawux)",
+        "id": "rbxassetid://95531385044615",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Dissolving Spec 6 (@thawux)",
+        "id": "rbxassetid://116537383626257",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Dissolving Spec 7 (@thawux)",
+        "id": "rbxassetid://97863871100394",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Dissolving Spec 8 (@thawux)",
+        "id": "rbxassetid://134048807142869",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Energy 1 (@thawux)",
+        "id": "rbxassetid://83276210372213",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Energy 3 (@thawux)",
+        "id": "rbxassetid://100707967232794",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Energy 4 (@thawux)",
+        "id": "rbxassetid://117275025357177",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Energy 5 (@thawux)",
+        "id": "rbxassetid://87203864494474",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Energy 6 (@thawux)",
+        "id": "rbxassetid://125527254877782",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Energy 7 (@thawux)",
+        "id": "rbxassetid://89795770583144",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Energy Circle Shockwave (@thawux)",
+        "id": "rbxassetid://118132264195740"
+      },
+      {
+        "name": "Energy Splash (@thawux)",
+        "id": "rbxassetid://140706580961842",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Energy Swirl (@thawux)",
+        "id": "rbxassetid://70516131317614",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Fading Spec (@thawux)",
+        "id": "rbxassetid://130155350698197"
+      },
+      {
+        "name": "Foggy Cloud (@thawux)",
+        "id": "rbxassetid://121376477108544",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Foggy Cloud 3 (@thawux)",
+        "id": "rbxassetid://99172555518176",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Foggy cloud 4 (@thawux)",
+        "id": "rbxassetid://90075015714340",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Foggy Cloud Two (@thawux)",
+        "id": "rbxassetid://138672051212754",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Fractal Shockwave (@thawux)",
+        "id": "rbxassetid://120998994980218",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Fractal Square (@thawux)",
+        "id": "rbxassetid://90171635783228",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Glitch Chromatic Circle (@thawux)",
+        "id": "rbxassetid://125095720355220"
+      },
+      {
+        "name": "Glitch Chromatic Shard (@thawux)",
+        "id": "rbxassetid://117648803529717"
+      },
+      {
+        "name": "Ground crack (@thawux)",
+        "id": "rbxassetid://99427296508184"
+      },
+      {
+        "name": "Hollow Chromatic Star (@thawux)",
+        "id": "rbxassetid://107974424510813"
+      },
+      {
+        "name": "Hollow Fractal Poly (@thawux)",
+        "id": "rbxassetid://86042007228424",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Hollow Fractal Square (@thawux)",
+        "id": "rbxassetid://127936527591248",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Hollow Fractal Star (@thawux)",
+        "id": "rbxassetid://105660189418963",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Hollow Fractal Triangle (@thawux)",
+        "id": "rbxassetid://111639861626701",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Levelup Arrow (@thawux)",
+        "id": "rbxassetid://74868274343132",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "LevelUp Text (@thawux)",
+        "id": "rbxassetid://82939932913889",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "No Fractal Cloud (@thawux)",
+        "id": "rbxassetid://100671572360614",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Noisy Cloud (@thawux)",
+        "id": "rbxassetid://125083054981682",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Outer circle (@thawux)",
+        "id": "rbxassetid://99491473924728",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Poison Skull (@thawux)",
+        "id": "rbxassetid://94778248213776"
+      },
+      {
+        "name": "Portal Star (@thawux)",
+        "id": "rbxassetid://122336494019983"
+      },
+      {
+        "name": "Regular Shockwave (@thawux)",
+        "id": "rbxassetid://109054962949229",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Ripple Shockwave (@thawux)",
+        "id": "rbxassetid://108132401700050",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Simple Spiked Impact (@thawux)",
+        "id": "rbxassetid://122143442690410",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Snoring (@thawux)",
+        "id": "rbxassetid://101454343831998",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Speed Lines (@thawux)",
+        "id": "rbxassetid://104245636236281",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Star Blur (@thawux)",
+        "id": "rbxassetid://102599118071495",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Sung Eyes (@thawux)",
+        "id": "rbxassetid://75152162802863",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Sung Eyes Emit (@thawux)",
+        "id": "rbxassetid://93395005051822",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Swaying Skull (@thawux)",
+        "id": "rbxassetid://88380502458107"
+      },
+      {
+        "name": "TDS Star Indicator (@thawux)",
+        "id": "rbxassetid://128125027427756"
+      },
+      {
+        "name": "Thaw Beam 1 (@thawux)",
+        "id": "rbxassetid://89913670314336"
+      },
+      {
+        "name": "Thaw Beam 2 (@thawux)",
+        "id": "rbxassetid://101722937549738"
+      },
+      {
+        "name": "Thaw big spec (@ZonitoVFX)",
+        "id": "rbxassetid://132853690330427",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Thaw blob 4x4 (@ZonitoVFX)",
+        "id": "rbxassetid://84050463504621",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Thaw blob 4x4 2 (@ZonitoVFX)",
+        "id": "rbxassetid://112968636104375",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Thaw blob 8x8 (@ZonitoVFX)",
+        "id": "rbxassetid://90209504778646",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Thaw Blur (@thawux)",
+        "id": "rbxassetid://76668908828802",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Thaw Circle 1 (@thawux)",
+        "id": "rbxassetid://103111872922608",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Thaw Circle 2 (@thawux)",
+        "id": "rbxassetid://71741749599073",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Thaw Cloud (@thawux)",
+        "id": "rbxassetid://128895330077446"
+      },
+      {
+        "name": "Thaw Cloud 2 (@thawux)",
+        "id": "rbxassetid://70478149480009"
+      },
+      {
+        "name": "Thaw energy swirl (@ZonitoVFX)",
+        "id": "rbxassetid://78467141337852",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Thaw Flare 1 (@thawux)",
+        "id": "rbxassetid://104254946757697",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Thaw flare 2 (@ZonitoVFX)",
+        "id": "rbxassetid://79485011518974",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Thaw off centered (@ZonitoVFX)",
+        "id": "rbxassetid://124256470781966",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Thaw pumpkin (@ZonitoVFX)",
+        "id": "rbxassetid://92384397507951",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Thaw Shard (@thawux)",
+        "id": "rbxassetid://132993285121946"
+      },
+      {
+        "name": "Thaw Star (@thawux)",
+        "id": "rbxassetid://88658353631421"
+      },
+      {
+        "name": "Thaw star (@ZonitoVFX)",
+        "id": "rbxassetid://114382649395514",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Thaw swirl (@ZonitoVFX)",
+        "id": "rbxassetid://90082552866818",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Thaw Yinyang (@thawux)",
+        "id": "rbxassetid://120202265997041"
+      },
+      {
+        "name": "TV Static Swirl (@thawux)",
+        "id": "rbxassetid://93793647932750",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Upwards Aura (@thawux)",
+        "id": "rbxassetid://134030998939198"
+      },
+      {
+        "name": "Weird Flame (@thawux)",
+        "id": "rbxassetid://70893549251114",
+        "flipbookLayout": "4x4"
+      }
+    ]
+  }
+]

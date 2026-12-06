@@ -1,0 +1,2268 @@
+[
+  {
+    "name": "Smoke",
+    "content": [
+      {
+        "name": "2x2 LE Smoke (@ZonitoVFX)",
+        "id": "rbxassetid://12221929606",
+        "flipbookLayout": "2x2"
+      },
+      {
+        "name": "2x2 Smoke Grey (@ZonitoVFX)",
+        "id": "rbxassetid://13975873083",
+        "flipbookLayout": "2x2"
+      },
+      {
+        "name": "3D Round Smoke (@ZonitoVFX)",
+        "id": "rbxassetid://11355845008",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Arc Smoke (@ZonitoVFX)",
+        "id": "rbxassetid://113311322563395",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Barely Visible (@ZonitoVFX)",
+        "id": "rbxassetid://113206708550622",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Basic (@ZonitoVFX)",
+        "id": "rbxassetid://14050526759",
+        "flipbookLayout": "2x2"
+      },
+      {
+        "name": "Basic 2x2 (@ZonitoVFX)",
+        "id": "rbxassetid://14050533905",
+        "flipbookLayout": "2x2"
+      },
+      {
+        "name": "Basic Blurry (@ZonitoVFX)",
+        "id": "rbxassetid://13975880803",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Billowing (@ZonitoVFX)",
+        "id": "rbxassetid://15415212938",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Black Smoke 3 (@ZonitoVFX)",
+        "id": "rbxassetid://15222191191",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Blurry Chromatic Quant Fog (@ZonitoVFX)",
+        "id": "rbxassetid://115121460277243"
+      },
+      {
+        "name": "Blurry Chromatic Smoke (@ZonitoVFX)",
+        "id": "rbxassetid://110565893238476"
+      },
+      {
+        "name": "Blurry Chromatic Smoke 2 (@ZonitoVFX)",
+        "id": "rbxassetid://123582563170273"
+      },
+      {
+        "name": "Blurry Chromatic Smoke 3 (@ZonitoVFX)",
+        "id": "rbxassetid://117833288091604"
+      },
+      {
+        "name": "Blurry Chromatic Smoke 4 (@ZonitoVFX)",
+        "id": "rbxassetid://129539608492240"
+      },
+      {
+        "name": "Blurry Chromatic Smoke 5 (@ZonitoVFX)",
+        "id": "rbxassetid://113724275732112"
+      },
+      {
+        "name": "Blurry Chromatic Smoke 6 (@ZonitoVFX)",
+        "id": "rbxassetid://110210202132983"
+      },
+      {
+        "name": "blurry smoke (@ZonitoVFX)",
+        "id": "rbxassetid://8779210242"
+      },
+      {
+        "name": "Blurry Smoke (@ZonitoVFX)",
+        "id": "rbxassetid://113991876044998"
+      },
+      {
+        "name": "Bright Chromatic Faint Smoke (@ZonitoVFX)",
+        "id": "rbxassetid://73995009163702"
+      },
+      {
+        "name": "Bright Chromatic Smoke Wisp Fading 4x4 (@ZonitoVFX)",
+        "id": "rbxassetid://126068893282334",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Bright Chromatic Water Smoke (@ZonitoVFX)",
+        "id": "rbxassetid://72956442536817"
+      },
+      {
+        "name": "Bright Faint Smoke (@ZonitoVFX)",
+        "id": "rbxassetid://93892874388231"
+      },
+      {
+        "name": "Bright Smoke Fading 4x4 (@ZonitoVFX)",
+        "id": "rbxassetid://110212434568766",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Bright Smoke Wisp Fading 4x4 (@ZonitoVFX)",
+        "id": "rbxassetid://120188644844118",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Bright Stylized Vertical Smoke Fading 4x4 (@ZonitoVFX)",
+        "id": "rbxassetid://135595638778407",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "cartoonish smoke (@ZonitoVFX)",
+        "id": "rbxassetid://10352566235"
+      },
+      {
+        "name": "Cartoony Smoke 2 (@ZonitoVFX)",
+        "id": "rbxassetid://113740466641326",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Cartoony Smoke 3 (@ZonitoVFX)",
+        "id": "rbxassetid://140436968483112",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Chromatic Energy Smoke (@ZonitoVFX)",
+        "id": "rbxassetid://103591772935651",
+        "flipbookLayout": "2x2"
+      },
+      {
+        "name": "Chromatic Fog (@ZonitoVFX)",
+        "id": "rbxassetid://17332831347",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Chromatic Fog 2 (@ZonitoVFX)",
+        "id": "rbxassetid://17332847873",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Chromatic Fog 3 (@ZonitoVFX)",
+        "id": "rbxassetid://17332832778",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Chromatic Fog 4 (@ZonitoVFX)",
+        "id": "rbxassetid://129394537354054",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Chromatic Oscillated Smoke (@ZonitoVFX)",
+        "id": "rbxassetid://130861114090307"
+      },
+      {
+        "name": "Chromatic Plasma Fog 4x4 (@ZonitoVFX)",
+        "id": "rbxassetid://130613772303414",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Chromatic Smoke 1 (@ZonitoVFX)",
+        "id": "rbxassetid://119285901217815",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Chromatic Smoke 1 (@ZonitoVFX) 2",
+        "id": "rbxassetid://87666211973716",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Chromatic Smoke 2 (@ZonitoVFX)",
+        "id": "rbxassetid://78631443055289",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Chromatic Smoke 3 Parts (@ZonitoVFX)",
+        "id": "rbxassetid://132342166395774"
+      },
+      {
+        "name": "Chromatic Smoke Circle (@ZonitoVFX)",
+        "id": "rbxassetid://109324703201714"
+      },
+      {
+        "name": "Chromatic Smoke Fading 4x4 (@ZonitoVFX)",
+        "id": "rbxassetid://132323756978857",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Chromatic Smoke Waving 4x4 (@ZonitoVFX)",
+        "id": "rbxassetid://97153542880955",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Chromatic Smoke Wisp Fading 4x4 (@ZonitoVFX)",
+        "id": "rbxassetid://78581879199376",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Chromatic Sparkling Fog 4x4 (@ZonitoVFX)",
+        "id": "rbxassetid://107993810226919",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Chromatic U shaped Smoke 4x4 (@ZonitoVFX)",
+        "id": "rbxassetid://96761985344448",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Chromatic Water Fog (@ZonitoVFX)",
+        "id": "rbxassetid://104888060261813",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Chromatic Wisp (@ZonitoVFX)",
+        "id": "rbxassetid://107522305986216"
+      },
+      {
+        "name": "Chromatic Wisp 2 (@ZonitoVFX)",
+        "id": "rbxassetid://124024586710210"
+      },
+      {
+        "name": "Chromatic Wispy Smoke 4x4 (@ZonitoVFX)",
+        "id": "rbxassetid://135216669060918",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Classic Smoke (@ZonitoVFX)",
+        "id": "rbxassetid://11163763158",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Cloud Fading (@ZonitoVFX)",
+        "id": "rbxassetid://88628492431883",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Cloud Left (@ZonitoVFX)",
+        "id": "rbxassetid://135225004857852",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Cloud Left 2 (@ZonitoVFX)",
+        "id": "rbxassetid://105714736981988",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "cloud like smoke (@ZonitoVFX)",
+        "id": "rbxassetid://11037787560"
+      },
+      {
+        "name": "Cloud Right (@ZonitoVFX)",
+        "id": "rbxassetid://93848321788224",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Cloud Up (@ZonitoVFX)",
+        "id": "rbxassetid://71559092433004",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Cloud1 (@ZonitoVFX)",
+        "id": "rbxassetid://94705242050106"
+      },
+      {
+        "name": "Coloured Smoke Orange (@ZonitoVFX)",
+        "id": "rbxassetid://11509655546",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Cosmic2 (@ZonitoVFX)",
+        "id": "rbxassetid://81110833835270",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Cosmic3 (@ZonitoVFX)",
+        "id": "rbxassetid://125578376132704",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Cosmict1 (@ZonitoVFX)",
+        "id": "rbxassetid://116718411365385",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Cursed Energy Smoke (@ZonitoVFX)",
+        "id": "rbxassetid://17510992903",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Cut Smoke (@ZonitoVFX)",
+        "id": "rbxassetid://11799607237",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Dark Chromatic Energy Fog (@ZonitoVFX)",
+        "id": "rbxassetid://13934610516",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Dark Chromatic Static Smoke (@ZonitoVFX)",
+        "id": "rbxassetid://13927257008",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Dark Chromatic Static Smoke 2 (@ZonitoVFX)",
+        "id": "rbxassetid://10768400687",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Dark Chromatic White Smoke (@ZonitoVFX)",
+        "id": "rbxassetid://99601632703039"
+      },
+      {
+        "name": "Dark Grey Smoke (@ZonitoVFX)",
+        "id": "rbxassetid://15675258695",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Dark Grey Smoke 2 (@ZonitoVFX)",
+        "id": "rbxassetid://11627083142",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Dark Smoke Dispersing 4x4 (@ZonitoVFX)",
+        "id": "rbxassetid://102262610145839",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Dark Spinning Smoke (@ZonitoVFX)",
+        "id": "rbxassetid://13712003050",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Dark Thin Fog (@ZonitoVFX)",
+        "id": "rbxassetid://11828552375",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Darkening Outlined Grey (@ZonitoVFX)",
+        "id": "rbxassetid://13764075574",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Darkening realism (@ZonitoVFX)",
+        "id": "rbxassetid://11866794293",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "DarkerWispySmoke1 (@ZonitoVFX)",
+        "id": "rbxassetid://70615244274040",
+        "flipbookLayout": "2x2"
+      },
+      {
+        "name": "Detailed Smoke (@ZonitoVFX)",
+        "id": "rbxassetid://87734017008678"
+      },
+      {
+        "name": "Diagonal Smoke Burst (@ZonitoVFX)",
+        "id": "rbxassetid://11846336638",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Dissapearing 8x8 Smoke (@ZonitoVFX)",
+        "id": "rbxassetid://13335693944",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "dust-like smoke (@ZonitoVFX)",
+        "id": "rbxassetid://112708591036613"
+      },
+      {
+        "name": "e941fc62dbcaab7fd375657a11db5fb5 (@ZonitoVFX)",
+        "id": "rbxassetid://138664643090364",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Emitting Smoke (@ZonitoVFX)",
+        "id": "rbxassetid://10034873151",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Energy Esque (@ZonitoVFX)",
+        "id": "rbxassetid://14200879082",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Energy Smoke (@ZonitoVFX)",
+        "id": "rbxassetid://134698888906214",
+        "flipbookLayout": "2x2"
+      },
+      {
+        "name": "Energyesque Fog (@ZonitoVFX)",
+        "id": "rbxassetid://11446801985",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Expanding Lightening Smoke (@ZonitoVFX)",
+        "id": "rbxassetid://13712000835",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Extra (@ZonitoVFX)",
+        "id": "rbxassetid://16503813045",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Fading Dust (@ZonitoVFX)",
+        "id": "rbxassetid://135611124886147",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Fading Smoke Hole (@ZonitoVFX)",
+        "id": "rbxassetid://18326864825",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Faint Fog 4x4 (@ZonitoVFX)",
+        "id": "rbxassetid://117353578379319",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Faint Smoke Debris (@ZonitoVFX)",
+        "id": "rbxassetid://111491287754180"
+      },
+      {
+        "name": "Faint Smoke Shockwave (@ZonitoVFX)",
+        "id": "rbxassetid://74868500807594"
+      },
+      {
+        "name": "Faint Wispy Energy Smoke (@ZonitoVFX)",
+        "id": "rbxassetid://124164858775284"
+      },
+      {
+        "name": "Fancy Dissapearing Smoke (@ZonitoVFX)",
+        "id": "rbxassetid://11822996479",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "fine-smoke-6 (@ZonitoVFX)",
+        "id": "rbxassetid://103655836531541"
+      },
+      {
+        "name": "fine-smoke-7 (@ZonitoVFX)",
+        "id": "rbxassetid://125433390984209"
+      },
+      {
+        "name": "fine-smoke1 (@ZonitoVFX)",
+        "id": "rbxassetid://128124707976588"
+      },
+      {
+        "name": "fine-smoke2 (@ZonitoVFX)",
+        "id": "rbxassetid://90532677171477"
+      },
+      {
+        "name": "fine-smoke3 (@ZonitoVFX)",
+        "id": "rbxassetid://83546374279157"
+      },
+      {
+        "name": "fine-smoke4 (@ZonitoVFX)",
+        "id": "rbxassetid://97338891501275"
+      },
+      {
+        "name": "fine-smoke5 (@ZonitoVFX)",
+        "id": "rbxassetid://131985173967225"
+      },
+      {
+        "name": "fine-smoke8 (@ZonitoVFX)",
+        "id": "rbxassetid://93460036932404"
+      },
+      {
+        "name": "Firm Smoke (@ZonitoVFX)",
+        "id": "rbxassetid://14727016281",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Flowy Bright Smoke (@ZonitoVFX)",
+        "id": "rbxassetid://107293076879336"
+      },
+      {
+        "name": "Flowy Chromatic Faint Smoke (@ZonitoVFX)",
+        "id": "rbxassetid://125872341901622"
+      },
+      {
+        "name": "Flowy Chromatic Faint Smoke 2 (@ZonitoVFX)",
+        "id": "rbxassetid://83830065111460"
+      },
+      {
+        "name": "Flowy Faint Smoke (@ZonitoVFX)",
+        "id": "rbxassetid://105599494808436"
+      },
+      {
+        "name": "Flowy Faint Smoke 2 (@ZonitoVFX)",
+        "id": "rbxassetid://110655349790991"
+      },
+      {
+        "name": "Flowy Smoke (@ZonitoVFX)",
+        "id": "rbxassetid://87119237360943"
+      },
+      {
+        "name": "Fog patch (@ZonitoVFX)",
+        "id": "rbxassetid://119405796309356",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Fog1 (@ZonitoVFX)",
+        "id": "rbxassetid://115547804140118"
+      },
+      {
+        "name": "foggy smoke (@ZonitoVFX)",
+        "id": "rbxassetid://14050492427"
+      },
+      {
+        "name": "Glowing Noisy Smoke (@thawux)",
+        "id": "rbxassetid://79911841296944",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Glowing Smoke Debris (@ZonitoVFX)",
+        "id": "rbxassetid://92669442287805"
+      },
+      {
+        "name": "Gray Fog (@ZonitoVFX)",
+        "id": "rbxassetid://12441202218",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Grey Fog (@ZonitoVFX)",
+        "id": "rbxassetid://92045720541673",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Grey Galaxy Smoke (@ZonitoVFX)",
+        "id": "rbxassetid://14919880888",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Grey Smoke 1 (@ZonitoVFX)",
+        "id": "rbxassetid://139616788744187",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Grey Smoke 11 (@ZonitoVFX)",
+        "id": "rbxassetid://108277848397127",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Grey Smoke 12 (@ZonitoVFX)",
+        "id": "rbxassetid://105964765399125",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Grey Smoke 13 (@ZonitoVFX)",
+        "id": "rbxassetid://112656826514756",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Grey Smoke 2 (@ZonitoVFX)",
+        "id": "rbxassetid://99573565621486",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Grey Smoke 3 (@ZonitoVFX)",
+        "id": "rbxassetid://91325491432915",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Grey Smoke 4 (@ZonitoVFX)",
+        "id": "rbxassetid://101267700983835",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Grey Smoke 5 (@ZonitoVFX)",
+        "id": "rbxassetid://137469139444626",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Grey Smoke 6 (@ZonitoVFX)",
+        "id": "rbxassetid://80330286700273",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Grey Smoke 7 (@ZonitoVFX)",
+        "id": "rbxassetid://75900660533054",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Grey Smoke 8 (@ZonitoVFX)",
+        "id": "rbxassetid://82232088792644",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Grey Smoke 9 (@ZonitoVFX)",
+        "id": "rbxassetid://80124472486009",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Greyish Smoke (@ZonitoVFX)",
+        "id": "rbxassetid://16172858603",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Greyscaled Energy Smoke (@ZonitoVFX)",
+        "id": "rbxassetid://92517106717850",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Growing Fog (@ZonitoVFX)",
+        "id": "rbxassetid://12683695494",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "High Realism Smoke (@ZonitoVFX)",
+        "id": "rbxassetid://13368444414",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Inverted Smoke 2 (@ZonitoVFX)",
+        "id": "rbxassetid://71964162652487",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Inverted Smoke 3 (@ZonitoVFX)",
+        "id": "rbxassetid://123954453648151",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "irregularcloud1 (@ZonitoVFX)",
+        "id": "rbxassetid://89990493168069"
+      },
+      {
+        "name": "Layered Smoke Circle (@ZonitoVFX)",
+        "id": "rbxassetid://12656879896",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "LE Smoke (@ZonitoVFX)",
+        "id": "rbxassetid://11381555015",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Lens Smoke (@ZonitoVFX)",
+        "id": "rbxassetid://117604362012287",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Lens Smoke 2 (@ZonitoVFX)",
+        "id": "rbxassetid://74775702457034",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Light Smoke Strands (@ZonitoVFX)",
+        "id": "rbxassetid://105347499305732"
+      },
+      {
+        "name": "Line Smoke (@ZonitoVFX)",
+        "id": "rbxassetid://94601268312605",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Longer Smoke (@ZonitoVFX)",
+        "id": "rbxassetid://134036255770836",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Looping Line (@ZonitoVFX)",
+        "id": "rbxassetid://138628211703034",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Looping Orb (@ZonitoVFX)",
+        "id": "rbxassetid://123675807271031",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Low Res 8x8 Smoke (@ZonitoVFX)",
+        "id": "rbxassetid://16503748507",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Low Res Chromatic Smoke (@ZonitoVFX)",
+        "id": "rbxassetid://137533090372874"
+      },
+      {
+        "name": "Low Res Chromatic Smoke 2 (@ZonitoVFX)",
+        "id": "rbxassetid://80300446146363"
+      },
+      {
+        "name": "Low res gray smoke (@ZonitoVFX)",
+        "id": "rbxassetid://12356442287",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Low Res Smoke Updown (@ZonitoVFX)",
+        "id": "rbxassetid://13486412308",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Low Res Smoke Wisp (@ZonitoVFX)",
+        "id": "rbxassetid://106599449136307"
+      },
+      {
+        "name": "Magic Smoke Orb (@ZonitoVFX)",
+        "id": "rbxassetid://16503725723",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Noise Smoke (@ZonitoVFX)",
+        "id": "rbxassetid://117571359644909",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Onesided Smoke Puff (@ZonitoVFX)",
+        "id": "rbxassetid://16924727059",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Only Smoke (@ZonitoVFX)",
+        "id": "rbxassetid://12930785601",
+        "flipbookLayout": "2x2"
+      },
+      {
+        "name": "Orb Smoke (@ZonitoVFX)",
+        "id": "rbxassetid://14151918862",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Oscillated Smoke (@ZonitoVFX)",
+        "id": "rbxassetid://127229052645097"
+      },
+      {
+        "name": "Outward Fog (@ZonitoVFX)",
+        "id": "rbxassetid://11447021694",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Paint (1) (@ZonitoVFX)",
+        "id": "rbxassetid://137794865219648"
+      },
+      {
+        "name": "partially visible smoke (@ZonitoVFX)",
+        "id": "rbxassetid://7648565918"
+      },
+      {
+        "name": "partially visible smoke 2 (@ZonitoVFX)",
+        "id": "rbxassetid://13958188811"
+      },
+      {
+        "name": "partially visible smoke 3 (@ZonitoVFX)",
+        "id": "rbxassetid://3318493505"
+      },
+      {
+        "name": "partially visible smoke 4 (@ZonitoVFX)",
+        "id": "rbxassetid://11808623574"
+      },
+      {
+        "name": "partially visible smoke 5 (@ZonitoVFX)",
+        "id": "rbxassetid://134160165648626"
+      },
+      {
+        "name": "partially visible smoke 6 (@ZonitoVFX)",
+        "id": "rbxassetid://13958163726"
+      },
+      {
+        "name": "Pixel Smoke (@ZonitoVFX)",
+        "id": "rbxassetid://8733226116",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Pixel Smoke 23 (@ZonitoVFX)",
+        "id": "rbxassetid://13468353904",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Pixel Smoke 34 (@ZonitoVFX)",
+        "id": "rbxassetid://11842749937",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Pixel Smoke 5 (@ZonitoVFX)",
+        "id": "rbxassetid://11826888424",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Pixel Smoke Brown (@ZonitoVFX)",
+        "id": "rbxassetid://14979969015",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Pixel Smoke Brown 2 (@ZonitoVFX)",
+        "id": "rbxassetid://14953437740",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Pixel topleft Burst (@ZonitoVFX)",
+        "id": "rbxassetid://11827778171",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Pixelated Smoke (@ZonitoVFX)",
+        "id": "rbxassetid://115322043710943"
+      },
+      {
+        "name": "Pixelated Smoke 2 (@ZonitoVFX)",
+        "id": "rbxassetid://96094215906902"
+      },
+      {
+        "name": "Pixelated Smoke 3 (@ZonitoVFX)",
+        "id": "rbxassetid://78731626509881"
+      },
+      {
+        "name": "Pixelated Smoke 4 (@ZonitoVFX)",
+        "id": "rbxassetid://76892369022676"
+      },
+      {
+        "name": "Pixelated Smoke Diagonal (@ZonitoVFX)",
+        "id": "rbxassetid://11847035494",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Pixelated Smoke Puff (@ZonitoVFX)",
+        "id": "rbxassetid://11866495294",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Pixelated Smoke Waving 8x8 (@ZonitoVFX)",
+        "id": "rbxassetid://117899104098834",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Pixelated Wispy Smoke (@ZonitoVFX)",
+        "id": "rbxassetid://76020332031714"
+      },
+      {
+        "name": "Pixeled Smoke 54 (@ZonitoVFX)",
+        "id": "rbxassetid://13820471965",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Plasma Fog 4x4 (@ZonitoVFX)",
+        "id": "rbxassetid://132602932879647",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Plasma Smoke 4x4 (@ZonitoVFX)",
+        "id": "rbxassetid://90183260434127",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "PlasmaSmoke1 (@ZonitoVFX)",
+        "id": "rbxassetid://84460308660021"
+      },
+      {
+        "name": "Plume4 (@ZonitoVFX)",
+        "id": "rbxassetid://81031079269294"
+      },
+      {
+        "name": "Plume5 (@ZonitoVFX)",
+        "id": "rbxassetid://79486667668682",
+        "flipbookLayout": "2x2"
+      },
+      {
+        "name": "Plume6 (@ZonitoVFX)",
+        "id": "rbxassetid://111815688704083"
+      },
+      {
+        "name": "Poly Smoke (@ZonitoVFX)",
+        "id": "rbxassetid://129912396227569"
+      },
+      {
+        "name": "Poly Smoke Debris (@ZonitoVFX)",
+        "id": "rbxassetid://112320696686865"
+      },
+      {
+        "name": "Pulsing Fog (@ZonitoVFX)",
+        "id": "rbxassetid://12780365055",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Pulsing Smoke Fog (@ZonitoVFX)",
+        "id": "rbxassetid://16503783638",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Pure White Fog (@ZonitoVFX)",
+        "id": "rbxassetid://14050551379",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Quick Fog Burst (@ZonitoVFX)",
+        "id": "rbxassetid://16509877465",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Realistic 3D Smoke (@ZonitoVFX)",
+        "id": "rbxassetid://11799788138",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Realistic Circular Energy Smoke (@ZonitoVFX)",
+        "id": "rbxassetid://14590103902",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Realistic Ember Smoke (@thawux)",
+        "id": "rbxassetid://118550578555277"
+      },
+      {
+        "name": "Realistic Fog (@ZonitoVFX)",
+        "id": "rbxassetid://12878027420",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Realistic Fog 100 (@ZonitoVFX)",
+        "id": "rbxassetid://11941047152",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Realistic Layered Fog (@ZonitoVFX)",
+        "id": "rbxassetid://73401626133942",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Realistic Left Burst (@ZonitoVFX)",
+        "id": "rbxassetid://15483343964",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "realistic smoke (@ZonitoVFX)",
+        "id": "rbxassetid://12634056613"
+      },
+      {
+        "name": "Realistic Smoke 1 (@ZonitoVFX)",
+        "id": "rbxassetid://74388128488412",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Realistic Smoke 10 (@ZonitoVFX)",
+        "id": "rbxassetid://82219367698334",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Realistic Smoke 11 (@ZonitoVFX)",
+        "id": "rbxassetid://77366368569205",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Realistic Smoke 12 (@ZonitoVFX)",
+        "id": "rbxassetid://84436578363649",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "realistic smoke 2 (@ZonitoVFX)",
+        "id": "rbxassetid://8250000734"
+      },
+      {
+        "name": "Realistic Smoke 2 (@ZonitoVFX)",
+        "id": "rbxassetid://72071413946053",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Realistic Smoke 2x2 (@ZonitoVFX)",
+        "id": "rbxassetid://17492126738",
+        "flipbookLayout": "2x2"
+      },
+      {
+        "name": "Realistic Smoke 3 (@ZonitoVFX)",
+        "id": "rbxassetid://98500337029413",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "realistic smoke 3 (@ZonitoVFX)",
+        "id": "rbxassetid://13279976915"
+      },
+      {
+        "name": "Realistic Smoke 4 (@ZonitoVFX)",
+        "id": "rbxassetid://80930076551811",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Realistic Smoke 5 (@ZonitoVFX)",
+        "id": "rbxassetid://109689877864083",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Realistic Smoke 6 (@ZonitoVFX)",
+        "id": "rbxassetid://72314131653420",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Realistic Smoke 7 (@ZonitoVFX)",
+        "id": "rbxassetid://84801446090727",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Realistic Smoke 8 (@ZonitoVFX)",
+        "id": "rbxassetid://70600769252278",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Realistic Smoke Burst (@ZonitoVFX)",
+        "id": "rbxassetid://11866632577",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Realistic Smoke with circle specs (@ZonitoVFX)",
+        "id": "rbxassetid://81580024241252"
+      },
+      {
+        "name": "Right Smoke (@ZonitoVFX)",
+        "id": "rbxassetid://11854297993",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "RightUp Smoke (@ZonitoVFX)",
+        "id": "rbxassetid://13717823765",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Rippling Smoke (@ZonitoVFX)",
+        "id": "rbxassetid://134788710166485",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Scarlet Smoke (@ZonitoVFX)",
+        "id": "rbxassetid://18765222232",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Seam (@ZonitoVFX)",
+        "id": "rbxassetid://13346862770",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Seamless Chromatic Fog Loop (@ZonitoVFX)",
+        "id": "rbxassetid://90758860623521",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Seamless Fog (@ZonitoVFX)",
+        "id": "rbxassetid://11627077002",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Seamless Movement (@ZonitoVFX)",
+        "id": "rbxassetid://16511720979",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Seamless wisp (@ZonitoVFX)",
+        "id": "rbxassetid://16512020778",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Shaded Poof (@ZonitoVFX)",
+        "id": "rbxassetid://12447064407",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Shaded Smoke 2 (@ZonitoVFX)",
+        "id": "rbxassetid://124975071665876",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Shadowy Smoke (@ZonitoVFX)",
+        "id": "rbxassetid://79325079841952",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Shimmying Fog Circle (@ZonitoVFX)",
+        "id": "rbxassetid://12656890347",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Shining Smoke Lens (@ZonitoVFX)",
+        "id": "rbxassetid://107984528801351"
+      },
+      {
+        "name": "Simple Smoke Circle Lens (@ZonitoVFX)",
+        "id": "rbxassetid://119042851106320"
+      },
+      {
+        "name": "small smoke (@ZonitoVFX)",
+        "id": "rbxassetid://14197917722"
+      },
+      {
+        "name": "Small Smoke Shockwave (@ZonitoVFX)",
+        "id": "rbxassetid://127687180287968"
+      },
+      {
+        "name": "Smoke (@ZonitoVFX)",
+        "id": "rbxassetid://85201790820909",
+        "flipbookLayout": "2x2"
+      },
+      {
+        "name": "smoke (@ZonitoVFX)",
+        "id": "rbxassetid://11037480609"
+      },
+      {
+        "name": "smoke 10 (@ZonitoVFX)",
+        "id": "rbxassetid://7405798505"
+      },
+      {
+        "name": "smoke 12 (@ZonitoVFX)",
+        "id": "rbxassetid://13400373656"
+      },
+      {
+        "name": "smoke 13 (@ZonitoVFX)",
+        "id": "rbxassetid://7216851474"
+      },
+      {
+        "name": "smoke 14 (@ZonitoVFX)",
+        "id": "rbxassetid://2671910894"
+      },
+      {
+        "name": "smoke 15 (@ZonitoVFX)",
+        "id": "rbxassetid://7216851879"
+      },
+      {
+        "name": "smoke 16 (@ZonitoVFX)",
+        "id": "rbxassetid://15270482724"
+      },
+      {
+        "name": "smoke 17 (@ZonitoVFX)",
+        "id": "rbxassetid://13388193136"
+      },
+      {
+        "name": "smoke 18 (@ZonitoVFX)",
+        "id": "rbxassetid://965116971"
+      },
+      {
+        "name": "smoke 19 (@ZonitoVFX)",
+        "id": "rbxassetid://9668592056"
+      },
+      {
+        "name": "smoke 2 (@ZonitoVFX)",
+        "id": "rbxassetid://258128463"
+      },
+      {
+        "name": "smoke 20 (@ZonitoVFX)",
+        "id": "rbxassetid://9544354287"
+      },
+      {
+        "name": "smoke 21 (@ZonitoVFX)",
+        "id": "rbxassetid://13556798897"
+      },
+      {
+        "name": "smoke 22 (@ZonitoVFX)",
+        "id": "rbxassetid://4510290214"
+      },
+      {
+        "name": "smoke 23 (@ZonitoVFX)",
+        "id": "rbxassetid://10890181552"
+      },
+      {
+        "name": "smoke 24 (@ZonitoVFX)",
+        "id": "rbxassetid://14050364977"
+      },
+      {
+        "name": "smoke 25 (@ZonitoVFX)",
+        "id": "rbxassetid://178107563"
+      },
+      {
+        "name": "smoke 26 (@ZonitoVFX)",
+        "id": "rbxassetid://122434532"
+      },
+      {
+        "name": "smoke 27 (@ZonitoVFX)",
+        "id": "rbxassetid://387288028"
+      },
+      {
+        "name": "smoke 28 (@ZonitoVFX)",
+        "id": "rbxassetid://7216851326"
+      },
+      {
+        "name": "smoke 29 (@ZonitoVFX)",
+        "id": "rbxassetid://9841245569"
+      },
+      {
+        "name": "smoke 3 (@ZonitoVFX)",
+        "id": "rbxassetid://13188459800"
+      },
+      {
+        "name": "smoke 30 (@ZonitoVFX)",
+        "id": "rbxassetid://2122546039"
+      },
+      {
+        "name": "smoke 31 (@ZonitoVFX)",
+        "id": "rbxassetid://9841246256"
+      },
+      {
+        "name": "smoke 32 (@ZonitoVFX)",
+        "id": "rbxassetid://619393574"
+      },
+      {
+        "name": "smoke 33 (@ZonitoVFX)",
+        "id": "rbxassetid://98792625311685"
+      },
+      {
+        "name": "smoke 34 (@ZonitoVFX)",
+        "id": "rbxassetid://14265652323"
+      },
+      {
+        "name": "smoke 35 (@ZonitoVFX)",
+        "id": "rbxassetid://6928325971"
+      },
+      {
+        "name": "smoke 36 (@ZonitoVFX)",
+        "id": "rbxassetid://102071926154708"
+      },
+      {
+        "name": "smoke 37 (@ZonitoVFX)",
+        "id": "rbxassetid://10180479311"
+      },
+      {
+        "name": "smoke 38 (@ZonitoVFX)",
+        "id": "rbxassetid://1084987899"
+      },
+      {
+        "name": "smoke 39 (@ZonitoVFX)",
+        "id": "rbxassetid://7216851225"
+      },
+      {
+        "name": "smoke 4 (@ZonitoVFX)",
+        "id": "rbxassetid://9345352897"
+      },
+      {
+        "name": "smoke 40 (@ZonitoVFX)",
+        "id": "rbxassetid://13366434456"
+      },
+      {
+        "name": "smoke 41 (@ZonitoVFX)",
+        "id": "rbxassetid://9841245813"
+      },
+      {
+        "name": "smoke 42 (@ZonitoVFX)",
+        "id": "rbxassetid://13380517587"
+      },
+      {
+        "name": "smoke 43 (@ZonitoVFX)",
+        "id": "rbxassetid://13958121160"
+      },
+      {
+        "name": "smoke 44 (@ZonitoVFX)",
+        "id": "rbxassetid://8684351794"
+      },
+      {
+        "name": "smoke 45 (@ZonitoVFX)",
+        "id": "rbxassetid://1012159668"
+      },
+      {
+        "name": "smoke 46 (@ZonitoVFX)",
+        "id": "rbxassetid://1525327413"
+      },
+      {
+        "name": "smoke 47 (@ZonitoVFX)",
+        "id": "rbxassetid://11037788516"
+      },
+      {
+        "name": "smoke 48 (@ZonitoVFX)",
+        "id": "rbxassetid://11037788072"
+      },
+      {
+        "name": "smoke 49 (@ZonitoVFX)",
+        "id": "rbxassetid://11037787050"
+      },
+      {
+        "name": "smoke 5 (@ZonitoVFX)",
+        "id": "rbxassetid://107546478946602"
+      },
+      {
+        "name": "smoke 50 (@ZonitoVFX)",
+        "id": "rbxassetid://14050358959"
+      },
+      {
+        "name": "smoke 51 (@ZonitoVFX)",
+        "id": "rbxassetid://15271738362"
+      },
+      {
+        "name": "smoke 6 (@ZonitoVFX)",
+        "id": "rbxassetid://15753663130"
+      },
+      {
+        "name": "smoke 7 (@ZonitoVFX)",
+        "id": "rbxassetid://9841245689"
+      },
+      {
+        "name": "smoke 8 (@ZonitoVFX)",
+        "id": "rbxassetid://14050231318"
+      },
+      {
+        "name": "smoke 9 (@ZonitoVFX)",
+        "id": "rbxassetid://11037784926"
+      },
+      {
+        "name": "Smoke Circle (@ZonitoVFX)",
+        "id": "rbxassetid://12865656309",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Smoke Debris (@ZonitoVFX)",
+        "id": "rbxassetid://86109448692591"
+      },
+      {
+        "name": "Smoke Dispersing 4x4 (@ZonitoVFX)",
+        "id": "rbxassetid://87435985713613",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Smoke Moving Outward 4x4 (@ZonitoVFX)",
+        "id": "rbxassetid://85151678322452",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Smoke Puff Dispersing 4x4 (@ZonitoVFX)",
+        "id": "rbxassetid://95021941048740",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "smoke ring (@ZonitoVFX)",
+        "id": "rbxassetid://7216850983"
+      },
+      {
+        "name": "Smoke Shockwave (@ZonitoVFX)",
+        "id": "rbxassetid://132671694492308"
+      },
+      {
+        "name": "Smoke with glowing circle specs (@ZonitoVFX)",
+        "id": "rbxassetid://86354126672265"
+      },
+      {
+        "name": "smoke with holes (@ZonitoVFX)",
+        "id": "rbxassetid://17227327193"
+      },
+      {
+        "name": "smoke with holes 2 (@ZonitoVFX)",
+        "id": "rbxassetid://13958153112"
+      },
+      {
+        "name": "Smoke1 (@ZonitoVFX)",
+        "id": "rbxassetid://16867339834",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Smoke10 (@ZonitoVFX)",
+        "id": "rbxassetid://16867365247",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Smoke11 (@ZonitoVFX)",
+        "id": "rbxassetid://16867368702",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Smoke13 (@ZonitoVFX)",
+        "id": "rbxassetid://16867375106",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Smoke18 (@ZonitoVFX)",
+        "id": "rbxassetid://16867389591",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Smoke21 (@ZonitoVFX)",
+        "id": "rbxassetid://16867399811",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Smoke22 (@ZonitoVFX)",
+        "id": "rbxassetid://16867444334",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Smoke23 (@ZonitoVFX)",
+        "id": "rbxassetid://16867447521",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Smoke27 (@ZonitoVFX)",
+        "id": "rbxassetid://16867460128",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Smoke28 (@ZonitoVFX)",
+        "id": "rbxassetid://16867472020",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Smoke32 (@ZonitoVFX)",
+        "id": "rbxassetid://16867490141",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Smoke33 (@ZonitoVFX)",
+        "id": "rbxassetid://16867492882",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Smoke37 (@ZonitoVFX)",
+        "id": "rbxassetid://16867514432",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Smoke4 (@ZonitoVFX)",
+        "id": "rbxassetid://16867347280",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Smoke40 (@ZonitoVFX)",
+        "id": "rbxassetid://16867530947",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Smoke41 (@ZonitoVFX)",
+        "id": "rbxassetid://16867537263",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Smoke42 (@ZonitoVFX)",
+        "id": "rbxassetid://16867540460",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Smoke45 (@ZonitoVFX)",
+        "id": "rbxassetid://16867563190",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Smoke48 (@ZonitoVFX)",
+        "id": "rbxassetid://16867583923",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Smoke5 (@ZonitoVFX)",
+        "id": "rbxassetid://16867352057",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Smoke8 (@ZonitoVFX)",
+        "id": "rbxassetid://16867359536",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Smoke9 (@ZonitoVFX)",
+        "id": "rbxassetid://16867361532",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Solid Smoke Grow Fading 4x4 (@ZonitoVFX)",
+        "id": "rbxassetid://132339651729337",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Space Smoke 1 (@ZonitoVFX)",
+        "id": "rbxassetid://92739826225814",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Sparkling Fog 4x4 (@ZonitoVFX)",
+        "id": "rbxassetid://114474324962687",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Spiked Smoke (@ZonitoVFX)",
+        "id": "rbxassetid://13764992917",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "spiky smoke (@ZonitoVFX)",
+        "id": "rbxassetid://883906867"
+      },
+      {
+        "name": "Strange Movement (@ZonitoVFX)",
+        "id": "rbxassetid://13743483729",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Strange Smoke (@ZonitoVFX)",
+        "id": "rbxassetid://119539009175582",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Strange Smoke 2 (@ZonitoVFX)",
+        "id": "rbxassetid://80998241063644",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Style Smoke 10 (@ZonitoVFX)",
+        "id": "rbxassetid://105661977030808",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Style Smoke 11 (@ZonitoVFX)",
+        "id": "rbxassetid://87963721330570",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Style Smoke 12 (@ZonitoVFX)",
+        "id": "rbxassetid://100077355630511",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Style Smoke 13 (@ZonitoVFX)",
+        "id": "rbxassetid://105164420635468",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Style Smoke 14 (@ZonitoVFX)",
+        "id": "rbxassetid://89845863976756",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Style Smoke 15 (@ZonitoVFX)",
+        "id": "rbxassetid://114236605310142",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Style Smoke 16 (@ZonitoVFX)",
+        "id": "rbxassetid://103572034637275",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Style Smoke 17 (@ZonitoVFX)",
+        "id": "rbxassetid://119506860310243",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Style Smoke 18 (@ZonitoVFX)",
+        "id": "rbxassetid://74093945713452",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Style Smoke 19 (@ZonitoVFX)",
+        "id": "rbxassetid://94299836143369",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Style Smoke 2 (@ZonitoVFX)",
+        "id": "rbxassetid://103728496037926",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Style Smoke 20 (@ZonitoVFX)",
+        "id": "rbxassetid://92487337375861",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Style Smoke 21 (@ZonitoVFX)",
+        "id": "rbxassetid://130177060021326",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Style Smoke 22 (@ZonitoVFX)",
+        "id": "rbxassetid://113664227757340",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Style Smoke 23 (@ZonitoVFX)",
+        "id": "rbxassetid://83228127120346",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Style Smoke 24 (@ZonitoVFX)",
+        "id": "rbxassetid://110523282859699",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Style Smoke 25 (@ZonitoVFX)",
+        "id": "rbxassetid://98047670375459",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Style Smoke 26 (@ZonitoVFX)",
+        "id": "rbxassetid://115148259760053",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Style Smoke 27 (@ZonitoVFX)",
+        "id": "rbxassetid://138304117919104",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Style Smoke 28 (@ZonitoVFX)",
+        "id": "rbxassetid://83081221602653",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Style Smoke 29 (@ZonitoVFX)",
+        "id": "rbxassetid://125645359102949",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Style Smoke 3 (@ZonitoVFX)",
+        "id": "rbxassetid://99966049870137",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Style Smoke 31 (@ZonitoVFX)",
+        "id": "rbxassetid://77462557071070",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Style Smoke 32 (@ZonitoVFX)",
+        "id": "rbxassetid://112395972351511",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Style Smoke 33 (@ZonitoVFX)",
+        "id": "rbxassetid://118677349749802",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Style Smoke 35 (@ZonitoVFX)",
+        "id": "rbxassetid://125015528049481",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Style Smoke 36 (@ZonitoVFX)",
+        "id": "rbxassetid://119548113391566",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Style Smoke 37 (@ZonitoVFX)",
+        "id": "rbxassetid://103977667555281",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Style Smoke 38 (@ZonitoVFX)",
+        "id": "rbxassetid://72003768969120",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Style Smoke 39 (@ZonitoVFX)",
+        "id": "rbxassetid://114648201129593",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Style Smoke 41 (@ZonitoVFX)",
+        "id": "rbxassetid://81326410757433",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Style Smoke 42 (@ZonitoVFX)",
+        "id": "rbxassetid://72986851966538",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Style Smoke 5 (@ZonitoVFX)",
+        "id": "rbxassetid://137275300845869",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Style Smoke 6 (@ZonitoVFX)",
+        "id": "rbxassetid://113279119176722",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Style Smoke 7 (@ZonitoVFX)",
+        "id": "rbxassetid://95471138033876",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Style Smoke 8 (@ZonitoVFX)",
+        "id": "rbxassetid://92936896896154",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Style Smoke 9 (@ZonitoVFX)",
+        "id": "rbxassetid://84578970240313",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Stylized Dark Smoke (@ZonitoVFX)",
+        "id": "rbxassetid://91331861060852"
+      },
+      {
+        "name": "Stylized Smoke (@ZonitoVFX)",
+        "id": "rbxassetid://11842007223",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Stylized Smoke 16 (@ZonitoVFX)",
+        "id": "rbxassetid://95338874085420",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Stylized Smoke 17 (@ZonitoVFX)",
+        "id": "rbxassetid://112709281377260",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Stylized Smoke 18 fading coloured (@ZonitoVFX)",
+        "id": "rbxassetid://11841836676",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Stylized Smoke 19 (@ZonitoVFX)",
+        "id": "rbxassetid://93956384000983",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Stylized Smoke 21fading (@ZonitoVFX)",
+        "id": "rbxassetid://11943560085",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Stylized Smoke 6 (@ZonitoVFX)",
+        "id": "rbxassetid://82615786879266",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Stylized Smoke 8 (@ZonitoVFX)",
+        "id": "rbxassetid://121512187723923",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Stylized Smoke 9 (@ZonitoVFX)",
+        "id": "rbxassetid://75225628767823",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Stylized Smoke Circle1 (@ZonitoVFX)",
+        "id": "rbxassetid://15068135889",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Stylized Smoke Dissolve 4x4 (@ZonitoVFX)",
+        "id": "rbxassetid://137961448331456",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Stylized Smoke fading (@ZonitoVFX)",
+        "id": "rbxassetid://13743936715",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Stylized Smoke fading 3 (@ZonitoVFX)",
+        "id": "rbxassetid://121409713377737",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Stylized Smoke1 (@ZonitoVFX)",
+        "id": "rbxassetid://14374273963",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Stylized Smoke10 (@ZonitoVFX)",
+        "id": "rbxassetid://82103606978024",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Stylized Smoke11 fading (@ZonitoVFX)",
+        "id": "rbxassetid://138270984714302",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Stylized Smoke12 fading (@ZonitoVFX)",
+        "id": "rbxassetid://140471746213044",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Stylized Smoke13 fading (@ZonitoVFX)",
+        "id": "rbxassetid://17612093017",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Stylized Smoke14 fading (@ZonitoVFX)",
+        "id": "rbxassetid://15072761142",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Stylized Smoke15 fading (@ZonitoVFX)",
+        "id": "rbxassetid://11855544753",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Stylized Smoke16 fading circle (@ZonitoVFX)",
+        "id": "rbxassetid://135240404113255",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Stylized Smoke17 fading (@ZonitoVFX)",
+        "id": "rbxassetid://11826696782",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Stylized Smoke19 fading (@ZonitoVFX)",
+        "id": "rbxassetid://13724238656",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Stylized Smoke2 (@ZonitoVFX)",
+        "id": "rbxassetid://12110213243",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Stylized Smoke20 fading (@ZonitoVFX)",
+        "id": "rbxassetid://13727078625",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Stylized Smoke23 (@ZonitoVFX)",
+        "id": "rbxassetid://15675210127",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Stylized Smoke23 fading (@ZonitoVFX)",
+        "id": "rbxassetid://11857153748",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Stylized Smoke24 (@ZonitoVFX)",
+        "id": "rbxassetid://15828867903",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Stylized Smoke243 (@ZonitoVFX)",
+        "id": "rbxassetid://14263168584",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Stylized Smoke25 expanding (@ZonitoVFX)",
+        "id": "rbxassetid://11632052078",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Stylized Smoke26 (@ZonitoVFX)",
+        "id": "rbxassetid://138372515259698",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Stylized Smoke26 Fading (@ZonitoVFX)",
+        "id": "rbxassetid://13505055012",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Stylized Smoke27 Galaxy Fading (@ZonitoVFX)",
+        "id": "rbxassetid://110549281481684",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Stylized Smoke28 Galaxy (@ZonitoVFX)",
+        "id": "rbxassetid://12506004739",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Stylized Smoke29 Fading (@ZonitoVFX)",
+        "id": "rbxassetid://16924852505",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Stylized Smoke29 Fading 2 (@ZonitoVFX)",
+        "id": "rbxassetid://16018044176",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Stylized Smoke31 fading (@ZonitoVFX)",
+        "id": "rbxassetid://10762320182",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Stylized Smoke32 fading (@ZonitoVFX)",
+        "id": "rbxassetid://12660796319",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Stylized Smoke33 fading (@ZonitoVFX)",
+        "id": "rbxassetid://11827618350",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Stylized Smoke34 (@ZonitoVFX)",
+        "id": "rbxassetid://11845281419",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Stylized Smoke35 fading (@ZonitoVFX)",
+        "id": "rbxassetid://11842149409",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Stylized Smoke36 (@ZonitoVFX)",
+        "id": "rbxassetid://12350056117",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Stylized Smoke37 (@ZonitoVFX)",
+        "id": "rbxassetid://16924719592",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Stylized Smoke38 fading (@ZonitoVFX)",
+        "id": "rbxassetid://11826642105",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Stylized Smoke39 fading (@ZonitoVFX)",
+        "id": "rbxassetid://13726321388",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Stylized Smoke4 (@ZonitoVFX)",
+        "id": "rbxassetid://13726311040",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Stylized Smoke40 cloud (@ZonitoVFX)",
+        "id": "rbxassetid://16867377762",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Stylized Smoke41 fading (@ZonitoVFX)",
+        "id": "rbxassetid://16867380634",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Stylized Smoke42 fading (@ZonitoVFX)",
+        "id": "rbxassetid://16867387523",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Stylized Smoke43 fading (@ZonitoVFX)",
+        "id": "rbxassetid://16867383201",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Stylized Smoke44 fading (@ZonitoVFX)",
+        "id": "rbxassetid://16867342570",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Stylized Smoke45 Fading (@ZonitoVFX)",
+        "id": "rbxassetid://16867371255",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Stylized Smoke46 fading (@ZonitoVFX)",
+        "id": "rbxassetid://16867394877",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Stylized Smoke47 Fading (@ZonitoVFX)",
+        "id": "rbxassetid://16867397491",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Stylized Smoke48 fading (@ZonitoVFX)",
+        "id": "rbxassetid://16867450345",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Stylized Smoke49 (@ZonitoVFX)",
+        "id": "rbxassetid://16867453466",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Stylized Smoke5 (@ZonitoVFX)",
+        "id": "rbxassetid://11842590711",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Stylized Smoke50 (@ZonitoVFX)",
+        "id": "rbxassetid://16867456199",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Stylized Smoke51 fading (@ZonitoVFX)",
+        "id": "rbxassetid://16867479408",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Stylized Smoke52 fading (@ZonitoVFX)",
+        "id": "rbxassetid://16867344972",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Stylized Smoke53 fading (@ZonitoVFX)",
+        "id": "rbxassetid://16867487007",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Stylized Smoke53 fading 2 (@ZonitoVFX)",
+        "id": "rbxassetid://16867483883",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Stylized Smoke55 fading (@ZonitoVFX)",
+        "id": "rbxassetid://16867497283",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Stylized Smoke56 circle (@ZonitoVFX)",
+        "id": "rbxassetid://15855917528",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Stylized Smoke57 (@ZonitoVFX)",
+        "id": "rbxassetid://16867503441",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Stylized Smoke58 (@ZonitoVFX)",
+        "id": "rbxassetid://16867507329",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Stylized Smoke59 fading (@ZonitoVFX)",
+        "id": "rbxassetid://16867522149",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Stylized Smoke6 (@ZonitoVFX)",
+        "id": "rbxassetid://13828988163",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Stylized Smoke60 fading (@ZonitoVFX)",
+        "id": "rbxassetid://16867527601",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Stylized Smoke61 fading (@ZonitoVFX)",
+        "id": "rbxassetid://16867548275",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Stylized Smoke62 fading (@ZonitoVFX)",
+        "id": "rbxassetid://16867557304",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Stylized Smoke64 (@ZonitoVFX)",
+        "id": "rbxassetid://16867578092",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Stylized Smoke64 fading (@ZonitoVFX)",
+        "id": "rbxassetid://16867567145",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Stylized Smoke65 fading (@ZonitoVFX)",
+        "id": "rbxassetid://16867354344",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Stylized Smoke66 (@ZonitoVFX)",
+        "id": "rbxassetid://16867356453",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Stylized Smoke67 (@ZonitoVFX)",
+        "id": "rbxassetid://95791849628501",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Stylized Smoke68 (@ZonitoVFX)",
+        "id": "rbxassetid://16924697121",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Stylized Smoke69 (@ZonitoVFX)",
+        "id": "rbxassetid://10762285217",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Stylized Smoke7 (@ZonitoVFX)",
+        "id": "rbxassetid://13765238618",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Stylized Smoke70 fading (@ZonitoVFX)",
+        "id": "rbxassetid://13743820968",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Stylized Smoke71 fading (@ZonitoVFX)",
+        "id": "rbxassetid://16334792296",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Stylized Smoke72 fading (@ZonitoVFX)",
+        "id": "rbxassetid://13765167337",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Stylized Smoke73 (@ZonitoVFX)",
+        "id": "rbxassetid://16924714763",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Stylized Smoke74 (@ZonitoVFX)",
+        "id": "rbxassetid://11773081059",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Stylized Smoke75 (@ZonitoVFX)",
+        "id": "rbxassetid://73401369007395",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Stylized Smoke8 (@ZonitoVFX)",
+        "id": "rbxassetid://11858203067",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Stylized Smoke9 (@ZonitoVFX)",
+        "id": "rbxassetid://14641036736",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Sucking Smoke (@ZonitoVFX)",
+        "id": "rbxassetid://18455273735",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Swirling Fog (@ZonitoVFX)",
+        "id": "rbxassetid://87418254231660",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Tall Cloud (@ZonitoVFX)",
+        "id": "rbxassetid://132044250531591",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Tall Realistic Smoke (@ZonitoVFX)",
+        "id": "rbxassetid://11867375448",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Thaw Dissolve 1 (@thawux)",
+        "id": "rbxassetid://97363009414421"
+      },
+      {
+        "name": "Thaw Dissolve 2 (@thawux)",
+        "id": "rbxassetid://124573901778836"
+      },
+      {
+        "name": "Thaw Dissolve 3 (@thawux)",
+        "id": "rbxassetid://137040783566185"
+      },
+      {
+        "name": "Thaw Dissolve 4 (@thawux)",
+        "id": "rbxassetid://86786495626741"
+      },
+      {
+        "name": "Thaw Dissolve 5 (@thawux)",
+        "id": "rbxassetid://127266503615439"
+      },
+      {
+        "name": "Thaw Dissolve 6 (@thawux)",
+        "id": "rbxassetid://132695994033487"
+      },
+      {
+        "name": "Thaw Dissolve 7 (@thawux)",
+        "id": "rbxassetid://138379632022078"
+      },
+      {
+        "name": "Thaw Dissolve 8 (@thawux)",
+        "id": "rbxassetid://120140089410785",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Thaw Outlined Dissove (@thawux)",
+        "id": "rbxassetid://77352221613652",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Thick Dark Smoke (@ZonitoVFX)",
+        "id": "rbxassetid://11355872735",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Thick Fog (@ZonitoVFX)",
+        "id": "rbxassetid://96540548770170",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Thin Fog (@ZonitoVFX)",
+        "id": "rbxassetid://14066311352",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Thinning Smoke Fading (@ZonitoVFX)",
+        "id": "rbxassetid://11338531964",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Topright Smoke (@ZonitoVFX)",
+        "id": "rbxassetid://15013979783",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Transparent Fog (@ZonitoVFX)",
+        "id": "rbxassetid://11458438415",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Unmoving Smoke (@ZonitoVFX)",
+        "id": "rbxassetid://18451844545",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Vertical Smoke Fire 4x4 (@ZonitoVFX)",
+        "id": "rbxassetid://108311429809696",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Wavy Chromatic Circle Smoke 4x4 (@ZonitoVFX)",
+        "id": "rbxassetid://77629463247168",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "wavy smoke (@ZonitoVFX)",
+        "id": "rbxassetid://14050078974"
+      },
+      {
+        "name": "wavy smoke 2 (@ZonitoVFX)",
+        "id": "rbxassetid://11414312820"
+      },
+      {
+        "name": "wavy smoke 3 (@ZonitoVFX)",
+        "id": "rbxassetid://13958110279"
+      },
+      {
+        "name": "Weird Smoke (@ZonitoVFX)",
+        "id": "rbxassetid://126849989717539",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "White Energy Blank Smoke (@ZonitoVFX)",
+        "id": "rbxassetid://14061881951",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "White Fog (@ZonitoVFX)",
+        "id": "rbxassetid://11381553025",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "White void (@ZonitoVFX)",
+        "id": "rbxassetid://108791779184174",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Wisp (@ZonitoVFX)",
+        "id": "rbxassetid://139646456766666",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Wispy Energy Smoke (@ZonitoVFX)",
+        "id": "rbxassetid://74117306337150"
+      }
+    ]
+  }
+]

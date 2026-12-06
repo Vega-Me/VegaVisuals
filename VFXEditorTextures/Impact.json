@@ -1,0 +1,3210 @@
+[
+  {
+    "name": "Impact",
+    "content": [
+      {
+        "name": "4x4 Impact (@ZonitoVFX)",
+        "id": "rbxassetid://12800352216",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Arrow Impact (@ZonitoVFX)",
+        "id": "rbxassetid://104431684789902",
+        "flipbookLayout": "2x2"
+      },
+      {
+        "name": "Basic Hit (@ZonitoVFX)",
+        "id": "rbxassetid://14379750639",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Blank White 2x2 (@ZonitoVFX)",
+        "id": "rbxassetid://13801373992",
+        "flipbookLayout": "2x2"
+      },
+      {
+        "name": "Blast Impact (@ZonitoVFX)",
+        "id": "rbxassetid://12733057490"
+      },
+      {
+        "name": "Blast Impact 2 (@ZonitoVFX)",
+        "id": "rbxassetid://7216853231"
+      },
+      {
+        "name": "Blast Impact 3 (@ZonitoVFX)",
+        "id": "rbxassetid://12363831586"
+      },
+      {
+        "name": "Blue impact (@ZonitoVFX)",
+        "id": "rbxassetid://17511019583",
+        "flipbookLayout": "2x2"
+      },
+      {
+        "name": "Blue LE (@ZonitoVFX)",
+        "id": "rbxassetid://10536437810",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Blurry Impact (@ZonitoVFX)",
+        "id": "rbxassetid://112363783718281",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Blurry Impact 2 (@ZonitoVFX)",
+        "id": "rbxassetid://4150730830"
+      },
+      {
+        "name": "Blurry Star Impact (@ZonitoVFX)",
+        "id": "rbxassetid://116952409636124",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Breaking Impact (@ZonitoVFX)",
+        "id": "rbxassetid://17170913066",
+        "flipbookLayout": "2x2"
+      },
+      {
+        "name": "Brighter Impact (@ZonitoVFX)",
+        "id": "rbxassetid://107611611170345",
+        "flipbookLayout": "2x2"
+      },
+      {
+        "name": "Cartoony Impact 1 (@ZonitoVFX)",
+        "id": "rbxassetid://108312218517639",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Cartoony Shards Impact (@ZonitoVFX)",
+        "id": "rbxassetid://131725470525741",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Cartoony Shockwave 4x4 (@ZonitoVFX)",
+        "id": "rbxassetid://119566810529968",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Circle Impact Glowing (@ZonitoVFX)",
+        "id": "rbxassetid://10198434999",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Circle Radial Fading (@ZonitoVFX)",
+        "id": "rbxassetid://95508558639642",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Circling Impact (@ZonitoVFX)",
+        "id": "rbxassetid://108057317016322",
+        "flipbookLayout": "2x2"
+      },
+      {
+        "name": "Circular Impact (@ZonitoVFX)",
+        "id": "rbxassetid://13254484824"
+      },
+      {
+        "name": "Circular Shard Impact (@ZonitoVFX)",
+        "id": "rbxassetid://11037537772"
+      },
+      {
+        "name": "Circular Shard Impact 2 (@ZonitoVFX)",
+        "id": "rbxassetid://11037538385"
+      },
+      {
+        "name": "Circular Smack (@ZonitoVFX)",
+        "id": "rbxassetid://18140248952",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Circular Spike Impact (@ZonitoVFX)",
+        "id": "rbxassetid://11037524920"
+      },
+      {
+        "name": "Circular Spike Impact 2 (@ZonitoVFX)",
+        "id": "rbxassetid://11037523485"
+      },
+      {
+        "name": "Circular Spike Impact 3 (@ZonitoVFX)",
+        "id": "rbxassetid://11037524014"
+      },
+      {
+        "name": "Claw impact (@ZonitoVFX)",
+        "id": "rbxassetid://15118104864",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Coloured Edition (@ZonitoVFX)",
+        "id": "rbxassetid://131857380213805",
+        "flipbookLayout": "2x2"
+      },
+      {
+        "name": "Dark Outline Impact (@ZonitoVFX)",
+        "id": "rbxassetid://13370283312",
+        "flipbookLayout": "2x2"
+      },
+      {
+        "name": "Directional Impact (@ZonitoVFX)",
+        "id": "rbxassetid://8708744804"
+      },
+      {
+        "name": "Directional Impact 2 (@ZonitoVFX)",
+        "id": "rbxassetid://13274617070"
+      },
+      {
+        "name": "Downward Impact (@ZonitoVFX)",
+        "id": "rbxassetid://13997926164",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Downwards Impact (@ZonitoVFX)",
+        "id": "rbxassetid://129378836572027",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Dramatic tower (@ZonitoVFX)",
+        "id": "rbxassetid://89314095553227",
+        "flipbookLayout": "2x2"
+      },
+      {
+        "name": "Dusted Impact (@ZonitoVFX)",
+        "id": "rbxassetid://12402892454"
+      },
+      {
+        "name": "Dusty Impact (@ZonitoVFX)",
+        "id": "rbxassetid://10198439352",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Explosion Impact (@ZonitoVFX)",
+        "id": "rbxassetid://95205105629251",
+        "flipbookLayout": "2x2"
+      },
+      {
+        "name": "Fast Circle (@ZonitoVFX)",
+        "id": "rbxassetid://17323225068",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Fast spiky wave (@ZonitoVFX)",
+        "id": "rbxassetid://17612128831",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Filled hollow impact (@ZonitoVFX)",
+        "id": "rbxassetid://71119868215891",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Fire Impact (@ZonitoVFX)",
+        "id": "rbxassetid://8612207012"
+      },
+      {
+        "name": "Fixed circle impact (@ZonitoVFX)",
+        "id": "rbxassetid://134557993252093",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "flash impact (@ZonitoVFX)",
+        "id": "rbxassetid://116065221253511",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Flickering impact (@ZonitoVFX)",
+        "id": "rbxassetid://15343221274",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Flower Shockwave (@ZonitoVFX)",
+        "id": "rbxassetid://79338909305152",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Full Impact (@ZonitoVFX)",
+        "id": "rbxassetid://11037533095"
+      },
+      {
+        "name": "Full short impact (@ZonitoVFX)",
+        "id": "rbxassetid://115475105765006",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Fuller version impact (@ZonitoVFX)",
+        "id": "rbxassetid://77765352190188",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Galaxy Impact (@ZonitoVFX)",
+        "id": "rbxassetid://99655586710070",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Glass Impact (@ZonitoVFX)",
+        "id": "rbxassetid://76161015334698",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Glowing Impact 2 (@ZonitoVFX)",
+        "id": "rbxassetid://13990234027",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Glowing Spiked Impact (@ZonitoVFX)",
+        "id": "rbxassetid://16504055084",
+        "flipbookLayout": "2x2"
+      },
+      {
+        "name": "Glowing star impact (@ZonitoVFX)",
+        "id": "rbxassetid://106684436267586",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Grey upwards impact (@ZonitoVFX)",
+        "id": "rbxassetid://71362683235160",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Grey version imp[act (@ZonitoVFX)",
+        "id": "rbxassetid://112250384058536",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Growing star (@ZonitoVFX)",
+        "id": "rbxassetid://13370267318",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Hollow Circular Impact (@ZonitoVFX)",
+        "id": "rbxassetid://10365553480"
+      },
+      {
+        "name": "Impact1 (@ZonitoVFX)",
+        "id": "rbxassetid://16879949189",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Impact10 (@ZonitoVFX)",
+        "id": "rbxassetid://16880045313",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Impact100 (@ZonitoVFX)",
+        "id": "rbxassetid://8944123381"
+      },
+      {
+        "name": "Impact101 (@ZonitoVFX)",
+        "id": "rbxassetid://16924600802"
+      },
+      {
+        "name": "Impact102 (@ZonitoVFX)",
+        "id": "rbxassetid://8944233139"
+      },
+      {
+        "name": "Impact103 (@ZonitoVFX)",
+        "id": "rbxassetid://99337450236184"
+      },
+      {
+        "name": "Impact104 (@ZonitoVFX)",
+        "id": "rbxassetid://11037507524"
+      },
+      {
+        "name": "Impact105 (@ZonitoVFX)",
+        "id": "rbxassetid://18475192728"
+      },
+      {
+        "name": "Impact106 (@ZonitoVFX)",
+        "id": "rbxassetid://9973574373"
+      },
+      {
+        "name": "Impact107 (@ZonitoVFX)",
+        "id": "rbxassetid://15502017128"
+      },
+      {
+        "name": "Impact108 (@ZonitoVFX)",
+        "id": "rbxassetid://14032891115"
+      },
+      {
+        "name": "Impact109 (@ZonitoVFX)",
+        "id": "rbxassetid://13580356309"
+      },
+      {
+        "name": "Impact11 (@ZonitoVFX)",
+        "id": "rbxassetid://16892049507",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Impact110 (@ZonitoVFX)",
+        "id": "rbxassetid://11037289125"
+      },
+      {
+        "name": "Impact111 (@ZonitoVFX)",
+        "id": "rbxassetid://13455499583"
+      },
+      {
+        "name": "Impact112 (@ZonitoVFX)",
+        "id": "rbxassetid://15232757562"
+      },
+      {
+        "name": "Impact113 (@ZonitoVFX)",
+        "id": "rbxassetid://15501955427"
+      },
+      {
+        "name": "Impact114 (@ZonitoVFX)",
+        "id": "rbxassetid://11037296114"
+      },
+      {
+        "name": "Impact115 (@ZonitoVFX)",
+        "id": "rbxassetid://10365550581"
+      },
+      {
+        "name": "Impact116 (@ZonitoVFX)",
+        "id": "rbxassetid://10365552890"
+      },
+      {
+        "name": "Impact117 (@ZonitoVFX)",
+        "id": "rbxassetid://15333808121"
+      },
+      {
+        "name": "Impact118 (@ZonitoVFX)",
+        "id": "rbxassetid://11037478082"
+      },
+      {
+        "name": "Impact119 (@ZonitoVFX)",
+        "id": "rbxassetid://11724474936"
+      },
+      {
+        "name": "Impact12 (@ZonitoVFX)",
+        "id": "rbxassetid://16880058174",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Impact120 (@ZonitoVFX)",
+        "id": "rbxassetid://127747259338164"
+      },
+      {
+        "name": "Impact121 (@ZonitoVFX)",
+        "id": "rbxassetid://11037492906"
+      },
+      {
+        "name": "Impact122 (@ZonitoVFX)",
+        "id": "rbxassetid://95607941803183"
+      },
+      {
+        "name": "Impact123 (@ZonitoVFX)",
+        "id": "rbxassetid://15501997648"
+      },
+      {
+        "name": "Impact124 (@ZonitoVFX)",
+        "id": "rbxassetid://11724115053"
+      },
+      {
+        "name": "Impact125 (@ZonitoVFX)",
+        "id": "rbxassetid://15501920566"
+      },
+      {
+        "name": "Impact126 (@ZonitoVFX)",
+        "id": "rbxassetid://11724113033"
+      },
+      {
+        "name": "Impact127 (@ZonitoVFX)",
+        "id": "rbxassetid://13463778159"
+      },
+      {
+        "name": "Impact128 (@ZonitoVFX)",
+        "id": "rbxassetid://15501967496"
+      },
+      {
+        "name": "Impact129 (@ZonitoVFX)",
+        "id": "rbxassetid://8952338236"
+      },
+      {
+        "name": "Impact13 (@ZonitoVFX)",
+        "id": "rbxassetid://16892226410"
+      },
+      {
+        "name": "Impact130 (@ZonitoVFX)",
+        "id": "rbxassetid://8214519968"
+      },
+      {
+        "name": "Impact131 (@ZonitoVFX)",
+        "id": "rbxassetid://13877773941"
+      },
+      {
+        "name": "Impact132 (@ZonitoVFX)",
+        "id": "rbxassetid://13848361424"
+      },
+      {
+        "name": "Impact133 (@ZonitoVFX)",
+        "id": "rbxassetid://17116634286"
+      },
+      {
+        "name": "Impact134 (@ZonitoVFX)",
+        "id": "rbxassetid://11037301237"
+      },
+      {
+        "name": "Impact135 (@ZonitoVFX)",
+        "id": "rbxassetid://7265756294"
+      },
+      {
+        "name": "Impact136 (@ZonitoVFX)",
+        "id": "rbxassetid://14198289536"
+      },
+      {
+        "name": "Impact137 (@ZonitoVFX)",
+        "id": "rbxassetid://15501933324"
+      },
+      {
+        "name": "Impact138 (@ZonitoVFX)",
+        "id": "rbxassetid://15501919877"
+      },
+      {
+        "name": "Impact139 (@ZonitoVFX)",
+        "id": "rbxassetid://8944129346"
+      },
+      {
+        "name": "Impact14 (@ZonitoVFX)",
+        "id": "rbxassetid://16892228336"
+      },
+      {
+        "name": "Impact140 (@ZonitoVFX)",
+        "id": "rbxassetid://13177040089"
+      },
+      {
+        "name": "Impact141 (@ZonitoVFX)",
+        "id": "rbxassetid://17230502008"
+      },
+      {
+        "name": "Impact142 (@ZonitoVFX)",
+        "id": "rbxassetid://17230469812"
+      },
+      {
+        "name": "Impact143 (@ZonitoVFX)",
+        "id": "rbxassetid://15249897265"
+      },
+      {
+        "name": "Impact144 (@ZonitoVFX)",
+        "id": "rbxassetid://15501925850"
+      },
+      {
+        "name": "Impact145 (@ZonitoVFX)",
+        "id": "rbxassetid://18765326355"
+      },
+      {
+        "name": "Impact146 (@ZonitoVFX)",
+        "id": "rbxassetid://15268073634"
+      },
+      {
+        "name": "Impact147 (@ZonitoVFX)",
+        "id": "rbxassetid://11037292477"
+      },
+      {
+        "name": "Impact148 (@ZonitoVFX)",
+        "id": "rbxassetid://15502017772"
+      },
+      {
+        "name": "Impact149 (@ZonitoVFX)",
+        "id": "rbxassetid://12188469991"
+      },
+      {
+        "name": "Impact15 (@ZonitoVFX)",
+        "id": "rbxassetid://16892231149"
+      },
+      {
+        "name": "Impact150 (@ZonitoVFX)",
+        "id": "rbxassetid://14197513621"
+      },
+      {
+        "name": "Impact151 (@ZonitoVFX)",
+        "id": "rbxassetid://1084991215"
+      },
+      {
+        "name": "Impact152 (@ZonitoVFX)",
+        "id": "rbxassetid://8944126011"
+      },
+      {
+        "name": "Impact153 (@ZonitoVFX)",
+        "id": "rbxassetid://6835970470"
+      },
+      {
+        "name": "Impact154 (@ZonitoVFX)",
+        "id": "rbxassetid://11037302597"
+      },
+      {
+        "name": "Impact155 (@ZonitoVFX)",
+        "id": "rbxassetid://15501999565"
+      },
+      {
+        "name": "Impact156 (@ZonitoVFX)",
+        "id": "rbxassetid://15502029648"
+      },
+      {
+        "name": "Impact157 (@ZonitoVFX)",
+        "id": "rbxassetid://99980265941271"
+      },
+      {
+        "name": "Impact158 (@ZonitoVFX)",
+        "id": "rbxassetid://14005262616"
+      },
+      {
+        "name": "Impact159 (@ZonitoVFX)",
+        "id": "rbxassetid://15501906908"
+      },
+      {
+        "name": "Impact16 (@ZonitoVFX)",
+        "id": "rbxassetid://16892233716"
+      },
+      {
+        "name": "Impact160 (@ZonitoVFX)",
+        "id": "rbxassetid://15502010285"
+      },
+      {
+        "name": "Impact161 (@ZonitoVFX)",
+        "id": "rbxassetid://11037541246"
+      },
+      {
+        "name": "Impact162 (@ZonitoVFX)",
+        "id": "rbxassetid://15502007372"
+      },
+      {
+        "name": "Impact163 (@ZonitoVFX)",
+        "id": "rbxassetid://15501966424"
+      },
+      {
+        "name": "Impact164 (@ZonitoVFX)",
+        "id": "rbxassetid://17156802091"
+      },
+      {
+        "name": "Impact165 (@ZonitoVFX)",
+        "id": "rbxassetid://7216853032"
+      },
+      {
+        "name": "Impact166 (@ZonitoVFX)",
+        "id": "rbxassetid://9841256471"
+      },
+      {
+        "name": "Impact167 (@ZonitoVFX)",
+        "id": "rbxassetid://14242380855"
+      },
+      {
+        "name": "Impact168 (@ZonitoVFX)",
+        "id": "rbxassetid://15502030525"
+      },
+      {
+        "name": "Impact169 (@ZonitoVFX)",
+        "id": "rbxassetid://15502025766"
+      },
+      {
+        "name": "Impact17 (@ZonitoVFX)",
+        "id": "rbxassetid://16892238303"
+      },
+      {
+        "name": "Impact170 (@ZonitoVFX)",
+        "id": "rbxassetid://15502005578"
+      },
+      {
+        "name": "Impact171 (@ZonitoVFX)",
+        "id": "rbxassetid://15502006411"
+      },
+      {
+        "name": "Impact172 (@ZonitoVFX)",
+        "id": "rbxassetid://12939126110"
+      },
+      {
+        "name": "Impact173 (@ZonitoVFX)",
+        "id": "rbxassetid://7216980507"
+      },
+      {
+        "name": "Impact174 (@ZonitoVFX)",
+        "id": "rbxassetid://15502021815"
+      },
+      {
+        "name": "Impact175 (@ZonitoVFX)",
+        "id": "rbxassetid://15268104281"
+      },
+      {
+        "name": "Impact176 (@ZonitoVFX)",
+        "id": "rbxassetid://15501915947"
+      },
+      {
+        "name": "Impact177 (@ZonitoVFX)",
+        "id": "rbxassetid://15502000285"
+      },
+      {
+        "name": "Impact178 (@ZonitoVFX)",
+        "id": "rbxassetid://14199219771"
+      },
+      {
+        "name": "Impact179 (@ZonitoVFX)",
+        "id": "rbxassetid://15501996359"
+      },
+      {
+        "name": "Impact18 (@ZonitoVFX)",
+        "id": "rbxassetid://16892240388"
+      },
+      {
+        "name": "Impact180 (@ZonitoVFX)",
+        "id": "rbxassetid://9841259834"
+      },
+      {
+        "name": "Impact181 (@ZonitoVFX)",
+        "id": "rbxassetid://12363834464"
+      },
+      {
+        "name": "Impact182 (@ZonitoVFX)",
+        "id": "rbxassetid://108619105019258"
+      },
+      {
+        "name": "Impact183 (@ZonitoVFX)",
+        "id": "rbxassetid://463049245"
+      },
+      {
+        "name": "Impact184 (@ZonitoVFX)",
+        "id": "rbxassetid://16509999774"
+      },
+      {
+        "name": "Impact185 (@ZonitoVFX)",
+        "id": "rbxassetid://11037300590"
+      },
+      {
+        "name": "Impact186 (@ZonitoVFX)",
+        "id": "rbxassetid://11037303643"
+      },
+      {
+        "name": "Impact187 (@ZonitoVFX)",
+        "id": "rbxassetid://17233782592"
+      },
+      {
+        "name": "Impact188 (@ZonitoVFX)",
+        "id": "rbxassetid://11751891032"
+      },
+      {
+        "name": "Impact189 (@ZonitoVFX)",
+        "id": "rbxassetid://14619110253"
+      },
+      {
+        "name": "Impact19 (@ZonitoVFX)",
+        "id": "rbxassetid://16892242416"
+      },
+      {
+        "name": "Impact190 (@ZonitoVFX)",
+        "id": "rbxassetid://8944212434"
+      },
+      {
+        "name": "Impact191 (@ZonitoVFX)",
+        "id": "rbxassetid://15502023550"
+      },
+      {
+        "name": "Impact192 (@ZonitoVFX)",
+        "id": "rbxassetid://15501934228"
+      },
+      {
+        "name": "Impact193 (@ZonitoVFX)",
+        "id": "rbxassetid://11037298475"
+      },
+      {
+        "name": "Impact194 (@ZonitoVFX)",
+        "id": "rbxassetid://11390649234"
+      },
+      {
+        "name": "Impact195 (@ZonitoVFX)",
+        "id": "rbxassetid://15502015336"
+      },
+      {
+        "name": "Impact196 (@ZonitoVFX)",
+        "id": "rbxassetid://15502018735"
+      },
+      {
+        "name": "Impact197 (@ZonitoVFX)",
+        "id": "rbxassetid://15502013169"
+      },
+      {
+        "name": "Impact198 (@ZonitoVFX)",
+        "id": "rbxassetid://15501970683"
+      },
+      {
+        "name": "Impact199 (@ZonitoVFX)",
+        "id": "rbxassetid://13276340568"
+      },
+      {
+        "name": "Impact2 (@ZonitoVFX)",
+        "id": "rbxassetid://16879953929",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Impact20 (@ZonitoVFX)",
+        "id": "rbxassetid://16892244417"
+      },
+      {
+        "name": "Impact200 (@ZonitoVFX)",
+        "id": "rbxassetid://13008240253"
+      },
+      {
+        "name": "Impact201 (@ZonitoVFX)",
+        "id": "rbxassetid://8050136743"
+      },
+      {
+        "name": "Impact202 (@ZonitoVFX)",
+        "id": "rbxassetid://15694384576"
+      },
+      {
+        "name": "Impact203 (@ZonitoVFX)",
+        "id": "rbxassetid://16924367188"
+      },
+      {
+        "name": "Impact204 (@ZonitoVFX)",
+        "id": "rbxassetid://12402863766"
+      },
+      {
+        "name": "Impact205 (@ZonitoVFX)",
+        "id": "rbxassetid://12363831015"
+      },
+      {
+        "name": "Impact206 (@ZonitoVFX)",
+        "id": "rbxassetid://75575191296959"
+      },
+      {
+        "name": "Impact207 (@ZonitoVFX)",
+        "id": "rbxassetid://14029172882"
+      },
+      {
+        "name": "Impact208 (@ZonitoVFX)",
+        "id": "rbxassetid://13312871240"
+      },
+      {
+        "name": "Impact209 (@ZonitoVFX)",
+        "id": "rbxassetid://13931793771"
+      },
+      {
+        "name": "Impact21 (@ZonitoVFX)",
+        "id": "rbxassetid://16892247104"
+      },
+      {
+        "name": "Impact210 (@ZonitoVFX)",
+        "id": "rbxassetid://8187306950"
+      },
+      {
+        "name": "Impact211 (@ZonitoVFX)",
+        "id": "rbxassetid://16039823176"
+      },
+      {
+        "name": "Impact212 (@ZonitoVFX)",
+        "id": "rbxassetid://15846324276"
+      },
+      {
+        "name": "Impact213 (@ZonitoVFX)",
+        "id": "rbxassetid://16924595234"
+      },
+      {
+        "name": "Impact214 (@ZonitoVFX)",
+        "id": "rbxassetid://10358044068"
+      },
+      {
+        "name": "Impact215 (@ZonitoVFX)",
+        "id": "rbxassetid://12402862092"
+      },
+      {
+        "name": "Impact216 (@ZonitoVFX)",
+        "id": "rbxassetid://15846281508"
+      },
+      {
+        "name": "Impact217 (@ZonitoVFX)",
+        "id": "rbxassetid://12363829499"
+      },
+      {
+        "name": "Impact218 (@ZonitoVFX)",
+        "id": "rbxassetid://14425843511"
+      },
+      {
+        "name": "Impact219 (@ZonitoVFX)",
+        "id": "rbxassetid://7216980374"
+      },
+      {
+        "name": "Impact22 (@ZonitoVFX)",
+        "id": "rbxassetid://16892250048"
+      },
+      {
+        "name": "Impact220 (@ZonitoVFX)",
+        "id": "rbxassetid://12934525258"
+      },
+      {
+        "name": "Impact221 (@ZonitoVFX)",
+        "id": "rbxassetid://12402875536"
+      },
+      {
+        "name": "Impact222 (@ZonitoVFX)",
+        "id": "rbxassetid://12858158832"
+      },
+      {
+        "name": "Impact223 (@ZonitoVFX)",
+        "id": "rbxassetid://13052216743"
+      },
+      {
+        "name": "Impact224 (@ZonitoVFX)",
+        "id": "rbxassetid://91258273437332"
+      },
+      {
+        "name": "Impact225 (@ZonitoVFX)",
+        "id": "rbxassetid://15846296184"
+      },
+      {
+        "name": "Impact226 (@ZonitoVFX)",
+        "id": "rbxassetid://15414372185"
+      },
+      {
+        "name": "Impact227 (@ZonitoVFX)",
+        "id": "rbxassetid://6700005265"
+      },
+      {
+        "name": "Impact228 (@ZonitoVFX)",
+        "id": "rbxassetid://12318428842"
+      },
+      {
+        "name": "Impact229 (@ZonitoVFX)",
+        "id": "rbxassetid://17729696629"
+      },
+      {
+        "name": "Impact23 (@ZonitoVFX)",
+        "id": "rbxassetid://16892252495"
+      },
+      {
+        "name": "Impact230 (@ZonitoVFX)",
+        "id": "rbxassetid://11037771923"
+      },
+      {
+        "name": "Impact231 (@ZonitoVFX)",
+        "id": "rbxassetid://1380079888"
+      },
+      {
+        "name": "Impact232 (@ZonitoVFX)",
+        "id": "rbxassetid://9841274014"
+      },
+      {
+        "name": "Impact233 (@ZonitoVFX)",
+        "id": "rbxassetid://12363835029"
+      },
+      {
+        "name": "Impact234 (@ZonitoVFX)",
+        "id": "rbxassetid://8187305477"
+      },
+      {
+        "name": "Impact235 (@ZonitoVFX)",
+        "id": "rbxassetid://7216853129"
+      },
+      {
+        "name": "Impact236 (@ZonitoVFX)",
+        "id": "rbxassetid://15268103186"
+      },
+      {
+        "name": "Impact237 (@ZonitoVFX)",
+        "id": "rbxassetid://15811619134"
+      },
+      {
+        "name": "Impact238 (@ZonitoVFX)",
+        "id": "rbxassetid://15846230219"
+      },
+      {
+        "name": "Impact239 (@ZonitoVFX)",
+        "id": "rbxassetid://8952335649"
+      },
+      {
+        "name": "Impact24 (@ZonitoVFX)",
+        "id": "rbxassetid://16892255486"
+      },
+      {
+        "name": "Impact240 (@ZonitoVFX)",
+        "id": "rbxassetid://6950204777"
+      },
+      {
+        "name": "Impact241 (@ZonitoVFX)",
+        "id": "rbxassetid://12363834704"
+      },
+      {
+        "name": "Impact242 (@ZonitoVFX)",
+        "id": "rbxassetid://12363835324"
+      },
+      {
+        "name": "Impact243 (@ZonitoVFX)",
+        "id": "rbxassetid://14242086017"
+      },
+      {
+        "name": "Impact244 (@ZonitoVFX)",
+        "id": "rbxassetid://14261185577"
+      },
+      {
+        "name": "Impact245 (@ZonitoVFX)",
+        "id": "rbxassetid://10176632695"
+      },
+      {
+        "name": "Impact246 (@ZonitoVFX)",
+        "id": "rbxassetid://15846425520"
+      },
+      {
+        "name": "Impact247 (@ZonitoVFX)",
+        "id": "rbxassetid://8120282803"
+      },
+      {
+        "name": "Impact248 (@ZonitoVFX)",
+        "id": "rbxassetid://7229481183"
+      },
+      {
+        "name": "Impact249 (@ZonitoVFX)",
+        "id": "rbxassetid://8172249266"
+      },
+      {
+        "name": "Impact25 (@ZonitoVFX)",
+        "id": "rbxassetid://16892258895"
+      },
+      {
+        "name": "Impact250 (@ZonitoVFX)",
+        "id": "rbxassetid://15268140795"
+      },
+      {
+        "name": "Impact251 (@ZonitoVFX)",
+        "id": "rbxassetid://15846377595"
+      },
+      {
+        "name": "Impact252 (@ZonitoVFX)",
+        "id": "rbxassetid://12385813444"
+      },
+      {
+        "name": "Impact253 (@ZonitoVFX)",
+        "id": "rbxassetid://7083340510"
+      },
+      {
+        "name": "Impact254 (@ZonitoVFX)",
+        "id": "rbxassetid://16034329589"
+      },
+      {
+        "name": "Impact255 (@ZonitoVFX)",
+        "id": "rbxassetid://12363833757"
+      },
+      {
+        "name": "Impact256 (@ZonitoVFX)",
+        "id": "rbxassetid://12363806794"
+      },
+      {
+        "name": "Impact257 (@ZonitoVFX)",
+        "id": "rbxassetid://266366832"
+      },
+      {
+        "name": "Impact258 (@ZonitoVFX)",
+        "id": "rbxassetid://18469255840"
+      },
+      {
+        "name": "Impact259 (@ZonitoVFX)",
+        "id": "rbxassetid://12363807038"
+      },
+      {
+        "name": "Impact26 (@ZonitoVFX)",
+        "id": "rbxassetid://16892262663"
+      },
+      {
+        "name": "Impact260 (@ZonitoVFX)",
+        "id": "rbxassetid://8620925663"
+      },
+      {
+        "name": "Impact261 (@ZonitoVFX)",
+        "id": "rbxassetid://16505105356"
+      },
+      {
+        "name": "Impact262 (@ZonitoVFX)",
+        "id": "rbxassetid://15795148629"
+      },
+      {
+        "name": "Impact263 (@ZonitoVFX)",
+        "id": "rbxassetid://531628477"
+      },
+      {
+        "name": "Impact264 (@ZonitoVFX)",
+        "id": "rbxassetid://9119467826"
+      },
+      {
+        "name": "Impact265 (@ZonitoVFX)",
+        "id": "rbxassetid://15232760101"
+      },
+      {
+        "name": "Impact266 (@ZonitoVFX)",
+        "id": "rbxassetid://15846326621"
+      },
+      {
+        "name": "Impact267 (@ZonitoVFX)",
+        "id": "rbxassetid://15268110269"
+      },
+      {
+        "name": "Impact268 (@ZonitoVFX)",
+        "id": "rbxassetid://10357952493"
+      },
+      {
+        "name": "Impact269 (@ZonitoVFX)",
+        "id": "rbxassetid://17426687702"
+      },
+      {
+        "name": "Impact27 (@ZonitoVFX)",
+        "id": "rbxassetid://16892268625"
+      },
+      {
+        "name": "Impact270 (@ZonitoVFX)",
+        "id": "rbxassetid://3060593135"
+      },
+      {
+        "name": "Impact271 (@ZonitoVFX)",
+        "id": "rbxassetid://15157788474"
+      },
+      {
+        "name": "Impact272 (@ZonitoVFX)",
+        "id": "rbxassetid://14052694884"
+      },
+      {
+        "name": "Impact273 (@ZonitoVFX)",
+        "id": "rbxassetid://13052328202"
+      },
+      {
+        "name": "Impact274 (@ZonitoVFX)",
+        "id": "rbxassetid://11037775311"
+      },
+      {
+        "name": "Impact275 (@ZonitoVFX)",
+        "id": "rbxassetid://421935851"
+      },
+      {
+        "name": "Impact276 (@ZonitoVFX)",
+        "id": "rbxassetid://12937922388"
+      },
+      {
+        "name": "Impact277 (@ZonitoVFX)",
+        "id": "rbxassetid://129214390501092"
+      },
+      {
+        "name": "Impact278 (@ZonitoVFX)",
+        "id": "rbxassetid://17222880434"
+      },
+      {
+        "name": "Impact279 (@ZonitoVFX)",
+        "id": "rbxassetid://10151994092"
+      },
+      {
+        "name": "Impact28 (@ZonitoVFX)",
+        "id": "rbxassetid://16892272385"
+      },
+      {
+        "name": "Impact280 (@ZonitoVFX)",
+        "id": "rbxassetid://10039693328"
+      },
+      {
+        "name": "Impact281 (@ZonitoVFX)",
+        "id": "rbxassetid://11037774773"
+      },
+      {
+        "name": "Impact282 (@ZonitoVFX)",
+        "id": "rbxassetid://13254479230"
+      },
+      {
+        "name": "Impact283 (@ZonitoVFX)",
+        "id": "rbxassetid://13911306541"
+      },
+      {
+        "name": "Impact284 (@ZonitoVFX)",
+        "id": "rbxassetid://7216856276"
+      },
+      {
+        "name": "Impact285 (@ZonitoVFX)",
+        "id": "rbxassetid://10358014393"
+      },
+      {
+        "name": "Impact286 (@ZonitoVFX)",
+        "id": "rbxassetid://12402852980"
+      },
+      {
+        "name": "Impact287 (@ZonitoVFX)",
+        "id": "rbxassetid://14163287554"
+      },
+      {
+        "name": "Impact288 (@ZonitoVFX)",
+        "id": "rbxassetid://12329417828"
+      },
+      {
+        "name": "Impact289 (@ZonitoVFX)",
+        "id": "rbxassetid://12713735498"
+      },
+      {
+        "name": "Impact29 (@ZonitoVFX)",
+        "id": "rbxassetid://16892279535"
+      },
+      {
+        "name": "Impact290 (@ZonitoVFX)",
+        "id": "rbxassetid://11037771358"
+      },
+      {
+        "name": "Impact291 (@ZonitoVFX)",
+        "id": "rbxassetid://12102003705"
+      },
+      {
+        "name": "Impact292 (@ZonitoVFX)",
+        "id": "rbxassetid://100377073579906"
+      },
+      {
+        "name": "Impact293 (@ZonitoVFX)",
+        "id": "rbxassetid://91458692181989"
+      },
+      {
+        "name": "Impact294 (@ZonitoVFX)",
+        "id": "rbxassetid://12598574516"
+      },
+      {
+        "name": "Impact295 (@ZonitoVFX)",
+        "id": "rbxassetid://12604178841"
+      },
+      {
+        "name": "Impact296 (@ZonitoVFX)",
+        "id": "rbxassetid://12389942991"
+      },
+      {
+        "name": "Impact297 (@ZonitoVFX)",
+        "id": "rbxassetid://13934866570"
+      },
+      {
+        "name": "Impact298 (@ZonitoVFX)",
+        "id": "rbxassetid://16924551578"
+      },
+      {
+        "name": "Impact299 (@ZonitoVFX)",
+        "id": "rbxassetid://12329058133"
+      },
+      {
+        "name": "Impact3 (@ZonitoVFX)",
+        "id": "rbxassetid://16879957895",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Impact30 (@ZonitoVFX)",
+        "id": "rbxassetid://16892282672"
+      },
+      {
+        "name": "Impact300 (@ZonitoVFX)",
+        "id": "rbxassetid://12363830081"
+      },
+      {
+        "name": "Impact301 (@ZonitoVFX)",
+        "id": "rbxassetid://13504296914"
+      },
+      {
+        "name": "Impact302 (@ZonitoVFX)",
+        "id": "rbxassetid://528280947"
+      },
+      {
+        "name": "Impact303 (@ZonitoVFX)",
+        "id": "rbxassetid://13934906846"
+      },
+      {
+        "name": "Impact304 (@ZonitoVFX)",
+        "id": "rbxassetid://8538309001"
+      },
+      {
+        "name": "Impact305 (@ZonitoVFX)",
+        "id": "rbxassetid://15057249267"
+      },
+      {
+        "name": "Impact306 (@ZonitoVFX)",
+        "id": "rbxassetid://15846363083"
+      },
+      {
+        "name": "Impact307 (@ZonitoVFX)",
+        "id": "rbxassetid://12363806228"
+      },
+      {
+        "name": "Impact308 (@ZonitoVFX)",
+        "id": "rbxassetid://110442790380400"
+      },
+      {
+        "name": "Impact309 (@ZonitoVFX)",
+        "id": "rbxassetid://10238688790"
+      },
+      {
+        "name": "Impact31 (@ZonitoVFX)",
+        "id": "rbxassetid://16892284280"
+      },
+      {
+        "name": "Impact310 (@ZonitoVFX)",
+        "id": "rbxassetid://14186586240"
+      },
+      {
+        "name": "Impact311 (@ZonitoVFX)",
+        "id": "rbxassetid://13366467537"
+      },
+      {
+        "name": "Impact312 (@ZonitoVFX)",
+        "id": "rbxassetid://16511716188"
+      },
+      {
+        "name": "Impact313 (@ZonitoVFX)",
+        "id": "rbxassetid://16511719438"
+      },
+      {
+        "name": "Impact314 (@ZonitoVFX)",
+        "id": "rbxassetid://15190419677"
+      },
+      {
+        "name": "Impact315 (@ZonitoVFX)",
+        "id": "rbxassetid://15846423599"
+      },
+      {
+        "name": "Impact316 (@ZonitoVFX)",
+        "id": "rbxassetid://12402899934"
+      },
+      {
+        "name": "Impact317 (@ZonitoVFX)",
+        "id": "rbxassetid://2083452767"
+      },
+      {
+        "name": "Impact318 (@ZonitoVFX)",
+        "id": "rbxassetid://14101024770"
+      },
+      {
+        "name": "Impact319 (@ZonitoVFX)",
+        "id": "rbxassetid://13322172582"
+      },
+      {
+        "name": "Impact32 (@ZonitoVFX)",
+        "id": "rbxassetid://16892286605"
+      },
+      {
+        "name": "Impact320 (@ZonitoVFX)",
+        "id": "rbxassetid://11155929795"
+      },
+      {
+        "name": "Impact321 (@ZonitoVFX)",
+        "id": "rbxassetid://17511023878"
+      },
+      {
+        "name": "Impact322 (@ZonitoVFX)",
+        "id": "rbxassetid://15107669350"
+      },
+      {
+        "name": "Impact323 (@ZonitoVFX)",
+        "id": "rbxassetid://11155927496"
+      },
+      {
+        "name": "Impact324 (@ZonitoVFX)",
+        "id": "rbxassetid://16442657509"
+      },
+      {
+        "name": "Impact325 (@ZonitoVFX)",
+        "id": "rbxassetid://11155931654"
+      },
+      {
+        "name": "Impact326 (@ZonitoVFX)",
+        "id": "rbxassetid://12363693873"
+      },
+      {
+        "name": "Impact327 (@ZonitoVFX)",
+        "id": "rbxassetid://12402897209"
+      },
+      {
+        "name": "Impact328 (@ZonitoVFX)",
+        "id": "rbxassetid://16924487116"
+      },
+      {
+        "name": "Impact329 (@ZonitoVFX)",
+        "id": "rbxassetid://8538620904"
+      },
+      {
+        "name": "Impact33 (@ZonitoVFX)",
+        "id": "rbxassetid://16892290479"
+      },
+      {
+        "name": "Impact330 (@ZonitoVFX)",
+        "id": "rbxassetid://7216849471"
+      },
+      {
+        "name": "Impact331 (@ZonitoVFX)",
+        "id": "rbxassetid://16310636399"
+      },
+      {
+        "name": "Impact332 (@ZonitoVFX)",
+        "id": "rbxassetid://13877774093"
+      },
+      {
+        "name": "Impact333 (@ZonitoVFX)",
+        "id": "rbxassetid://14457094589"
+      },
+      {
+        "name": "Impact334 (@ZonitoVFX)",
+        "id": "rbxassetid://9263377611"
+      },
+      {
+        "name": "Impact335 (@ZonitoVFX)",
+        "id": "rbxassetid://11037539939"
+      },
+      {
+        "name": "Impact336 (@ZonitoVFX)",
+        "id": "rbxassetid://12362799983"
+      },
+      {
+        "name": "Impact337 (@ZonitoVFX)",
+        "id": "rbxassetid://6508928742"
+      },
+      {
+        "name": "Impact338 (@ZonitoVFX)",
+        "id": "rbxassetid://16640652838"
+      },
+      {
+        "name": "Impact339 (@ZonitoVFX)",
+        "id": "rbxassetid://17426550881"
+      },
+      {
+        "name": "Impact34 (@ZonitoVFX)",
+        "id": "rbxassetid://16892294888"
+      },
+      {
+        "name": "Impact340 (@ZonitoVFX)",
+        "id": "rbxassetid://12363771712"
+      },
+      {
+        "name": "Impact341 (@ZonitoVFX)",
+        "id": "rbxassetid://6900421398"
+      },
+      {
+        "name": "Impact342 (@ZonitoVFX)",
+        "id": "rbxassetid://7136554315"
+      },
+      {
+        "name": "Impact343 (@ZonitoVFX)",
+        "id": "rbxassetid://13580367052"
+      },
+      {
+        "name": "Impact344 (@ZonitoVFX)",
+        "id": "rbxassetid://17311703172"
+      },
+      {
+        "name": "Impact345 (@ZonitoVFX)",
+        "id": "rbxassetid://15058083968"
+      },
+      {
+        "name": "Impact346 (@ZonitoVFX)",
+        "id": "rbxassetid://15264848485"
+      },
+      {
+        "name": "Impact347 (@ZonitoVFX)",
+        "id": "rbxassetid://12937922496"
+      },
+      {
+        "name": "Impact348 (@ZonitoVFX)",
+        "id": "rbxassetid://16895148317"
+      },
+      {
+        "name": "Impact349 (@ZonitoVFX)",
+        "id": "rbxassetid://13776019823"
+      },
+      {
+        "name": "Impact35 (@ZonitoVFX)",
+        "id": "rbxassetid://16892297744"
+      },
+      {
+        "name": "Impact350 (@ZonitoVFX)",
+        "id": "rbxassetid://15232762362"
+      },
+      {
+        "name": "Impact351 (@ZonitoVFX)",
+        "id": "rbxassetid://15846202888"
+      },
+      {
+        "name": "Impact352 (@ZonitoVFX)",
+        "id": "rbxassetid://133641703264989"
+      },
+      {
+        "name": "Impact353 (@ZonitoVFX)",
+        "id": "rbxassetid://15501971863"
+      },
+      {
+        "name": "Impact354 (@ZonitoVFX)",
+        "id": "rbxassetid://16924421156"
+      },
+      {
+        "name": "Impact355 (@ZonitoVFX)",
+        "id": "rbxassetid://12363831334"
+      },
+      {
+        "name": "Impact356 (@ZonitoVFX)",
+        "id": "rbxassetid://15501969840"
+      },
+      {
+        "name": "Impact357 (@ZonitoVFX)",
+        "id": "rbxassetid://10358009229"
+      },
+      {
+        "name": "Impact358 (@ZonitoVFX)",
+        "id": "rbxassetid://14265873041"
+      },
+      {
+        "name": "Impact359 (@ZonitoVFX)",
+        "id": "rbxassetid://12389944306"
+      },
+      {
+        "name": "Impact36 (@ZonitoVFX)",
+        "id": "rbxassetid://16892301946"
+      },
+      {
+        "name": "Impact360 (@ZonitoVFX)",
+        "id": "rbxassetid://15502008509"
+      },
+      {
+        "name": "Impact361 (@ZonitoVFX)",
+        "id": "rbxassetid://15846421511"
+      },
+      {
+        "name": "Impact362 (@ZonitoVFX)",
+        "id": "rbxassetid://15501944531"
+      },
+      {
+        "name": "Impact363 (@ZonitoVFX)",
+        "id": "rbxassetid://15268105592"
+      },
+      {
+        "name": "Impact364 (@ZonitoVFX)",
+        "id": "rbxassetid://9841260008"
+      },
+      {
+        "name": "Impact365 (@ZonitoVFX)",
+        "id": "rbxassetid://15501918447"
+      },
+      {
+        "name": "Impact366 (@ZonitoVFX)",
+        "id": "rbxassetid://15501998849"
+      },
+      {
+        "name": "Impact367 (@ZonitoVFX)",
+        "id": "rbxassetid://11037304541"
+      },
+      {
+        "name": "Impact368 (@ZonitoVFX)",
+        "id": "rbxassetid://15501936340"
+      },
+      {
+        "name": "Impact369 (@ZonitoVFX)",
+        "id": "rbxassetid://11037299455"
+      },
+      {
+        "name": "Impact37 (@ZonitoVFX)",
+        "id": "rbxassetid://16892305780"
+      },
+      {
+        "name": "Impact370 (@ZonitoVFX)",
+        "id": "rbxassetid://15501923651"
+      },
+      {
+        "name": "Impact371 (@ZonitoVFX)",
+        "id": "rbxassetid://18231711197"
+      },
+      {
+        "name": "Impact372 (@ZonitoVFX)",
+        "id": "rbxassetid://15502011883"
+      },
+      {
+        "name": "Impact373 (@ZonitoVFX)",
+        "id": "rbxassetid://15502014644"
+      },
+      {
+        "name": "Impact374 (@ZonitoVFX)",
+        "id": "rbxassetid://15502007854"
+      },
+      {
+        "name": "Impact375 (@ZonitoVFX)",
+        "id": "rbxassetid://15501940819"
+      },
+      {
+        "name": "Impact376 (@ZonitoVFX)",
+        "id": "rbxassetid://11724421674"
+      },
+      {
+        "name": "Impact377 (@ZonitoVFX)",
+        "id": "rbxassetid://15268084211"
+      },
+      {
+        "name": "Impact378 (@ZonitoVFX)",
+        "id": "rbxassetid://12386390257"
+      },
+      {
+        "name": "Impact379 (@ZonitoVFX)",
+        "id": "rbxassetid://11037785994"
+      },
+      {
+        "name": "Impact38 (@ZonitoVFX)",
+        "id": "rbxassetid://16892318504"
+      },
+      {
+        "name": "Impact380 (@ZonitoVFX)",
+        "id": "rbxassetid://11037295537"
+      },
+      {
+        "name": "Impact381 (@ZonitoVFX)",
+        "id": "rbxassetid://10365548630"
+      },
+      {
+        "name": "Impact382 (@ZonitoVFX)",
+        "id": "rbxassetid://13052243772"
+      },
+      {
+        "name": "Impact383 (@ZonitoVFX)",
+        "id": "rbxassetid://12363830762"
+      },
+      {
+        "name": "Impact384 (@ZonitoVFX)",
+        "id": "rbxassetid://15501902659"
+      },
+      {
+        "name": "Impact385 (@ZonitoVFX)",
+        "id": "rbxassetid://12363693111"
+      },
+      {
+        "name": "Impact386 (@ZonitoVFX)",
+        "id": "rbxassetid://11037301979"
+      },
+      {
+        "name": "Impact387 (@ZonitoVFX)",
+        "id": "rbxassetid://15688329284"
+      },
+      {
+        "name": "Impact388 (@ZonitoVFX)",
+        "id": "rbxassetid://15687877153"
+      },
+      {
+        "name": "Impact389 (@ZonitoVFX)",
+        "id": "rbxassetid://12363829856"
+      },
+      {
+        "name": "Impact39 (@ZonitoVFX)",
+        "id": "rbxassetid://16892321615"
+      },
+      {
+        "name": "Impact390 (@ZonitoVFX)",
+        "id": "rbxassetid://12402900657"
+      },
+      {
+        "name": "Impact391 (@ZonitoVFX)",
+        "id": "rbxassetid://12363832189"
+      },
+      {
+        "name": "Impact392 (@ZonitoVFX)",
+        "id": "rbxassetid://17223867020"
+      },
+      {
+        "name": "Impact393 (@ZonitoVFX)",
+        "id": "rbxassetid://1084955012"
+      },
+      {
+        "name": "Impact394 (@ZonitoVFX)",
+        "id": "rbxassetid://15268069157"
+      },
+      {
+        "name": "Impact395 (@ZonitoVFX)",
+        "id": "rbxassetid://16924566159"
+      },
+      {
+        "name": "Impact396 (@ZonitoVFX)",
+        "id": "rbxassetid://11037299997"
+      },
+      {
+        "name": "Impact397 (@ZonitoVFX)",
+        "id": "rbxassetid://10423601618"
+      },
+      {
+        "name": "Impact398 (@ZonitoVFX)",
+        "id": "rbxassetid://14619051944"
+      },
+      {
+        "name": "Impact399 (@ZonitoVFX)",
+        "id": "rbxassetid://11037490792"
+      },
+      {
+        "name": "Impact4 (@ZonitoVFX)",
+        "id": "rbxassetid://16892056384",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Impact40 (@ZonitoVFX)",
+        "id": "rbxassetid://16892332741"
+      },
+      {
+        "name": "Impact400 (@ZonitoVFX)",
+        "id": "rbxassetid://14823342622"
+      },
+      {
+        "name": "Impact401 (@ZonitoVFX)",
+        "id": "rbxassetid://12363834197"
+      },
+      {
+        "name": "Impact402 (@ZonitoVFX)",
+        "id": "rbxassetid://13195681934"
+      },
+      {
+        "name": "Impact403 (@ZonitoVFX)",
+        "id": "rbxassetid://15846269108"
+      },
+      {
+        "name": "Impact404 (@ZonitoVFX)",
+        "id": "rbxassetid://15846365150"
+      },
+      {
+        "name": "Impact405 (@ZonitoVFX)",
+        "id": "rbxassetid://14049993216"
+      },
+      {
+        "name": "Impact406 (@ZonitoVFX)",
+        "id": "rbxassetid://9281305957"
+      },
+      {
+        "name": "Impact407 (@ZonitoVFX)",
+        "id": "rbxassetid://7216980203"
+      },
+      {
+        "name": "Impact408 (@ZonitoVFX)",
+        "id": "rbxassetid://130051131742651"
+      },
+      {
+        "name": "Impact409 (@ZonitoVFX)",
+        "id": "rbxassetid://7216980646"
+      },
+      {
+        "name": "Impact41 (@ZonitoVFX)",
+        "id": "rbxassetid://16892338784"
+      },
+      {
+        "name": "Impact410 (@ZonitoVFX)",
+        "id": "rbxassetid://15268080306"
+      },
+      {
+        "name": "Impact411 (@ZonitoVFX)",
+        "id": "rbxassetid://6991254829"
+      },
+      {
+        "name": "Impact412 (@ZonitoVFX)",
+        "id": "rbxassetid://10468554009"
+      },
+      {
+        "name": "Impact413 (@ZonitoVFX)",
+        "id": "rbxassetid://9841260358"
+      },
+      {
+        "name": "Impact414 (@ZonitoVFX)",
+        "id": "rbxassetid://10527344199"
+      },
+      {
+        "name": "Impact415 (@ZonitoVFX)",
+        "id": "rbxassetid://10365550281"
+      },
+      {
+        "name": "Impact416 (@ZonitoVFX)",
+        "id": "rbxassetid://14006332061"
+      },
+      {
+        "name": "Impact417 (@ZonitoVFX)",
+        "id": "rbxassetid://12363805508"
+      },
+      {
+        "name": "Impact418 (@ZonitoVFX)",
+        "id": "rbxassetid://14050027802"
+      },
+      {
+        "name": "Impact419 (@ZonitoVFX)",
+        "id": "rbxassetid://11037540240"
+      },
+      {
+        "name": "Impact42 (@ZonitoVFX)",
+        "id": "rbxassetid://16892343110"
+      },
+      {
+        "name": "Impact420 (@ZonitoVFX)",
+        "id": "rbxassetid://11037527005"
+      },
+      {
+        "name": "Impact421 (@ZonitoVFX)",
+        "id": "rbxassetid://11037485195"
+      },
+      {
+        "name": "Impact422 (@ZonitoVFX)",
+        "id": "rbxassetid://13580361554"
+      },
+      {
+        "name": "Impact423 (@ZonitoVFX)",
+        "id": "rbxassetid://17218042034"
+      },
+      {
+        "name": "Impact424 (@ZonitoVFX)",
+        "id": "rbxassetid://89475216268158"
+      },
+      {
+        "name": "Impact425 (@ZonitoVFX)",
+        "id": "rbxassetid://15409880010"
+      },
+      {
+        "name": "Impact426 (@ZonitoVFX)",
+        "id": "rbxassetid://15611866526"
+      },
+      {
+        "name": "Impact427 (@ZonitoVFX)",
+        "id": "rbxassetid://11037540528"
+      },
+      {
+        "name": "Impact428 (@ZonitoVFX)",
+        "id": "rbxassetid://11037526520"
+      },
+      {
+        "name": "Impact429 (@ZonitoVFX)",
+        "id": "rbxassetid://11037527444"
+      },
+      {
+        "name": "Impact43 (@ZonitoVFX)",
+        "id": "rbxassetid://16892346551"
+      },
+      {
+        "name": "Impact430 (@ZonitoVFX)",
+        "id": "rbxassetid://12878479033"
+      },
+      {
+        "name": "Impact431 (@ZonitoVFX)",
+        "id": "rbxassetid://12074939493"
+      },
+      {
+        "name": "Impact432 (@ZonitoVFX)",
+        "id": "rbxassetid://11037770108"
+      },
+      {
+        "name": "Impact433 (@ZonitoVFX)",
+        "id": "rbxassetid://85531164199719"
+      },
+      {
+        "name": "Impact434 (@ZonitoVFX)",
+        "id": "rbxassetid://7216856158"
+      },
+      {
+        "name": "Impact435 (@ZonitoVFX)",
+        "id": "rbxassetid://13276318464"
+      },
+      {
+        "name": "Impact436 (@ZonitoVFX)",
+        "id": "rbxassetid://13156711057"
+      },
+      {
+        "name": "Impact437 (@ZonitoVFX)",
+        "id": "rbxassetid://12363804409"
+      },
+      {
+        "name": "Impact438 (@ZonitoVFX)",
+        "id": "rbxassetid://138297074303566"
+      },
+      {
+        "name": "Impact439 (@ZonitoVFX)",
+        "id": "rbxassetid://71908975310698"
+      },
+      {
+        "name": "Impact44 (@ZonitoVFX)",
+        "id": "rbxassetid://16892354208"
+      },
+      {
+        "name": "Impact440 (@ZonitoVFX)",
+        "id": "rbxassetid://9573351641"
+      },
+      {
+        "name": "Impact441 (@ZonitoVFX)",
+        "id": "rbxassetid://10365551141"
+      },
+      {
+        "name": "Impact442 (@ZonitoVFX)",
+        "id": "rbxassetid://122904499257425"
+      },
+      {
+        "name": "Impact443 (@ZonitoVFX)",
+        "id": "rbxassetid://14902601560"
+      },
+      {
+        "name": "Impact444 (@ZonitoVFX)",
+        "id": "rbxassetid://12403112662"
+      },
+      {
+        "name": "Impact445 (@ZonitoVFX)",
+        "id": "rbxassetid://9841283317"
+      },
+      {
+        "name": "Impact446 (@ZonitoVFX)",
+        "id": "rbxassetid://7417145436"
+      },
+      {
+        "name": "Impact447 (@ZonitoVFX)",
+        "id": "rbxassetid://14426232568"
+      },
+      {
+        "name": "Impact448 (@ZonitoVFX)",
+        "id": "rbxassetid://917189380"
+      },
+      {
+        "name": "Impact449 (@ZonitoVFX)",
+        "id": "rbxassetid://13580368246"
+      },
+      {
+        "name": "Impact45 (@ZonitoVFX)",
+        "id": "rbxassetid://16892359595"
+      },
+      {
+        "name": "Impact450 (@ZonitoVFX)",
+        "id": "rbxassetid://11037781450"
+      },
+      {
+        "name": "Impact451 (@ZonitoVFX)",
+        "id": "rbxassetid://16310656466"
+      },
+      {
+        "name": "Impact452 (@ZonitoVFX)",
+        "id": "rbxassetid://1021559161"
+      },
+      {
+        "name": "Impact453 (@ZonitoVFX)",
+        "id": "rbxassetid://12985993958"
+      },
+      {
+        "name": "Impact454 (@ZonitoVFX)",
+        "id": "rbxassetid://15268107005"
+      },
+      {
+        "name": "Impact455 (@ZonitoVFX)",
+        "id": "rbxassetid://13322173171"
+      },
+      {
+        "name": "Impact456 (@ZonitoVFX)",
+        "id": "rbxassetid://73686186124009"
+      },
+      {
+        "name": "Impact457 (@ZonitoVFX)",
+        "id": "rbxassetid://10423605602"
+      },
+      {
+        "name": "Impact458 (@ZonitoVFX)",
+        "id": "rbxassetid://15268060720"
+      },
+      {
+        "name": "Impact459 (@ZonitoVFX)",
+        "id": "rbxassetid://14187042797"
+      },
+      {
+        "name": "Impact46 (@ZonitoVFX)",
+        "id": "rbxassetid://16997072742"
+      },
+      {
+        "name": "Impact460 (@ZonitoVFX)",
+        "id": "rbxassetid://14005221169"
+      },
+      {
+        "name": "Impact461 (@ZonitoVFX)",
+        "id": "rbxassetid://8553497052"
+      },
+      {
+        "name": "Impact462 (@ZonitoVFX)",
+        "id": "rbxassetid://14670080222"
+      },
+      {
+        "name": "Impact463 (@ZonitoVFX)",
+        "id": "rbxassetid://14850595833"
+      },
+      {
+        "name": "Impact464 (@ZonitoVFX)",
+        "id": "rbxassetid://12363803018"
+      },
+      {
+        "name": "Impact465 (@ZonitoVFX)",
+        "id": "rbxassetid://12363804203"
+      },
+      {
+        "name": "Impact466 (@ZonitoVFX)",
+        "id": "rbxassetid://17511017695"
+      },
+      {
+        "name": "Impact467 (@ZonitoVFX)",
+        "id": "rbxassetid://8271495905"
+      },
+      {
+        "name": "Impact468 (@ZonitoVFX)",
+        "id": "rbxassetid://12362801799"
+      },
+      {
+        "name": "Impact469 (@ZonitoVFX)",
+        "id": "rbxassetid://11037781125"
+      },
+      {
+        "name": "Impact47 (@ZonitoVFX)",
+        "id": "rbxassetid://11037510110"
+      },
+      {
+        "name": "Impact470 (@ZonitoVFX)",
+        "id": "rbxassetid://11198241185"
+      },
+      {
+        "name": "Impact471 (@ZonitoVFX)",
+        "id": "rbxassetid://10357935135"
+      },
+      {
+        "name": "Impact472 (@ZonitoVFX)",
+        "id": "rbxassetid://12386396405"
+      },
+      {
+        "name": "Impact4722 (@ZonitoVFX)",
+        "id": "rbxassetid://16997078201",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Impact473 (@ZonitoVFX)",
+        "id": "rbxassetid://991687067"
+      },
+      {
+        "name": "Impact474 (@ZonitoVFX)",
+        "id": "rbxassetid://15268111455"
+      },
+      {
+        "name": "Impact475 (@ZonitoVFX)",
+        "id": "rbxassetid://15268108437"
+      },
+      {
+        "name": "Impact476 (@ZonitoVFX)",
+        "id": "rbxassetid://13052194277"
+      },
+      {
+        "name": "Impact477 (@ZonitoVFX)",
+        "id": "rbxassetid://8133065785"
+      },
+      {
+        "name": "Impact478 (@ZonitoVFX)",
+        "id": "rbxassetid://13052235894"
+      },
+      {
+        "name": "Impact479 (@ZonitoVFX)",
+        "id": "rbxassetid://426653646"
+      },
+      {
+        "name": "Impact48 (@ZonitoVFX)",
+        "id": "rbxassetid://11037517188"
+      },
+      {
+        "name": "Impact480 (@ZonitoVFX)",
+        "id": "rbxassetid://112225739647319"
+      },
+      {
+        "name": "Impact481 (@ZonitoVFX)",
+        "id": "rbxassetid://11037775680"
+      },
+      {
+        "name": "Impact482 (@ZonitoVFX)",
+        "id": "rbxassetid://14191976356"
+      },
+      {
+        "name": "Impact4822 (@ZonitoVFX)",
+        "id": "rbxassetid://16997086012",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Impact483 (@ZonitoVFX)",
+        "id": "rbxassetid://12934685982"
+      },
+      {
+        "name": "Impact484 (@ZonitoVFX)",
+        "id": "rbxassetid://18453641997"
+      },
+      {
+        "name": "Impact485 (@ZonitoVFX)",
+        "id": "rbxassetid://18463089761"
+      },
+      {
+        "name": "Impact486 (@ZonitoVFX)",
+        "id": "rbxassetid://130910060014626"
+      },
+      {
+        "name": "Impact487 (@ZonitoVFX)",
+        "id": "rbxassetid://115382431043423"
+      },
+      {
+        "name": "Impact488 (@ZonitoVFX)",
+        "id": "rbxassetid://11037774449"
+      },
+      {
+        "name": "Impact489 (@ZonitoVFX)",
+        "id": "rbxassetid://2512988643"
+      },
+      {
+        "name": "Impact49 (@ZonitoVFX)",
+        "id": "rbxassetid://11037507882"
+      },
+      {
+        "name": "Impact490 (@ZonitoVFX)",
+        "id": "rbxassetid://7185003058"
+      },
+      {
+        "name": "Impact491 (@ZonitoVFX)",
+        "id": "rbxassetid://13580361755"
+      },
+      {
+        "name": "Impact492 (@ZonitoVFX)",
+        "id": "rbxassetid://10335161708"
+      },
+      {
+        "name": "Impact4922 (@_not_mystery_man_)",
+        "id": "rbxassetid://17226820104",
+        "flipbookLayout": "2x2"
+      },
+      {
+        "name": "Impact493 (@ZonitoVFX)",
+        "id": "rbxassetid://15058156162"
+      },
+      {
+        "name": "Impact494 (@ZonitoVFX)",
+        "id": "rbxassetid://16924434689"
+      },
+      {
+        "name": "Impact495 (@ZonitoVFX)",
+        "id": "rbxassetid://7136551175"
+      },
+      {
+        "name": "Impact496 (@ZonitoVFX)",
+        "id": "rbxassetid://16034294138"
+      },
+      {
+        "name": "Impact497 (@ZonitoVFX)",
+        "id": "rbxassetid://10372847108"
+      },
+      {
+        "name": "Impact498 (@ZonitoVFX)",
+        "id": "rbxassetid://81031882000395"
+      },
+      {
+        "name": "Impact499 (@ZonitoVFX)",
+        "id": "rbxassetid://140513424356959"
+      },
+      {
+        "name": "Impact5 (@ZonitoVFX)",
+        "id": "rbxassetid://16879962690",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Impact50 (@ZonitoVFX)",
+        "id": "rbxassetid://8944236119"
+      },
+      {
+        "name": "Impact500 (@ZonitoVFX)",
+        "id": "rbxassetid://347913776"
+      },
+      {
+        "name": "Impact501 (@ZonitoVFX)",
+        "id": "rbxassetid://917180351"
+      },
+      {
+        "name": "Impact502 (@ZonitoVFX)",
+        "id": "rbxassetid://13366469414"
+      },
+      {
+        "name": "Impact5022 (@_not_mystery_man_)",
+        "id": "rbxassetid://17226835952",
+        "flipbookLayout": "2x2"
+      },
+      {
+        "name": "Impact503 (@ZonitoVFX)",
+        "id": "rbxassetid://6479341134"
+      },
+      {
+        "name": "Impact504 (@ZonitoVFX)",
+        "id": "rbxassetid://12363804675"
+      },
+      {
+        "name": "Impact505 (@ZonitoVFX)",
+        "id": "rbxassetid://12362801668"
+      },
+      {
+        "name": "Impact506 (@ZonitoVFX)",
+        "id": "rbxassetid://15409825193"
+      },
+      {
+        "name": "Impact507 (@ZonitoVFX)",
+        "id": "rbxassetid://14250267593"
+      },
+      {
+        "name": "Impact508 (@ZonitoVFX)",
+        "id": "rbxassetid://12402877026"
+      },
+      {
+        "name": "Impact509 (@ZonitoVFX)",
+        "id": "rbxassetid://11037492117"
+      },
+      {
+        "name": "Impact51 (@ZonitoVFX)",
+        "id": "rbxassetid://11037503710"
+      },
+      {
+        "name": "Impact510 (@ZonitoVFX)",
+        "id": "rbxassetid://16924789798"
+      },
+      {
+        "name": "Impact511 (@ZonitoVFX)",
+        "id": "rbxassetid://13412508268"
+      },
+      {
+        "name": "Impact512 (@ZonitoVFX)",
+        "id": "rbxassetid://12402888086"
+      },
+      {
+        "name": "Impact5122 (@_not_mystery_man_)",
+        "id": "rbxassetid://17226837118",
+        "flipbookLayout": "2x2"
+      },
+      {
+        "name": "Impact513 (@ZonitoVFX)",
+        "id": "rbxassetid://130699061689075"
+      },
+      {
+        "name": "Impact514 (@ZonitoVFX)",
+        "id": "rbxassetid://2763450503"
+      },
+      {
+        "name": "Impact515 (@ZonitoVFX)",
+        "id": "rbxassetid://18838832554"
+      },
+      {
+        "name": "Impact516 (@ZonitoVFX)",
+        "id": "rbxassetid://12363803512"
+      },
+      {
+        "name": "Impact517 (@ZonitoVFX)",
+        "id": "rbxassetid://10423614733"
+      },
+      {
+        "name": "Impact518 (@ZonitoVFX)",
+        "id": "rbxassetid://12713357893"
+      },
+      {
+        "name": "Impact519 (@ZonitoVFX)",
+        "id": "rbxassetid://15813029399"
+      },
+      {
+        "name": "Impact52 (@ZonitoVFX)",
+        "id": "rbxassetid://11037509162"
+      },
+      {
+        "name": "Impact520 (@ZonitoVFX)",
+        "id": "rbxassetid://15267344381"
+      },
+      {
+        "name": "Impact521 (@ZonitoVFX)",
+        "id": "rbxassetid://16504781241"
+      },
+      {
+        "name": "Impact522 (@ZonitoVFX)",
+        "id": "rbxassetid://15694375393"
+      },
+      {
+        "name": "Impact523 (@ZonitoVFX)",
+        "id": "rbxassetid://14261953171"
+      },
+      {
+        "name": "Impact524 (@ZonitoVFX)",
+        "id": "rbxassetid://13463779259"
+      },
+      {
+        "name": "Impact525 (@ZonitoVFX)",
+        "id": "rbxassetid://74964348066301"
+      },
+      {
+        "name": "Impact526 (@ZonitoVFX)",
+        "id": "rbxassetid://12402886160"
+      },
+      {
+        "name": "Impact527 (@ZonitoVFX)",
+        "id": "rbxassetid://18244764764"
+      },
+      {
+        "name": "Impact528 (@ZonitoVFX)",
+        "id": "rbxassetid://10365551510"
+      },
+      {
+        "name": "Impact529 (@ZonitoVFX)",
+        "id": "rbxassetid://111943206710748"
+      },
+      {
+        "name": "Impact53 (@ZonitoVFX)",
+        "id": "rbxassetid://11037518097"
+      },
+      {
+        "name": "Impact530 (@ZonitoVFX)",
+        "id": "rbxassetid://11037539219"
+      },
+      {
+        "name": "Impact531 (@ZonitoVFX)",
+        "id": "rbxassetid://10352556798"
+      },
+      {
+        "name": "Impact532 (@ZonitoVFX)",
+        "id": "rbxassetid://13916934000"
+      },
+      {
+        "name": "Impact533 (@ZonitoVFX)",
+        "id": "rbxassetid://13261022937"
+      },
+      {
+        "name": "Impact534 (@ZonitoVFX)",
+        "id": "rbxassetid://119042490072369"
+      },
+      {
+        "name": "Impact535 (@ZonitoVFX)",
+        "id": "rbxassetid://17511071788"
+      },
+      {
+        "name": "Impact536 (@ZonitoVFX)",
+        "id": "rbxassetid://11037779500"
+      },
+      {
+        "name": "Impact537 (@ZonitoVFX)",
+        "id": "rbxassetid://15846368156"
+      },
+      {
+        "name": "Impact538 (@ZonitoVFX)",
+        "id": "rbxassetid://73863221976005"
+      },
+      {
+        "name": "Impact539 (@ZonitoVFX)",
+        "id": "rbxassetid://18356099314"
+      },
+      {
+        "name": "Impact54 (@ZonitoVFX)",
+        "id": "rbxassetid://11037517661"
+      },
+      {
+        "name": "Impact540 (@ZonitoVFX)",
+        "id": "rbxassetid://13463782016"
+      },
+      {
+        "name": "Impact541 (@ZonitoVFX)",
+        "id": "rbxassetid://14163269969"
+      },
+      {
+        "name": "Impact542 (@ZonitoVFX)",
+        "id": "rbxassetid://13051695094"
+      },
+      {
+        "name": "Impact543 (@ZonitoVFX)",
+        "id": "rbxassetid://12402854196"
+      },
+      {
+        "name": "Impact544 (@ZonitoVFX)",
+        "id": "rbxassetid://88071472734604"
+      },
+      {
+        "name": "Impact545 (@ZonitoVFX)",
+        "id": "rbxassetid://7216853466"
+      },
+      {
+        "name": "Impact546 (@ZonitoVFX)",
+        "id": "rbxassetid://9533207256"
+      },
+      {
+        "name": "Impact547 (@ZonitoVFX)",
+        "id": "rbxassetid://8187306832"
+      },
+      {
+        "name": "Impact548 (@ZonitoVFX)",
+        "id": "rbxassetid://13280128691"
+      },
+      {
+        "name": "Impact549 (@ZonitoVFX)",
+        "id": "rbxassetid://12363803287"
+      },
+      {
+        "name": "Impact55 (@ZonitoVFX)",
+        "id": "rbxassetid://11037506185"
+      },
+      {
+        "name": "Impact550 (@ZonitoVFX)",
+        "id": "rbxassetid://12939193247"
+      },
+      {
+        "name": "Impact551 (@ZonitoVFX)",
+        "id": "rbxassetid://13380577992"
+      },
+      {
+        "name": "Impact552 (@ZonitoVFX)",
+        "id": "rbxassetid://16132530029"
+      },
+      {
+        "name": "Impact553 (@ZonitoVFX)",
+        "id": "rbxassetid://18230541777"
+      },
+      {
+        "name": "Impact554 (@ZonitoVFX)",
+        "id": "rbxassetid://16357973363"
+      },
+      {
+        "name": "Impact555 (@ZonitoVFX)",
+        "id": "rbxassetid://18794141926"
+      },
+      {
+        "name": "Impact556 (@ZonitoVFX)",
+        "id": "rbxassetid://15694387153"
+      },
+      {
+        "name": "Impact557 (@ZonitoVFX)",
+        "id": "rbxassetid://1006711101"
+      },
+      {
+        "name": "Impact558 (@ZonitoVFX)",
+        "id": "rbxassetid://6110499276"
+      },
+      {
+        "name": "Impact559 (@ZonitoVFX)",
+        "id": "rbxassetid://15333806932"
+      },
+      {
+        "name": "Impact56 (@ZonitoVFX)",
+        "id": "rbxassetid://11724269556"
+      },
+      {
+        "name": "Impact560 (@ZonitoVFX)",
+        "id": "rbxassetid://17492035906"
+      },
+      {
+        "name": "Impact561 (@ZonitoVFX)",
+        "id": "rbxassetid://17212277976"
+      },
+      {
+        "name": "Impact562 (@ZonitoVFX)",
+        "id": "rbxassetid://9590261549"
+      },
+      {
+        "name": "Impact563 (@ZonitoVFX)",
+        "id": "rbxassetid://13131393513"
+      },
+      {
+        "name": "Impact564 (@ZonitoVFX)",
+        "id": "rbxassetid://14400010915"
+      },
+      {
+        "name": "Impact565 (@ZonitoVFX)",
+        "id": "rbxassetid://9533206597"
+      },
+      {
+        "name": "Impact566 (@ZonitoVFX)",
+        "id": "rbxassetid://8944239159"
+      },
+      {
+        "name": "Impact567 (@ZonitoVFX)",
+        "id": "rbxassetid://13964665265"
+      },
+      {
+        "name": "Impact568 (@ZonitoVFX)",
+        "id": "rbxassetid://15232725926"
+      },
+      {
+        "name": "Impact569 (@ZonitoVFX)",
+        "id": "rbxassetid://12363805108"
+      },
+      {
+        "name": "Impact57 (@ZonitoVFX)",
+        "id": "rbxassetid://8944230537"
+      },
+      {
+        "name": "Impact570 (@ZonitoVFX)",
+        "id": "rbxassetid://12695478973"
+      },
+      {
+        "name": "Impact571 (@ZonitoVFX)",
+        "id": "rbxassetid://11037525521"
+      },
+      {
+        "name": "Impact572 (@ZonitoVFX)",
+        "id": "rbxassetid://11037530290"
+      },
+      {
+        "name": "Impact573 (@ZonitoVFX)",
+        "id": "rbxassetid://18356198599"
+      },
+      {
+        "name": "Impact574 (@ZonitoVFX)",
+        "id": "rbxassetid://18469255549"
+      },
+      {
+        "name": "Impact575 (@ZonitoVFX)",
+        "id": "rbxassetid://1084975295"
+      },
+      {
+        "name": "Impact576 (@ZonitoVFX)",
+        "id": "rbxassetid://12363832526"
+      },
+      {
+        "name": "Impact577 (@ZonitoVFX)",
+        "id": "rbxassetid://1463840694"
+      },
+      {
+        "name": "Impact578 (@ZonitoVFX)",
+        "id": "rbxassetid://14792305846"
+      },
+      {
+        "name": "Impact579 (@ZonitoVFX)",
+        "id": "rbxassetid://12878479106"
+      },
+      {
+        "name": "Impact58 (@ZonitoVFX)",
+        "id": "rbxassetid://11037509537"
+      },
+      {
+        "name": "Impact580 (@ZonitoVFX)",
+        "id": "rbxassetid://12402901395"
+      },
+      {
+        "name": "Impact581 (@ZonitoVFX)",
+        "id": "rbxassetid://18787656402"
+      },
+      {
+        "name": "Impact582 (@ZonitoVFX)",
+        "id": "rbxassetid://128758882110383"
+      },
+      {
+        "name": "Impact583 (@ZonitoVFX)",
+        "id": "rbxassetid://13309996367"
+      },
+      {
+        "name": "Impact584 (@ZonitoVFX)",
+        "id": "rbxassetid://243457340"
+      },
+      {
+        "name": "Impact585 (@ZonitoVFX)",
+        "id": "rbxassetid://15144989540"
+      },
+      {
+        "name": "Impact586 (@ZonitoVFX)",
+        "id": "rbxassetid://11037525959"
+      },
+      {
+        "name": "Impact587 (@ZonitoVFX)",
+        "id": "rbxassetid://16034321024"
+      },
+      {
+        "name": "Impact588 (@ZonitoVFX)",
+        "id": "rbxassetid://13276316360"
+      },
+      {
+        "name": "Impact589 (@ZonitoVFX)",
+        "id": "rbxassetid://17635422190"
+      },
+      {
+        "name": "Impact59 (@ZonitoVFX)",
+        "id": "rbxassetid://8944224728"
+      },
+      {
+        "name": "Impact590 (@ZonitoVFX)",
+        "id": "rbxassetid://17649753753"
+      },
+      {
+        "name": "Impact591 (@ZonitoVFX)",
+        "id": "rbxassetid://11037528577"
+      },
+      {
+        "name": "Impact592 (@ZonitoVFX)",
+        "id": "rbxassetid://12363805949"
+      },
+      {
+        "name": "Impact593 (@ZonitoVFX)",
+        "id": "rbxassetid://10365552478"
+      },
+      {
+        "name": "Impact594 (@ZonitoVFX)",
+        "id": "rbxassetid://11037296604"
+      },
+      {
+        "name": "Impact595 (@ZonitoVFX)",
+        "id": "rbxassetid://13463762604"
+      },
+      {
+        "name": "Impact596 (@ZonitoVFX)",
+        "id": "rbxassetid://17511026913"
+      },
+      {
+        "name": "Impact597 (@ZonitoVFX)",
+        "id": "rbxassetid://9533206334"
+      },
+      {
+        "name": "Impact598 (@ZonitoVFX)",
+        "id": "rbxassetid://11037527808"
+      },
+      {
+        "name": "Impact599 (@ZonitoVFX)",
+        "id": "rbxassetid://15311971152"
+      },
+      {
+        "name": "Impact6 (@ZonitoVFX)",
+        "id": "rbxassetid://16880018662",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Impact60 (@ZonitoVFX)",
+        "id": "rbxassetid://8214516794"
+      },
+      {
+        "name": "Impact600 (@ZonitoVFX)",
+        "id": "rbxassetid://11037299001"
+      },
+      {
+        "name": "Impact601 (@ZonitoVFX)",
+        "id": "rbxassetid://11037305668"
+      },
+      {
+        "name": "Impact602 (@ZonitoVFX)",
+        "id": "rbxassetid://11724110190"
+      },
+      {
+        "name": "Impact603 (@ZonitoVFX)",
+        "id": "rbxassetid://15502022672"
+      },
+      {
+        "name": "Impact604 (@ZonitoVFX)",
+        "id": "rbxassetid://111213727206641"
+      },
+      {
+        "name": "Impact605 (@ZonitoVFX)",
+        "id": "rbxassetid://12402852146"
+      },
+      {
+        "name": "Impact606 (@ZonitoVFX)",
+        "id": "rbxassetid://12363806504"
+      },
+      {
+        "name": "Impact607 (@ZonitoVFX)",
+        "id": "rbxassetid://17426702695"
+      },
+      {
+        "name": "Impact608 (@ZonitoVFX)",
+        "id": "rbxassetid://13280193761"
+      },
+      {
+        "name": "Impact609 (@ZonitoVFX)",
+        "id": "rbxassetid://12363832808"
+      },
+      {
+        "name": "Impact61 (@ZonitoVFX)",
+        "id": "rbxassetid://11037519932"
+      },
+      {
+        "name": "Impact610 (@ZonitoVFX)",
+        "id": "rbxassetid://12363830393"
+      },
+      {
+        "name": "Impact611 (@ZonitoVFX)",
+        "id": "rbxassetid://18453327840"
+      },
+      {
+        "name": "Impact612 (@ZonitoVFX)",
+        "id": "rbxassetid://12363831817"
+      },
+      {
+        "name": "Impact6122 (@ZonitoVFX)",
+        "id": "rbxassetid://115257157082446",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Impact613 (@ZonitoVFX)",
+        "id": "rbxassetid://10537588488"
+      },
+      {
+        "name": "Impact614 (@ZonitoVFX)",
+        "id": "rbxassetid://18765331542"
+      },
+      {
+        "name": "Impact615 (@ZonitoVFX)",
+        "id": "rbxassetid://13276325263"
+      },
+      {
+        "name": "Impact616 (@ZonitoVFX)",
+        "id": "rbxassetid://14197762397"
+      },
+      {
+        "name": "Impact617 (@ZonitoVFX)",
+        "id": "rbxassetid://13280251453"
+      },
+      {
+        "name": "Impact618 (@ZonitoVFX)",
+        "id": "rbxassetid://7107683672"
+      },
+      {
+        "name": "Impact619 (@ZonitoVFX)",
+        "id": "rbxassetid://117087511784546"
+      },
+      {
+        "name": "Impact62 (@ZonitoVFX)",
+        "id": "rbxassetid://11037518484"
+      },
+      {
+        "name": "Impact620 (@ZonitoVFX)",
+        "id": "rbxassetid://13548514180"
+      },
+      {
+        "name": "Impact6202 (@ZonitoVFX)",
+        "id": "rbxassetid://82242667836897",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Impact621 (@ZonitoVFX)",
+        "id": "rbxassetid://15501961659"
+      },
+      {
+        "name": "Impact622 (@ZonitoVFX)",
+        "id": "rbxassetid://15501956825"
+      },
+      {
+        "name": "Impact6222 (@ZonitoVFX)",
+        "id": "rbxassetid://71570654111653",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Impact623 (@ZonitoVFX)",
+        "id": "rbxassetid://15501926577"
+      },
+      {
+        "name": "Impact624 (@ZonitoVFX)",
+        "id": "rbxassetid://15501927398"
+      },
+      {
+        "name": "Impact625 (@ZonitoVFX)",
+        "id": "rbxassetid://14265928242"
+      },
+      {
+        "name": "Impact626 (@ZonitoVFX)",
+        "id": "rbxassetid://11037532214"
+      },
+      {
+        "name": "Impact627 (@ZonitoVFX)",
+        "id": "rbxassetid://9541054923"
+      },
+      {
+        "name": "Impact628 (@ZonitoVFX)",
+        "id": "rbxassetid://1085001473"
+      },
+      {
+        "name": "Impact629 (@ZonitoVFX)",
+        "id": "rbxassetid://576551165"
+      },
+      {
+        "name": "Impact63 (@ZonitoVFX)",
+        "id": "rbxassetid://11037291253"
+      },
+      {
+        "name": "Impact630 (@ZonitoVFX)",
+        "id": "rbxassetid://8214520142"
+      },
+      {
+        "name": "Impact631 (@ZonitoVFX)",
+        "id": "rbxassetid://12713360362"
+      },
+      {
+        "name": "Impact632 (@ZonitoVFX)",
+        "id": "rbxassetid://11037289659"
+      },
+      {
+        "name": "Impact633 (@ZonitoVFX)",
+        "id": "rbxassetid://11037524521"
+      },
+      {
+        "name": "Impact634 (@ZonitoVFX)",
+        "id": "rbxassetid://92058892289421"
+      },
+      {
+        "name": "Impact635 (@ZonitoVFX)",
+        "id": "rbxassetid://17635429593"
+      },
+      {
+        "name": "Impact636 (@ZonitoVFX)",
+        "id": "rbxassetid://11037476076"
+      },
+      {
+        "name": "Impact637 (@ZonitoVFX)",
+        "id": "rbxassetid://8617787647"
+      },
+      {
+        "name": "Impact638 (@ZonitoVFX)",
+        "id": "rbxassetid://12878479210"
+      },
+      {
+        "name": "Impact639 (@ZonitoVFX)",
+        "id": "rbxassetid://11037477361"
+      },
+      {
+        "name": "Impact64 (@ZonitoVFX)",
+        "id": "rbxassetid://11037293224"
+      },
+      {
+        "name": "Impact640 (@ZonitoVFX)",
+        "id": "rbxassetid://11037538087"
+      },
+      {
+        "name": "Impact641 (@ZonitoVFX)",
+        "id": "rbxassetid://14525931482"
+      },
+      {
+        "name": "Impact642 (@ZonitoVFX)",
+        "id": "rbxassetid://12363833029"
+      },
+      {
+        "name": "Impact643 (@ZonitoVFX)",
+        "id": "rbxassetid://12363833404"
+      },
+      {
+        "name": "Impact644 (@ZonitoVFX)",
+        "id": "rbxassetid://11037538757"
+      },
+      {
+        "name": "Impact645 (@ZonitoVFX)",
+        "id": "rbxassetid://8133994161"
+      },
+      {
+        "name": "Impact646 (@ZonitoVFX)",
+        "id": "rbxassetid://6700006778"
+      },
+      {
+        "name": "Impact647 (@ZonitoVFX)",
+        "id": "rbxassetid://10623276030"
+      },
+      {
+        "name": "Impact648 (@ZonitoVFX)",
+        "id": "rbxassetid://14163208805"
+      },
+      {
+        "name": "Impact649 (@ZonitoVFX)",
+        "id": "rbxassetid://12363804869"
+      },
+      {
+        "name": "Impact65 (@ZonitoVFX)",
+        "id": "rbxassetid://11037519222"
+      },
+      {
+        "name": "Impact650 (@ZonitoVFX)",
+        "id": "rbxassetid://12363803712"
+      },
+      {
+        "name": "Impact66 (@ZonitoVFX)",
+        "id": "rbxassetid://11037251190"
+      },
+      {
+        "name": "Impact67 (@ZonitoVFX)",
+        "id": "rbxassetid://13470580424"
+      },
+      {
+        "name": "Impact68 (@ZonitoVFX)",
+        "id": "rbxassetid://12713359888"
+      },
+      {
+        "name": "Impact69 (@ZonitoVFX)",
+        "id": "rbxassetid://11724267870"
+      },
+      {
+        "name": "Impact7 (@ZonitoVFX)",
+        "id": "rbxassetid://16892063825",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Impact70 (@ZonitoVFX)",
+        "id": "rbxassetid://116897739829086"
+      },
+      {
+        "name": "Impact71 (@ZonitoVFX)",
+        "id": "rbxassetid://11037294140"
+      },
+      {
+        "name": "Impact72 (@ZonitoVFX)",
+        "id": "rbxassetid://11724476075"
+      },
+      {
+        "name": "Impact73 (@ZonitoVFX)",
+        "id": "rbxassetid://11037504615"
+      },
+      {
+        "name": "Impact74 (@ZonitoVFX)",
+        "id": "rbxassetid://11037508345"
+      },
+      {
+        "name": "Impact75 (@ZonitoVFX)",
+        "id": "rbxassetid://11724261452"
+      },
+      {
+        "name": "Impact76 (@ZonitoVFX)",
+        "id": "rbxassetid://15056677063"
+      },
+      {
+        "name": "Impact77 (@ZonitoVFX)",
+        "id": "rbxassetid://11037507002"
+      },
+      {
+        "name": "Impact78 (@ZonitoVFX)",
+        "id": "rbxassetid://11724439034"
+      },
+      {
+        "name": "Impact79 (@ZonitoVFX)",
+        "id": "rbxassetid://11037508720"
+      },
+      {
+        "name": "Impact8 (@ZonitoVFX)",
+        "id": "rbxassetid://16880024457",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Impact80 (@ZonitoVFX)",
+        "id": "rbxassetid://8944120051"
+      },
+      {
+        "name": "Impact81 (@ZonitoVFX)",
+        "id": "rbxassetid://8944351625"
+      },
+      {
+        "name": "Impact82 (@ZonitoVFX)",
+        "id": "rbxassetid://8944203360"
+      },
+      {
+        "name": "Impact83 (@ZonitoVFX)",
+        "id": "rbxassetid://11037503255"
+      },
+      {
+        "name": "Impact84 (@ZonitoVFX)",
+        "id": "rbxassetid://8944199524"
+      },
+      {
+        "name": "Impact85 (@ZonitoVFX)",
+        "id": "rbxassetid://11037297110"
+      },
+      {
+        "name": "Impact86 (@ZonitoVFX)",
+        "id": "rbxassetid://12410868786"
+      },
+      {
+        "name": "Impact87 (@ZonitoVFX)",
+        "id": "rbxassetid://8214519774"
+      },
+      {
+        "name": "Impact88 (@ZonitoVFX)",
+        "id": "rbxassetid://11037297561"
+      },
+      {
+        "name": "Impact89 (@ZonitoVFX)",
+        "id": "rbxassetid://11037303094"
+      },
+      {
+        "name": "Impact9 (@ZonitoVFX)",
+        "id": "rbxassetid://16880037488",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Impact90 (@ZonitoVFX)",
+        "id": "rbxassetid://11724240118"
+      },
+      {
+        "name": "Impact91 (@ZonitoVFX)",
+        "id": "rbxassetid://11390627076"
+      },
+      {
+        "name": "Impact92 (@ZonitoVFX)",
+        "id": "rbxassetid://8952258450"
+      },
+      {
+        "name": "Impact93 (@ZonitoVFX)",
+        "id": "rbxassetid://8944201924"
+      },
+      {
+        "name": "Impact94 (@ZonitoVFX)",
+        "id": "rbxassetid://11037290790"
+      },
+      {
+        "name": "Impact95 (@ZonitoVFX)",
+        "id": "rbxassetid://10365551764"
+      },
+      {
+        "name": "Impact96 (@ZonitoVFX)",
+        "id": "rbxassetid://11037506534"
+      },
+      {
+        "name": "Impact97 (@ZonitoVFX)",
+        "id": "rbxassetid://8952284246"
+      },
+      {
+        "name": "Impact98 (@ZonitoVFX)",
+        "id": "rbxassetid://17510998152"
+      },
+      {
+        "name": "Impact99 (@ZonitoVFX)",
+        "id": "rbxassetid://11037505257"
+      },
+      {
+        "name": "Inverted impact shards (@ZonitoVFX)",
+        "id": "rbxassetid://125742892436066",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Inverted upwards impact (@ZonitoVFX)",
+        "id": "rbxassetid://76933964519606",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Large impact (@ZonitoVFX)",
+        "id": "rbxassetid://16924349086",
+        "flipbookLayout": "2x2"
+      },
+      {
+        "name": "Layered Impact (@ZonitoVFX)",
+        "id": "rbxassetid://10365552059"
+      },
+      {
+        "name": "Layered Spike Impact (@ZonitoVFX)",
+        "id": "rbxassetid://11037522250"
+      },
+      {
+        "name": "LE Impact 1 (@ZonitoVFX)",
+        "id": "rbxassetid://77794388520948",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "LE Impact 2 (@ZonitoVFX)",
+        "id": "rbxassetid://81497774143511",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Noise Shard Impact (@ZonitoVFX)",
+        "id": "rbxassetid://127261152401550",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Noisy Impact (@ZonitoVFX)",
+        "id": "rbxassetid://11724272928"
+      },
+      {
+        "name": "Noisy outline impact (@ZonitoVFX)",
+        "id": "rbxassetid://118409516297552",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Purple Impact (@ZonitoVFX)",
+        "id": "rbxassetid://103111543536087",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Push (@ZonitoVFX)",
+        "id": "rbxassetid://14379736824",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "R Impact (@ZonitoVFX)",
+        "id": "rbxassetid://101995042384072",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Red Impact (@ZonitoVFX)",
+        "id": "rbxassetid://18763190680",
+        "flipbookLayout": "2x2"
+      },
+      {
+        "name": "Returning Impact (@ZonitoVFX)",
+        "id": "rbxassetid://13416693677",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Right Impact (@ZonitoVFX)",
+        "id": "rbxassetid://111974860291052",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Right Spike (@ZonitoVFX)",
+        "id": "rbxassetid://14052683457",
+        "flipbookLayout": "2x2"
+      },
+      {
+        "name": "Round Spikey  Impact (@ZonitoVFX)",
+        "id": "rbxassetid://18350947061",
+        "flipbookLayout": "2x2"
+      },
+      {
+        "name": "Scrathed Impact (@ZonitoVFX)",
+        "id": "rbxassetid://9533207066"
+      },
+      {
+        "name": "Shard Impact (@ZonitoVFX)",
+        "id": "rbxassetid://11037534513"
+      },
+      {
+        "name": "Shards Impact (@ZonitoVFX)",
+        "id": "rbxassetid://79263432576892",
+        "flipbookLayout": "2x2"
+      },
+      {
+        "name": "Shards thin impact (@ZonitoVFX)",
+        "id": "rbxassetid://97772253824215",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Shorter impact 2 (@ZonitoVFX)",
+        "id": "rbxassetid://14379744080",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Slash impact (@ZonitoVFX)",
+        "id": "rbxassetid://15441071743",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Small Energy Shock Impact (@ZonitoVFX)",
+        "id": "rbxassetid://70644236837441",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Smaller version impact (@ZonitoVFX)",
+        "id": "rbxassetid://120127136579962",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Smokey Impact (@ZonitoVFX)",
+        "id": "rbxassetid://70631714895628",
+        "flipbookLayout": "2x2"
+      },
+      {
+        "name": "Spark Impact (@ZonitoVFX)",
+        "id": "rbxassetid://75545411897437",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Spark Impact 2 (@ZonitoVFX)",
+        "id": "rbxassetid://311395391"
+      },
+      {
+        "name": "Sparked Impact (@ZonitoVFX)",
+        "id": "rbxassetid://13801456121",
+        "flipbookLayout": "2x2"
+      },
+      {
+        "name": "Spike Impact 2x2 (@ZonitoVFX)",
+        "id": "rbxassetid://18457400581",
+        "flipbookLayout": "2x2"
+      },
+      {
+        "name": "Spike to circle (@ZonitoVFX)",
+        "id": "rbxassetid://11137621942",
+        "flipbookLayout": "2x2"
+      },
+      {
+        "name": "Spiked Right Impact 2 (@ZonitoVFX)",
+        "id": "rbxassetid://14379746490",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Splatter Impact (@ZonitoVFX)",
+        "id": "rbxassetid://111859438949006",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Sprint Burst Impact (@ZonitoVFX)",
+        "id": "rbxassetid://79948426035004",
+        "flipbookLayout": "2x2"
+      },
+      {
+        "name": "Star Hit Circle (@ZonitoVFX)",
+        "id": "rbxassetid://11372772717",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Star Impact Dissolve (@ZonitoVFX)",
+        "id": "rbxassetid://123636824685062",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Strange Dissolving Impact (@ZonitoVFX)",
+        "id": "rbxassetid://129204844322391",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Stylized Impact Dissolve (@ZonitoVFX)",
+        "id": "rbxassetid://77258835236739",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Thick Glowing Impact (@ZonitoVFX)",
+        "id": "rbxassetid://2831476666"
+      },
+      {
+        "name": "Thicker outline impact (@ZonitoVFX)",
+        "id": "rbxassetid://133764548688363",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Tri Impact (@ZonitoVFX)",
+        "id": "rbxassetid://11037551283"
+      },
+      {
+        "name": "Unique Impact 1 (@ZonitoVFX)",
+        "id": "rbxassetid://110534775699703",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Unique Impact 2 (@ZonitoVFX)",
+        "id": "rbxassetid://112906615874765",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Upwards Impact (@ZonitoVFX)",
+        "id": "rbxassetid://87854141919267",
+        "flipbookLayout": "2x2"
+      },
+      {
+        "name": "Upwards impact 1 (@ZonitoVFX)",
+        "id": "rbxassetid://140568466457759",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Upwards impact 2 (@ZonitoVFX)",
+        "id": "rbxassetid://78269064864443",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Upwards impact 3 (@ZonitoVFX)",
+        "id": "rbxassetid://105138178960513",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Upwards impact 4 (@ZonitoVFX)",
+        "id": "rbxassetid://97548827253427",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Upwards impact 5 (@ZonitoVFX)",
+        "id": "rbxassetid://116462363168500",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Upwards impact 6 (@ZonitoVFX)",
+        "id": "rbxassetid://88037510195812",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Upwards Shard Impact (@ZonitoVFX)",
+        "id": "rbxassetid://75685094993236",
+        "flipbookLayout": "2x2"
+      },
+      {
+        "name": "Upwards Shard Impact 2 (@ZonitoVFX)",
+        "id": "rbxassetid://134011054123286",
+        "flipbookLayout": "2x2"
+      },
+      {
+        "name": "White Outline Version (@ZonitoVFX)",
+        "id": "rbxassetid://13736993818",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Wind Debris Impact (@ZonitoVFX)",
+        "id": "rbxassetid://82958008646366",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "X Messy Impact (@ZonitoVFX)",
+        "id": "rbxassetid://138834286527723",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Yellow outlined (@ZonitoVFX)",
+        "id": "rbxassetid://12795814652",
+        "flipbookLayout": "4x4"
+      }
+    ]
+  }
+]

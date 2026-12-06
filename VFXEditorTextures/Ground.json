@@ -1,0 +1,330 @@
+[
+  {
+    "name": "Ground",
+    "content": [
+      {
+        "name": "Attack Indicator (@ZonitoVFX)",
+        "id": "rbxassetid://137985425880808",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Basic crack (@ZonitoVFX)",
+        "id": "rbxassetid://16456027820",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Chromatic Dark Floor (@ZonitoVFX)",
+        "id": "rbxassetid://124891437321190",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Chromatic floor (@ZonitoVFX)",
+        "id": "rbxassetid://109775243385926",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Chromatic Glass Ground Shatter (@ZonitoVFX)",
+        "id": "rbxassetid://109404610458318"
+      },
+      {
+        "name": "Chromatic Glass Shatter (@ZonitoVFX)",
+        "id": "rbxassetid://91530327901049"
+      },
+      {
+        "name": "Chromatic Glitchy Shatter (@ZonitoVFX)",
+        "id": "rbxassetid://86501395089413",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Chromatic Ground Air Impact (@ZonitoVFX)",
+        "id": "rbxassetid://72241451692192"
+      },
+      {
+        "name": "Chromatic Ground Glare (@ZonitoVFX)",
+        "id": "rbxassetid://96821054632727"
+      },
+      {
+        "name": "chromatic radial crack (@ZonitoVFX)",
+        "id": "rbxassetid://114542308573914",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Circular Crack (@ZonitoVFX)",
+        "id": "rbxassetid://115684066676652"
+      },
+      {
+        "name": "Dark 3D Floor (@ZonitoVFX)",
+        "id": "rbxassetid://76514427342857",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Dark floor (@ZonitoVFX)",
+        "id": "rbxassetid://95716191280682",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Dark Ground Crack (@ZonitoVFX)",
+        "id": "rbxassetid://13784241004",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Evaporating Crack (@ZonitoVFX)",
+        "id": "rbxassetid://13452217224",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Fading dark ground crack (@ZonitoVFX)",
+        "id": "rbxassetid://13782885260",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Finished fade (@ZonitoVFX)",
+        "id": "rbxassetid://13781849388",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Glass Ground Shatter (@ZonitoVFX)",
+        "id": "rbxassetid://98117877536249"
+      },
+      {
+        "name": "Glass Shatter (@ZonitoVFX)",
+        "id": "rbxassetid://123537613064060"
+      },
+      {
+        "name": "Glitchy Shatter (@ZonitoVFX)",
+        "id": "rbxassetid://120506201600091",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Glowing Glass Shatter (@ZonitoVFX)",
+        "id": "rbxassetid://96768078986783"
+      },
+      {
+        "name": "Glowing Pixelated Cracks (@ZonitoVFX)",
+        "id": "rbxassetid://72774667624473",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Ground Air Impact (@ZonitoVFX)",
+        "id": "rbxassetid://72361795955009"
+      },
+      {
+        "name": "Ground Air Impact Extrusion (@ZonitoVFX)",
+        "id": "rbxassetid://82444414387879"
+      },
+      {
+        "name": "Ground Glare (@ZonitoVFX)",
+        "id": "rbxassetid://137715456777490"
+      },
+      {
+        "name": "Ground1 (@ZonitoVFX)",
+        "id": "rbxassetid://88037682586646"
+      },
+      {
+        "name": "Ground10 (@ZonitoVFX)",
+        "id": "rbxassetid://70743228513511"
+      },
+      {
+        "name": "Ground11 (@ZonitoVFX)",
+        "id": "rbxassetid://80289736086797"
+      },
+      {
+        "name": "Ground12 (@ZonitoVFX)",
+        "id": "rbxassetid://100609079910602"
+      },
+      {
+        "name": "Ground13 (@ZonitoVFX)",
+        "id": "rbxassetid://73112399877466"
+      },
+      {
+        "name": "Ground14 (@ZonitoVFX)",
+        "id": "rbxassetid://121383088815851"
+      },
+      {
+        "name": "Ground15 (@ZonitoVFX)",
+        "id": "rbxassetid://91578195629955",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Ground16 (@ZonitoVFX)",
+        "id": "rbxassetid://92770202972211"
+      },
+      {
+        "name": "Ground17 (@ZonitoVFX)",
+        "id": "rbxassetid://105495374622620"
+      },
+      {
+        "name": "Ground18 (@ZonitoVFX)",
+        "id": "rbxassetid://112043969867945"
+      },
+      {
+        "name": "Ground19 (@ZonitoVFX)",
+        "id": "rbxassetid://129483039162676"
+      },
+      {
+        "name": "Ground2 (@ZonitoVFX)",
+        "id": "rbxassetid://81554037133162",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Ground20 (@ZonitoVFX)",
+        "id": "rbxassetid://130123316969532"
+      },
+      {
+        "name": "Ground21 (@ZonitoVFX)",
+        "id": "rbxassetid://82576941307593"
+      },
+      {
+        "name": "Ground22 (@ZonitoVFX)",
+        "id": "rbxassetid://100448991779680"
+      },
+      {
+        "name": "Ground23 (@ZonitoVFX)",
+        "id": "rbxassetid://118883496017040"
+      },
+      {
+        "name": "Ground24 (@ZonitoVFX)",
+        "id": "rbxassetid://75496062265070"
+      },
+      {
+        "name": "Ground25 (@ZonitoVFX)",
+        "id": "rbxassetid://92875473712388"
+      },
+      {
+        "name": "Ground26 (@ZonitoVFX)",
+        "id": "rbxassetid://83463235153869"
+      },
+      {
+        "name": "Ground28 (@ZonitoVFX)",
+        "id": "rbxassetid://123214658790614"
+      },
+      {
+        "name": "Ground29 (@ZonitoVFX)",
+        "id": "rbxassetid://125314922601956"
+      },
+      {
+        "name": "Ground3 (@ZonitoVFX)",
+        "id": "rbxassetid://73628643311964",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Ground30 (@ZonitoVFX)",
+        "id": "rbxassetid://78777197785281"
+      },
+      {
+        "name": "Ground31 (@ZonitoVFX)",
+        "id": "rbxassetid://135424367934998"
+      },
+      {
+        "name": "Ground32 (@ZonitoVFX)",
+        "id": "rbxassetid://87233255893145"
+      },
+      {
+        "name": "Ground33 (@ZonitoVFX)",
+        "id": "rbxassetid://127408540362062"
+      },
+      {
+        "name": "Ground34 (@ZonitoVFX)",
+        "id": "rbxassetid://83574099468876"
+      },
+      {
+        "name": "Ground35 (@ZonitoVFX)",
+        "id": "rbxassetid://133348460606413",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Ground36 (@ZonitoVFX)",
+        "id": "rbxassetid://127739418788703",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Ground4 (@ZonitoVFX)",
+        "id": "rbxassetid://91180816422936"
+      },
+      {
+        "name": "Ground5 (@ZonitoVFX)",
+        "id": "rbxassetid://121872395220119"
+      },
+      {
+        "name": "Ground6 (@ZonitoVFX)",
+        "id": "rbxassetid://127326326281041"
+      },
+      {
+        "name": "Ground7 (@ZonitoVFX)",
+        "id": "rbxassetid://90428618814039"
+      },
+      {
+        "name": "Ground8 (@ZonitoVFX)",
+        "id": "rbxassetid://114719018679388"
+      },
+      {
+        "name": "Ground9 (@ZonitoVFX)",
+        "id": "rbxassetid://99257520037104"
+      },
+      {
+        "name": "Inverted MC Floor (@ZonitoVFX)",
+        "id": "rbxassetid://82231804545656",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Outlined crack 2 (@ZonitoVFX)",
+        "id": "rbxassetid://13791531657",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Pixelated Cracks (@ZonitoVFX)",
+        "id": "rbxassetid://103262017166314",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Simple Chromatic Ground Impact (@ZonitoVFX)",
+        "id": "rbxassetid://137858940723772"
+      },
+      {
+        "name": "simple crack (@ZonitoVFX)",
+        "id": "rbxassetid://94057358812878"
+      },
+      {
+        "name": "Simple Ground Impact (@ZonitoVFX)",
+        "id": "rbxassetid://135009508323458"
+      },
+      {
+        "name": "Stylized Chromatic Ground Cracks4x4 (@ZonitoVFX)",
+        "id": "rbxassetid://103809786001643",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Stylized Ground Impact 1 (@ZonitoVFX)",
+        "id": "rbxassetid://97582512496870"
+      },
+      {
+        "name": "Stylized Ground Impact 2 (@ZonitoVFX)",
+        "id": "rbxassetid://114808767712712"
+      },
+      {
+        "name": "Thin (@ZonitoVFX)",
+        "id": "rbxassetid://87001521331112"
+      },
+      {
+        "name": "Thin Floor Cracks (@ZonitoVFX)",
+        "id": "rbxassetid://119458597983431",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Thin Glitchy Cracks (@ZonitoVFX)",
+        "id": "rbxassetid://97133838974087",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Unfinished fade (@ZonitoVFX)",
+        "id": "rbxassetid://13452273491",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Web floor (@ZonitoVFX)",
+        "id": "rbxassetid://125581941061256",
+        "flipbookLayout": "4x4"
+      }
+    ]
+  }
+]

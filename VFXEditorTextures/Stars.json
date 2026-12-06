@@ -1,0 +1,1121 @@
+[
+  {
+    "name": "Stars",
+    "content": [
+      {
+        "name": "5 pointed star (@ZonitoVFX)",
+        "id": "rbxassetid://71064277488085"
+      },
+      {
+        "name": "Black Flowing Star4x4 (@ZonitoVFX)",
+        "id": "rbxassetid://74910800062320",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Black Star White Gradient Outline (@ZonitoVFX)",
+        "id": "rbxassetid://109113251002094"
+      },
+      {
+        "name": "Blurred Star (@ZonitoVFX)",
+        "id": "rbxassetid://17387207972",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Blurry Star (@ZonitoVFX)",
+        "id": "rbxassetid://122797613283495"
+      },
+      {
+        "name": "Bright Chromatic 7 Prong Star (@ZonitoVFX)",
+        "id": "rbxassetid://118962778719886"
+      },
+      {
+        "name": "Bright Gleaming Star (@ZonitoVFX)",
+        "id": "rbxassetid://73245886600206"
+      },
+      {
+        "name": "Bright Gleaming Star8x8 (@ZonitoVFX)",
+        "id": "rbxassetid://110503659856231",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Bright Pixelated 7 Prong Star (@ZonitoVFX)",
+        "id": "rbxassetid://80635905349701"
+      },
+      {
+        "name": "Bright Thin Prong Star (@ZonitoVFX)",
+        "id": "rbxassetid://110719867330869"
+      },
+      {
+        "name": "Cartoony Star (@ZonitoVFX)",
+        "id": "rbxassetid://73268142676325",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Chromatic Bright Gleaming Star (@ZonitoVFX)",
+        "id": "rbxassetid://80965402151096"
+      },
+      {
+        "name": "Chromatic Crystal Glass Star (@ZonitoVFX)",
+        "id": "rbxassetid://103098605255286"
+      },
+      {
+        "name": "Chromatic Crystal Glass Star 2 (@ZonitoVFX)",
+        "id": "rbxassetid://92292571688406"
+      },
+      {
+        "name": "Chromatic Erica Star Shine (@ZonitoVFX)",
+        "id": "rbxassetid://112778252609195",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Chromatic Star (@ZonitoVFX)",
+        "id": "rbxassetid://14454141205",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Chromatic Star (@ZonitoVFX) 2",
+        "id": "rbxassetid://138578711337491"
+      },
+      {
+        "name": "Chunky Star (@ZonitoVFX)",
+        "id": "rbxassetid://12547943042"
+      },
+      {
+        "name": "chunky star (@ZonitoVFX)",
+        "id": "rbxassetid://6749866161"
+      },
+      {
+        "name": "Circle Centered Star (@ZonitoVFX)",
+        "id": "rbxassetid://89426192232447"
+      },
+      {
+        "name": "Circle Centered Star Glare (@ZonitoVFX)",
+        "id": "rbxassetid://100664667744354"
+      },
+      {
+        "name": "Circle Star 2 (@ZonitoVFX)",
+        "id": "rbxassetid://12156297119",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Circular Star (@ZonitoVFX)",
+        "id": "rbxassetid://124514297394536",
+        "flipbookLayout": "2x2"
+      },
+      {
+        "name": "classic star (@ZonitoVFX)",
+        "id": "rbxassetid://6031265978"
+      },
+      {
+        "name": "Classic Star (@ZonitoVFX)",
+        "id": "rbxassetid://12362728616"
+      },
+      {
+        "name": "Classic Two Star (@ZonitoVFX)",
+        "id": "rbxassetid://12362731343"
+      },
+      {
+        "name": "Coloured Star (@ZonitoVFX)",
+        "id": "rbxassetid://12224333321",
+        "flipbookLayout": "2x2"
+      },
+      {
+        "name": "Compass Star (@ZonitoVFX)",
+        "id": "rbxassetid://136536071841402"
+      },
+      {
+        "name": "Crystal Glass Star (@ZonitoVFX)",
+        "id": "rbxassetid://91804820881066"
+      },
+      {
+        "name": "Dark Tall Star (@ZonitoVFX)",
+        "id": "rbxassetid://103825392172083",
+        "flipbookLayout": "2x2"
+      },
+      {
+        "name": "Diamond To Star 8x8 (@ZonitoVFX)",
+        "id": "rbxassetid://128484885473183",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Disintegrating Black Star8x8 (@ZonitoVFX)",
+        "id": "rbxassetid://96712645470176",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Distorted Star (@ZonitoVFX)",
+        "id": "rbxassetid://104597355680044",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Drawn Star (@ZonitoVFX)",
+        "id": "rbxassetid://14052685115",
+        "flipbookLayout": "2x2"
+      },
+      {
+        "name": "Drawn Star (@ZonitoVFX) 2",
+        "id": "rbxassetid://82853796540299",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Dull Star (@ZonitoVFX)",
+        "id": "rbxassetid://117665795699820",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Effect Star (@ZonitoVFX)",
+        "id": "rbxassetid://15783804541",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Erica Unique Star Shine 4x4 (@ZonitoVFX)",
+        "id": "rbxassetid://96577015206158",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Fading Star (@ZonitoVFX)",
+        "id": "rbxassetid://117847360319396",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Fading Star (@ZonitoVFX) 2",
+        "id": "rbxassetid://12363979555"
+      },
+      {
+        "name": "Faint Gleaming Star8x8 (@ZonitoVFX)",
+        "id": "rbxassetid://84258482035660",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Faint Glowing Star (@ZonitoVFX)",
+        "id": "rbxassetid://85058904608661"
+      },
+      {
+        "name": "Faint Tiny Circle Centered Star (@ZonitoVFX)",
+        "id": "rbxassetid://81793830702045"
+      },
+      {
+        "name": "Flare168New (@ZonitoVFX)",
+        "id": "rbxassetid://8944435897"
+      },
+      {
+        "name": "Flare169New (@ZonitoVFX)",
+        "id": "rbxassetid://15501781612"
+      },
+      {
+        "name": "Four Star (@ZonitoVFX)",
+        "id": "rbxassetid://9563725822"
+      },
+      {
+        "name": "Gleaming Star8x8 (@ZonitoVFX)",
+        "id": "rbxassetid://72154722532981",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Glimmering Star4x4 (@ZonitoVFX)",
+        "id": "rbxassetid://127370016103504",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Glitching Star (@ZonitoVFX)",
+        "id": "rbxassetid://92552711821642",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Glitchy Chromatic Star4x4 (@ZonitoVFX)",
+        "id": "rbxassetid://99826984509657",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Glowing Spinning Star (@ZonitoVFX)",
+        "id": "rbxassetid://112664491606298",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Glowing Star Flipping4x4 (@ZonitoVFX)",
+        "id": "rbxassetid://140633290014221",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "golden cartoonish star (@ZonitoVFX)",
+        "id": "rbxassetid://1079347435"
+      },
+      {
+        "name": "Grey Star (@ZonitoVFX)",
+        "id": "rbxassetid://72859489055330",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Grey Star 2 (@ZonitoVFX)",
+        "id": "rbxassetid://86659549369406",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Greyscale Star (@ZonitoVFX)",
+        "id": "rbxassetid://126809833821262"
+      },
+      {
+        "name": "Grouped Stars (@ZonitoVFX)",
+        "id": "rbxassetid://139596675754463",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Growing Star 2 (@ZonitoVFX)",
+        "id": "rbxassetid://14454506302",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Halftone Star (@ZonitoVFX)",
+        "id": "rbxassetid://12362715793"
+      },
+      {
+        "name": "Hollow Star (@ZonitoVFX)",
+        "id": "rbxassetid://95076618768912",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Hollow Star 2 (@ZonitoVFX)",
+        "id": "rbxassetid://17426661930"
+      },
+      {
+        "name": "Hollow Star Flipping4x4 (@ZonitoVFX)",
+        "id": "rbxassetid://75857643664053",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "layered star (@ZonitoVFX)",
+        "id": "rbxassetid://12362724900"
+      },
+      {
+        "name": "Low Res Glitchy Star (@ZonitoVFX)",
+        "id": "rbxassetid://98797482161686"
+      },
+      {
+        "name": "Mob Psycho Star4x4 (@ZonitoVFX)",
+        "id": "rbxassetid://122358011214099",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Monotone Glitchy Star (@ZonitoVFX)",
+        "id": "rbxassetid://102876051031603"
+      },
+      {
+        "name": "Moving Star (@ZonitoVFX)",
+        "id": "rbxassetid://91376672353710",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Noisy Inverted Star (@ZonitoVFX)",
+        "id": "rbxassetid://106228819304755",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Noisy Inverted Star Glow (@ZonitoVFX)",
+        "id": "rbxassetid://110510255513946",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Noisy Outline Star (@ZonitoVFX)",
+        "id": "rbxassetid://128554242741742",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Painted Hollow Star (@ZonitoVFX)",
+        "id": "rbxassetid://12362727262"
+      },
+      {
+        "name": "Pixel Star (@ZonitoVFX)",
+        "id": "rbxassetid://13448020277",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Pixel Star 2 (@ZonitoVFX)",
+        "id": "rbxassetid://15268170416",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Pixel Star 3 (@ZonitoVFX)",
+        "id": "rbxassetid://8733414465",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Pixelated Glowing 7 Prong Star (@ZonitoVFX)",
+        "id": "rbxassetid://136127871775897"
+      },
+      {
+        "name": "Pointy Star (@ZonitoVFX)",
+        "id": "rbxassetid://12452578181",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Precise Star (@ZonitoVFX)",
+        "id": "rbxassetid://104287260780961",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Pulsing Star (@ZonitoVFX)",
+        "id": "rbxassetid://16940423887",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Quant Filled Star Flipping4x4 (@ZonitoVFX)",
+        "id": "rbxassetid://118849324643694",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Quant Star Flipping4x4 (@ZonitoVFX)",
+        "id": "rbxassetid://116250426647699",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "radiant star (@ZonitoVFX)",
+        "id": "rbxassetid://7216853770"
+      },
+      {
+        "name": "radiant star 2 (@ZonitoVFX)",
+        "id": "rbxassetid://8944218470"
+      },
+      {
+        "name": "Regular Star (@ZonitoVFX)",
+        "id": "rbxassetid://137439303725875",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Rotating Diagonal (@ZonitoVFX)",
+        "id": "rbxassetid://137903763628085",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Rotating Shine (@ZonitoVFX)",
+        "id": "rbxassetid://107344697772217",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Rotating Star (@ZonitoVFX)",
+        "id": "rbxassetid://129871600983536",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Shaded Star (@ZonitoVFX)",
+        "id": "rbxassetid://12362726009"
+      },
+      {
+        "name": "Shifting Star (@ZonitoVFX)",
+        "id": "rbxassetid://15652409265",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Short Star (@ZonitoVFX)",
+        "id": "rbxassetid://125196793561851",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Simple Black Star InOut4x4 (@ZonitoVFX)",
+        "id": "rbxassetid://73703085136867",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Simple Chromatic Star (@ZonitoVFX)",
+        "id": "rbxassetid://84336512527035"
+      },
+      {
+        "name": "Simple Glitchy Star (@ZonitoVFX)",
+        "id": "rbxassetid://106446372284445"
+      },
+      {
+        "name": "Simple Glowing Star InOut4x4 (@ZonitoVFX)",
+        "id": "rbxassetid://137532295078891",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Simple Pixelated Star (@ZonitoVFX)",
+        "id": "rbxassetid://98831784616455"
+      },
+      {
+        "name": "Simple Pixelated Star 2 (@ZonitoVFX)",
+        "id": "rbxassetid://139000937642842"
+      },
+      {
+        "name": "Sketchy Star (@ZonitoVFX)",
+        "id": "rbxassetid://98916126479344",
+        "flipbookLayout": "2x2"
+      },
+      {
+        "name": "Slightly Rounded Star (@ZonitoVFX)",
+        "id": "rbxassetid://3057073083"
+      },
+      {
+        "name": "Small Star (@ZonitoVFX)",
+        "id": "rbxassetid://17000879366",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "small star (@ZonitoVFX)",
+        "id": "rbxassetid://7216848493"
+      },
+      {
+        "name": "small star 2 (@ZonitoVFX)",
+        "id": "rbxassetid://12362732821"
+      },
+      {
+        "name": "Small Star Pulsing (@ZonitoVFX)",
+        "id": "rbxassetid://16511766235",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Smudged Star (@ZonitoVFX)",
+        "id": "rbxassetid://89272816038619",
+        "flipbookLayout": "2x2"
+      },
+      {
+        "name": "Snowflake Star (@ZonitoVFX)",
+        "id": "rbxassetid://12547925258"
+      },
+      {
+        "name": "Space Star (@ZonitoVFX)",
+        "id": "rbxassetid://79705556595545",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Spinning Star (@ZonitoVFX)",
+        "id": "rbxassetid://84989738944587",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Star Animation (@ZonitoVFX)",
+        "id": "rbxassetid://10762715160",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Star Flip (@ZonitoVFX)",
+        "id": "rbxassetid://10762758519",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Star Flipbook (@ZonitoVFX)",
+        "id": "rbxassetid://15438447436",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Star Impact (@ZonitoVFX)",
+        "id": "rbxassetid://72920833103234",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Star outline (@ZonitoVFX)",
+        "id": "rbxassetid://14043612483"
+      },
+      {
+        "name": "Star Pulse (@ZonitoVFX)",
+        "id": "rbxassetid://88465303352145",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Star Pulse No Glow (@ZonitoVFX)",
+        "id": "rbxassetid://12853318983",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "star with shading (@ZonitoVFX)",
+        "id": "rbxassetid://12363987062"
+      },
+      {
+        "name": "star with shading 2 (@ZonitoVFX)",
+        "id": "rbxassetid://12363987488"
+      },
+      {
+        "name": "Star1 (@Qwinkletee)",
+        "id": "rbxassetid://17061926066"
+      },
+      {
+        "name": "Star10 (@ZonitoVFX)",
+        "id": "rbxassetid://17062451932"
+      },
+      {
+        "name": "Star100 (@ZonitoVFX)",
+        "id": "rbxassetid://15501843651"
+      },
+      {
+        "name": "Star101 (@ZonitoVFX)",
+        "id": "rbxassetid://7216849703"
+      },
+      {
+        "name": "Star102 (@ZonitoVFX)",
+        "id": "rbxassetid://17391818367"
+      },
+      {
+        "name": "Star103 (@ZonitoVFX)",
+        "id": "rbxassetid://13948669435"
+      },
+      {
+        "name": "Star104 (@ZonitoVFX)",
+        "id": "rbxassetid://15501842854"
+      },
+      {
+        "name": "Star105 (@ZonitoVFX)",
+        "id": "rbxassetid://13580346182"
+      },
+      {
+        "name": "Star106 (@ZonitoVFX)",
+        "id": "rbxassetid://14221498728"
+      },
+      {
+        "name": "Star107 (@ZonitoVFX)",
+        "id": "rbxassetid://112652574879204"
+      },
+      {
+        "name": "Star108 (@ZonitoVFX)",
+        "id": "rbxassetid://116403060004639"
+      },
+      {
+        "name": "Star109 (@ZonitoVFX)",
+        "id": "rbxassetid://13366353306"
+      },
+      {
+        "name": "Star11 (@ZonitoVFX)",
+        "id": "rbxassetid://17062452034"
+      },
+      {
+        "name": "Star110 (@ZonitoVFX)",
+        "id": "rbxassetid://136183361604886"
+      },
+      {
+        "name": "Star111 (@ZonitoVFX)",
+        "id": "rbxassetid://18964235304"
+      },
+      {
+        "name": "Star112 (@Qwinkletee)",
+        "id": "rbxassetid://16511623380"
+      },
+      {
+        "name": "Star113 (@ZonitoVFX)",
+        "id": "rbxassetid://14590086212"
+      },
+      {
+        "name": "Star114 (@ZonitoVFX)",
+        "id": "rbxassetid://105480580622301"
+      },
+      {
+        "name": "Star115 (@ZonitoVFX)",
+        "id": "rbxassetid://118282298958693"
+      },
+      {
+        "name": "Star116 (@ZonitoVFX)",
+        "id": "rbxassetid://8037777212"
+      },
+      {
+        "name": "Star117 (@ZonitoVFX)",
+        "id": "rbxassetid://669133414"
+      },
+      {
+        "name": "Star118 (@ZonitoVFX)",
+        "id": "rbxassetid://108410399780728"
+      },
+      {
+        "name": "Star119 (@ZonitoVFX)",
+        "id": "rbxassetid://10335418884"
+      },
+      {
+        "name": "Star12 (@ZonitoVFX)",
+        "id": "rbxassetid://17062452122"
+      },
+      {
+        "name": "Star120 (@ZonitoVFX)",
+        "id": "rbxassetid://15580440964"
+      },
+      {
+        "name": "Star121 (@ZonitoVFX)",
+        "id": "rbxassetid://8905832887"
+      },
+      {
+        "name": "Star122 (@Qwinkletee)",
+        "id": "rbxassetid://17085199891"
+      },
+      {
+        "name": "Star123 (@ZonitoVFX)",
+        "id": "rbxassetid://18964235118"
+      },
+      {
+        "name": "Star124 (@ZonitoVFX)",
+        "id": "rbxassetid://11037778608"
+      },
+      {
+        "name": "Star125 (@ZonitoVFX)",
+        "id": "rbxassetid://11037560871"
+      },
+      {
+        "name": "Star126 (@ZonitoVFX)",
+        "id": "rbxassetid://17255319890"
+      },
+      {
+        "name": "Star127 (@ZonitoVFX)",
+        "id": "rbxassetid://14197929950"
+      },
+      {
+        "name": "Star128 (@ZonitoVFX)",
+        "id": "rbxassetid://7216849325"
+      },
+      {
+        "name": "Star129 (@ZonitoVFX)",
+        "id": "rbxassetid://136177821208948"
+      },
+      {
+        "name": "Star13 (@ZonitoVFX)",
+        "id": "rbxassetid://17062452228"
+      },
+      {
+        "name": "Star130 (@ZonitoVFX)",
+        "id": "rbxassetid://11037776419"
+      },
+      {
+        "name": "Star131 (@ZonitoVFX)",
+        "id": "rbxassetid://15840018597"
+      },
+      {
+        "name": "Star132 (@ZonitoVFX)",
+        "id": "rbxassetid://12363775390"
+      },
+      {
+        "name": "Star133 (@ZonitoVFX)",
+        "id": "rbxassetid://15785273325"
+      },
+      {
+        "name": "Star134 (@ZonitoVFX)",
+        "id": "rbxassetid://11037776044"
+      },
+      {
+        "name": "Star135 (@ZonitoVFX)",
+        "id": "rbxassetid://12363978278"
+      },
+      {
+        "name": "Star136 (@ZonitoVFX)",
+        "id": "rbxassetid://12363978547"
+      },
+      {
+        "name": "Star137 (@ZonitoVFX)",
+        "id": "rbxassetid://14118135260"
+      },
+      {
+        "name": "Star138 (@ZonitoVFX)",
+        "id": "rbxassetid://13903581452"
+      },
+      {
+        "name": "Star139 (@ZonitoVFX)",
+        "id": "rbxassetid://12363978770"
+      },
+      {
+        "name": "Star14 (@ZonitoVFX)",
+        "id": "rbxassetid://17062452367"
+      },
+      {
+        "name": "Star140 (@ZonitoVFX)",
+        "id": "rbxassetid://11037777676"
+      },
+      {
+        "name": "Star141 (@ZonitoVFX)",
+        "id": "rbxassetid://11037777312"
+      },
+      {
+        "name": "Star142 (@ZonitoVFX)",
+        "id": "rbxassetid://17211298816"
+      },
+      {
+        "name": "Star143 (@ZonitoVFX)",
+        "id": "rbxassetid://244221535"
+      },
+      {
+        "name": "Star144 (@ZonitoVFX)",
+        "id": "rbxassetid://8120666025"
+      },
+      {
+        "name": "Star145 (@ZonitoVFX)",
+        "id": "rbxassetid://14198353638"
+      },
+      {
+        "name": "Star146 (@ZonitoVFX)",
+        "id": "rbxassetid://15214318786"
+      },
+      {
+        "name": "Star147 (@ZonitoVFX)",
+        "id": "rbxassetid://12386386944"
+      },
+      {
+        "name": "Star148 (@ZonitoVFX)",
+        "id": "rbxassetid://15452013947"
+      },
+      {
+        "name": "Star149 (@ZonitoVFX)",
+        "id": "rbxassetid://13908198788"
+      },
+      {
+        "name": "Star15 (@ZonitoVFX)",
+        "id": "rbxassetid://17062452486"
+      },
+      {
+        "name": "Star150 (@ZonitoVFX)",
+        "id": "rbxassetid://4791826133"
+      },
+      {
+        "name": "Star151 (@ZonitoVFX)",
+        "id": "rbxassetid://13580351747"
+      },
+      {
+        "name": "Star152 (@ZonitoVFX)",
+        "id": "rbxassetid://14197583306"
+      },
+      {
+        "name": "Star153 (@ZonitoVFX)",
+        "id": "rbxassetid://16444981264"
+      },
+      {
+        "name": "Star154 (@ZonitoVFX)",
+        "id": "rbxassetid://14969367343"
+      },
+      {
+        "name": "Star155 (@ZonitoVFX)",
+        "id": "rbxassetid://80461772858840"
+      },
+      {
+        "name": "Star156 (@ZonitoVFX)",
+        "id": "rbxassetid://6909741538"
+      },
+      {
+        "name": "Star157 (@ZonitoVFX)",
+        "id": "rbxassetid://8180428772"
+      },
+      {
+        "name": "Star158 (@ZonitoVFX)",
+        "id": "rbxassetid://13271628051"
+      },
+      {
+        "name": "Star159 (@ZonitoVFX)",
+        "id": "rbxassetid://4463216225"
+      },
+      {
+        "name": "Star16 (@ZonitoVFX)",
+        "id": "rbxassetid://17062452626"
+      },
+      {
+        "name": "Star160 (@ZonitoVFX)",
+        "id": "rbxassetid://14197626379"
+      },
+      {
+        "name": "Star17 (@ZonitoVFX)",
+        "id": "rbxassetid://17062452789"
+      },
+      {
+        "name": "Star18 (@ZonitoVFX)",
+        "id": "rbxassetid://17062452922"
+      },
+      {
+        "name": "Star19 (@ZonitoVFX)",
+        "id": "rbxassetid://17062453040"
+      },
+      {
+        "name": "Star20 (@ZonitoVFX)",
+        "id": "rbxassetid://17062453173"
+      },
+      {
+        "name": "Star21 (@ZonitoVFX)",
+        "id": "rbxassetid://17062453316"
+      },
+      {
+        "name": "Star22 (@ZonitoVFX)",
+        "id": "rbxassetid://17062453486"
+      },
+      {
+        "name": "Star23 (@ZonitoVFX)",
+        "id": "rbxassetid://17062453640"
+      },
+      {
+        "name": "Star24 (@ZonitoVFX)",
+        "id": "rbxassetid://17062453771"
+      },
+      {
+        "name": "Star25 (@ZonitoVFX)",
+        "id": "rbxassetid://17062453946"
+      },
+      {
+        "name": "Star26 (@ZonitoVFX)",
+        "id": "rbxassetid://17062454069"
+      },
+      {
+        "name": "Star27 (@ZonitoVFX)",
+        "id": "rbxassetid://17062454177"
+      },
+      {
+        "name": "Star28 (@ZonitoVFX)",
+        "id": "rbxassetid://17062454279"
+      },
+      {
+        "name": "Star29 (@ZonitoVFX)",
+        "id": "rbxassetid://17062454366"
+      },
+      {
+        "name": "Star3 (@ZonitoVFX)",
+        "id": "rbxassetid://17062416111"
+      },
+      {
+        "name": "Star30 (@ZonitoVFX)",
+        "id": "rbxassetid://17062454482"
+      },
+      {
+        "name": "Star31 (@ZonitoVFX)",
+        "id": "rbxassetid://17062454564"
+      },
+      {
+        "name": "Star32 (@ZonitoVFX)",
+        "id": "rbxassetid://17062454661"
+      },
+      {
+        "name": "Star33 (@ZonitoVFX)",
+        "id": "rbxassetid://17062454806"
+      },
+      {
+        "name": "Star34 (@ZonitoVFX)",
+        "id": "rbxassetid://17062491564",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Star35 (@ZonitoVFX)",
+        "id": "rbxassetid://17062491705",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Star4 (@ZonitoVFX)",
+        "id": "rbxassetid://17062426399",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Star40 (@ZonitoVFX)",
+        "id": "rbxassetid://105823396944586"
+      },
+      {
+        "name": "Star5 (@ZonitoVFX)",
+        "id": "rbxassetid://17062426285",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Star50 (@ZonitoVFX)",
+        "id": "rbxassetid://109448540492161"
+      },
+      {
+        "name": "Star55 (@ZonitoVFX)",
+        "id": "rbxassetid://79467114862952"
+      },
+      {
+        "name": "Star6 (@ZonitoVFX)",
+        "id": "rbxassetid://17062447216",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Star60 (@ZonitoVFX)",
+        "id": "rbxassetid://139485903849493"
+      },
+      {
+        "name": "Star7 (@ZonitoVFX)",
+        "id": "rbxassetid://17062447373",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Star8 (@ZonitoVFX)",
+        "id": "rbxassetid://17062451640"
+      },
+      {
+        "name": "Star80 (@ZonitoVFX)",
+        "id": "rbxassetid://116549781775720"
+      },
+      {
+        "name": "Star81 (@ZonitoVFX)",
+        "id": "rbxassetid://111352593268650"
+      },
+      {
+        "name": "Star82 (@ZonitoVFX)",
+        "id": "rbxassetid://15495277841"
+      },
+      {
+        "name": "Star83 (@ZonitoVFX)",
+        "id": "rbxassetid://14006783533"
+      },
+      {
+        "name": "Star84 (@ZonitoVFX)",
+        "id": "rbxassetid://12402859532"
+      },
+      {
+        "name": "Star85 (@ZonitoVFX)",
+        "id": "rbxassetid://117540403634999"
+      },
+      {
+        "name": "Star86 (@ZonitoVFX)",
+        "id": "rbxassetid://5946093983"
+      },
+      {
+        "name": "Star87 (@ZonitoVFX)",
+        "id": "rbxassetid://18454329983"
+      },
+      {
+        "name": "Star88 (@ZonitoVFX)",
+        "id": "rbxassetid://7216848960"
+      },
+      {
+        "name": "Star89 (@ZonitoVFX)",
+        "id": "rbxassetid://14128174572"
+      },
+      {
+        "name": "Star9 (@ZonitoVFX)",
+        "id": "rbxassetid://17062451848"
+      },
+      {
+        "name": "Star90 (@ZonitoVFX)",
+        "id": "rbxassetid://15439360454"
+      },
+      {
+        "name": "Star91 (@ZonitoVFX)",
+        "id": "rbxassetid://13008221535"
+      },
+      {
+        "name": "Star92 (@ZonitoVFX)",
+        "id": "rbxassetid://16608943230"
+      },
+      {
+        "name": "Star93 (@ZonitoVFX)",
+        "id": "rbxassetid://115470063682950"
+      },
+      {
+        "name": "Star94 (@ZonitoVFX)",
+        "id": "rbxassetid://9563725604"
+      },
+      {
+        "name": "Star95 (@ZonitoVFX)",
+        "id": "rbxassetid://13463792226"
+      },
+      {
+        "name": "Star96 (@ZonitoVFX)",
+        "id": "rbxassetid://14006787869"
+      },
+      {
+        "name": "Star97 (@ZonitoVFX)",
+        "id": "rbxassetid://89480767232810"
+      },
+      {
+        "name": "Star98 (@ZonitoVFX)",
+        "id": "rbxassetid://18256370999"
+      },
+      {
+        "name": "Star99 (@ZonitoVFX)",
+        "id": "rbxassetid://10598374841"
+      },
+      {
+        "name": "Stars in Star (@ZonitoVFX)",
+        "id": "rbxassetid://12362724228"
+      },
+      {
+        "name": "Stylized Star (@Qwinkletee)",
+        "id": "rbxassetid://17517651294",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Stylized Star Flipping4x4 (@ZonitoVFX)",
+        "id": "rbxassetid://100748399170897",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Stylized Star UI (@ZonitoVFX)",
+        "id": "rbxassetid://77584663925931"
+      },
+      {
+        "name": "Swirling Star (@ZonitoVFX)",
+        "id": "rbxassetid://139959661465737",
+        "flipbookLayout": "2x2"
+      },
+      {
+        "name": "Tall Star (@ZonitoVFX)",
+        "id": "rbxassetid://15796221784",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Thick Classic Star (@ZonitoVFX)",
+        "id": "rbxassetid://2065074172"
+      },
+      {
+        "name": "Thick Pixelated Star (@ZonitoVFX)",
+        "id": "rbxassetid://93565053798685"
+      },
+      {
+        "name": "Thick Star (@ZonitoVFX)",
+        "id": "rbxassetid://116403982640393",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Thicker Fading Star (@ZonitoVFX)",
+        "id": "rbxassetid://12363987254"
+      },
+      {
+        "name": "Thicker Four Star (@ZonitoVFX)",
+        "id": "rbxassetid://9563726020"
+      },
+      {
+        "name": "Thicker Hollow Star (@ZonitoVFX)",
+        "id": "rbxassetid://12362722516"
+      },
+      {
+        "name": "Thin Pixelated Star (@ZonitoVFX)",
+        "id": "rbxassetid://90107631743530"
+      },
+      {
+        "name": "Thin Star (@ZonitoVFX)",
+        "id": "rbxassetid://70650295042006",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Thin Star Resizing 4x4 (@ZonitoVFX)",
+        "id": "rbxassetid://100096793164179",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Thinner Classic Star (@ZonitoVFX)",
+        "id": "rbxassetid://5639840603"
+      },
+      {
+        "name": "Thinner Fading Star (@ZonitoVFX)",
+        "id": "rbxassetid://12363979054"
+      },
+      {
+        "name": "Thinner Star (@ZonitoVFX)",
+        "id": "rbxassetid://73996605965157",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Turbulent Star (@ZonitoVFX)",
+        "id": "rbxassetid://100499516316993",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Two Stars (@ZonitoVFX)",
+        "id": "rbxassetid://12362729664"
+      },
+      {
+        "name": "Unique Chromatic Star Shine (@ZonitoVFX)",
+        "id": "rbxassetid://99620467780509"
+      },
+      {
+        "name": "Unique Star Shine (@ZonitoVFX)",
+        "id": "rbxassetid://79356349931220"
+      },
+      {
+        "name": "Wavy Glowing Star Shine8x8 (@ZonitoVFX)",
+        "id": "rbxassetid://139843022964858",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "White Gradient Outline Star (@ZonitoVFX)",
+        "id": "rbxassetid://132586289912939"
+      },
+      {
+        "name": "Wide Star (@ZonitoVFX)",
+        "id": "rbxassetid://94431438472232",
+        "flipbookLayout": "2x2"
+      }
+    ]
+  }
+]

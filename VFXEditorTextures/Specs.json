@@ -1,0 +1,3635 @@
+[
+  {
+    "name": "Specs",
+    "content": [
+      {
+        "name": "180DegreeCube (@ZonitoVFX)",
+        "id": "rbxassetid://6472896673"
+      },
+      {
+        "name": "3D Debris Rotation (@ZonitoVFX)",
+        "id": "rbxassetid://18569840034",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "3D Pyramid (@ZonitoVFX)",
+        "id": "rbxassetid://126539568618651",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "3D Pyramid No Glow (@ZonitoVFX)",
+        "id": "rbxassetid://137155013777181",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "3D Rotating Part (@ZonitoVFX)",
+        "id": "rbxassetid://15553173363",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "abstract cursed energy spec maybe (@ZonitoVFX)",
+        "id": "rbxassetid://130462289736363"
+      },
+      {
+        "name": "abstract matrix spec (@ZonitoVFX)",
+        "id": "rbxassetid://76352272352191",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "abstract slash spec (@ZonitoVFX)",
+        "id": "rbxassetid://137591007074908"
+      },
+      {
+        "name": "abundant space dust (@ZonitoVFX)",
+        "id": "rbxassetid://92207352836057"
+      },
+      {
+        "name": "Basic Blurry Spec (@not_s3v)",
+        "id": "rbxassetid://77024587778878"
+      },
+      {
+        "name": "Basic Glowing Spec (@not_s3v)",
+        "id": "rbxassetid://107251295851688"
+      },
+      {
+        "name": "Basic Spec (@not_s3v)",
+        "id": "rbxassetid://132654312582150"
+      },
+      {
+        "name": "Bezier 1 (@ZonitoVFX)",
+        "id": "rbxassetid://120078029174414",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Bezier Spec Downward (@ZonitoVFX)",
+        "id": "rbxassetid://14707966237",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Big Dot 1 (@ZonitoVFX)",
+        "id": "rbxassetid://8952318629"
+      },
+      {
+        "name": "Big Dot 12 (@ZonitoVFX)",
+        "id": "rbxassetid://11037544121"
+      },
+      {
+        "name": "Big Dot 14 (@ZonitoVFX)",
+        "id": "rbxassetid://1084962479"
+      },
+      {
+        "name": "Big Dot 2 (@ZonitoVFX)",
+        "id": "rbxassetid://8952312592"
+      },
+      {
+        "name": "Big Dot 3 (@ZonitoVFX)",
+        "id": "rbxassetid://11037545775"
+      },
+      {
+        "name": "Big Dot 4 (@ZonitoVFX)",
+        "id": "rbxassetid://11724440407"
+      },
+      {
+        "name": "Big Dot 5 (@ZonitoVFX)",
+        "id": "rbxassetid://11037546803"
+      },
+      {
+        "name": "big leaves (@ZonitoVFX)",
+        "id": "rbxassetid://86720501011953"
+      },
+      {
+        "name": "big pixelated heart (@ZonitoVFX)",
+        "id": "rbxassetid://80903480830862"
+      },
+      {
+        "name": "big water splash spec (@ZonitoVFX)",
+        "id": "rbxassetid://98663760640401"
+      },
+      {
+        "name": "BigSizedHeart (@ZonitoVFX)",
+        "id": "rbxassetid://2065072762"
+      },
+      {
+        "name": "BigSizedPlusSymbol (@ZonitoVFX)",
+        "id": "rbxassetid://242856226"
+      },
+      {
+        "name": "Black paper (@ZonitoVFX)",
+        "id": "rbxassetid://122736820304816",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Black Triangle Spec (@ZonitoVFX)",
+        "id": "rbxassetid://87027646041948",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Blinking Spec (@ZonitoVFX)",
+        "id": "rbxassetid://16501229582",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Blob 1 (@ZonitoVFX)",
+        "id": "rbxassetid://290833005"
+      },
+      {
+        "name": "Blob 2 (@ZonitoVFX)",
+        "id": "rbxassetid://13271148125"
+      },
+      {
+        "name": "Blob 3 (@ZonitoVFX)",
+        "id": "rbxassetid://8187306179"
+      },
+      {
+        "name": "Blob 4 (@ZonitoVFX)",
+        "id": "rbxassetid://11037284963"
+      },
+      {
+        "name": "Blob 5 (@ZonitoVFX)",
+        "id": "rbxassetid://8187306008"
+      },
+      {
+        "name": "Blob 6 (@ZonitoVFX)",
+        "id": "rbxassetid://8187306423"
+      },
+      {
+        "name": "Blob 7 (@ZonitoVFX)",
+        "id": "rbxassetid://8187306581"
+      },
+      {
+        "name": "Blob Spec 3 (@ZonitoVFX)",
+        "id": "rbxassetid://138004702320351",
+        "flipbookLayout": "2x2"
+      },
+      {
+        "name": "blobs moving spec (@ZonitoVFX)",
+        "id": "rbxassetid://124913790154456",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Blue Glass Shards (@ZonitoVFX)",
+        "id": "rbxassetid://569507642"
+      },
+      {
+        "name": "Blue Rocks (@ZonitoVFX)",
+        "id": "rbxassetid://18765221838",
+        "flipbookLayout": "2x2"
+      },
+      {
+        "name": "Blurred Diamond Spec (@not_s3v)",
+        "id": "rbxassetid://95858524615906"
+      },
+      {
+        "name": "Blurred Spec 1 (@ZonitoVFX)",
+        "id": "rbxassetid://12591789267"
+      },
+      {
+        "name": "Blurred Spec 10 (@ZonitoVFX)",
+        "id": "rbxassetid://9922864240"
+      },
+      {
+        "name": "Blurred Spec 11 (@ZonitoVFX)",
+        "id": "rbxassetid://284205403"
+      },
+      {
+        "name": "Blurred Spec 12 (@ZonitoVFX)",
+        "id": "rbxassetid://867619398"
+      },
+      {
+        "name": "Blurred Spec 13 (@ZonitoVFX)",
+        "id": "rbxassetid://5076152048"
+      },
+      {
+        "name": "Blurred Spec 14 (@ZonitoVFX)",
+        "id": "rbxassetid://01"
+      },
+      {
+        "name": "Blurred Spec 15 (@ZonitoVFX)",
+        "id": "rbxassetid://1512913149"
+      },
+      {
+        "name": "Blurred Spec 16 (@ZonitoVFX)",
+        "id": "rbxassetid://14777370892"
+      },
+      {
+        "name": "Blurred Spec 17 (@ZonitoVFX)",
+        "id": "rbxassetid://14582794847"
+      },
+      {
+        "name": "Blurred Spec 18 (@ZonitoVFX)",
+        "id": "rbxassetid://334493095"
+      },
+      {
+        "name": "Blurred Spec 19 (@ZonitoVFX)",
+        "id": "rbxassetid://14159634300"
+      },
+      {
+        "name": "Blurred Spec 2 (@ZonitoVFX)",
+        "id": "rbxassetid://11037773141"
+      },
+      {
+        "name": "Blurred Spec 20 (@ZonitoVFX)",
+        "id": "rbxassetid://11037778996"
+      },
+      {
+        "name": "Blurred Spec 21 (@ZonitoVFX)",
+        "id": "rbxassetid://9799262426"
+      },
+      {
+        "name": "Blurred Spec 22 (@ZonitoVFX)",
+        "id": "rbxassetid://7216855914"
+      },
+      {
+        "name": "Blurred Spec 23 (@ZonitoVFX)",
+        "id": "rbxassetid://8708637750"
+      },
+      {
+        "name": "Blurred Spec 24 (@ZonitoVFX)",
+        "id": "rbxassetid://13425686092"
+      },
+      {
+        "name": "Blurred Spec 25 (@ZonitoVFX)",
+        "id": "rbxassetid://14447188478"
+      },
+      {
+        "name": "Blurred Spec 26 (@ZonitoVFX)",
+        "id": "rbxassetid://13816054573"
+      },
+      {
+        "name": "Blurred Spec 27 (@ZonitoVFX)",
+        "id": "rbxassetid://18146792271"
+      },
+      {
+        "name": "Blurred Spec 28 (@ZonitoVFX)",
+        "id": "rbxassetid://7858295963"
+      },
+      {
+        "name": "Blurred Spec 29 (@ZonitoVFX)",
+        "id": "rbxassetid://7261161576"
+      },
+      {
+        "name": "Blurred Spec 3 (@ZonitoVFX)",
+        "id": "rbxassetid://13280146664"
+      },
+      {
+        "name": "Blurred Spec 30 (@ZonitoVFX)",
+        "id": "rbxassetid://13861205683"
+      },
+      {
+        "name": "Blurred Spec 31 (@ZonitoVFX)",
+        "id": "rbxassetid://13712004045"
+      },
+      {
+        "name": "Blurred Spec 32 (@ZonitoVFX)",
+        "id": "rbxassetid://12160798454"
+      },
+      {
+        "name": "Blurred Spec 33 (@ZonitoVFX)",
+        "id": "rbxassetid://7264950759"
+      },
+      {
+        "name": "Blurred Spec 34 (@ZonitoVFX)",
+        "id": "rbxassetid://7130084926"
+      },
+      {
+        "name": "Blurred Spec 35 (@ZonitoVFX)",
+        "id": "rbxassetid://13580351149"
+      },
+      {
+        "name": "Blurred Spec 36 (@ZonitoVFX)",
+        "id": "rbxassetid://13388197609"
+      },
+      {
+        "name": "Blurred Spec 4 (@ZonitoVFX)",
+        "id": "rbxassetid://7145697379"
+      },
+      {
+        "name": "Blurred Spec 5 (@ZonitoVFX)",
+        "id": "rbxassetid://8451174579"
+      },
+      {
+        "name": "Blurred Spec 6 (@ZonitoVFX)",
+        "id": "rbxassetid://11037772334"
+      },
+      {
+        "name": "Blurred Spec 7 (@ZonitoVFX)",
+        "id": "rbxassetid://4509687978"
+      },
+      {
+        "name": "Blurred Spec 8 (@ZonitoVFX)",
+        "id": "rbxassetid://187823474"
+      },
+      {
+        "name": "Blurred Spec 9 (@ZonitoVFX)",
+        "id": "rbxassetid://11037780665"
+      },
+      {
+        "name": "Blurred Square 2 (@ZonitoVFX)",
+        "id": "rbxassetid://8952410722"
+      },
+      {
+        "name": "Blurred Stretched Spec (@ZonitoVFX)",
+        "id": "rbxassetid://7843470203"
+      },
+      {
+        "name": "Blurred Triangle (@ZonitoVFX)",
+        "id": "rbxassetid://8952323069"
+      },
+      {
+        "name": "Blurry Debris (@ZonitoVFX)",
+        "id": "rbxassetid://75715507189298",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "blurry glowing outline shard (@ZonitoVFX)",
+        "id": "rbxassetid://140448896689740"
+      },
+      {
+        "name": "Blurry Paper (@ZonitoVFX)",
+        "id": "rbxassetid://116262794446586",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Brown debris (@ZonitoVFX)",
+        "id": "rbxassetid://394144370"
+      },
+      {
+        "name": "Brown Rocks (@ZonitoVFX)",
+        "id": "rbxassetid://97316834357134",
+        "flipbookLayout": "2x2"
+      },
+      {
+        "name": "Bubble (@ZonitoVFX)",
+        "id": "rbxassetid://1084987256"
+      },
+      {
+        "name": "Bubble 2 (@ZonitoVFX)",
+        "id": "rbxassetid://9541054556"
+      },
+      {
+        "name": "Bubble AOE (@ZonitoVFX)",
+        "id": "rbxassetid://121362234479094",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Butterfly 2 (@ZonitoVFX)",
+        "id": "rbxassetid://130688031676681",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Butterfly coloured (@ZonitoVFX)",
+        "id": "rbxassetid://108199419086235",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Butterfly white (@ZonitoVFX)",
+        "id": "rbxassetid://85007616178879",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Cartoon AOE (@ZonitoVFX)",
+        "id": "rbxassetid://120553932796626",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Chromatic Aberration Spec (@ZonitoVFX)",
+        "id": "rbxassetid://70928491702034",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "chromatic bezier curve (@ZonitoVFX)",
+        "id": "rbxassetid://105620850748059",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "chromatic burst spec (@ZonitoVFX)",
+        "id": "rbxassetid://131502116403318"
+      },
+      {
+        "name": "chromatic butterfly (@ZonitoVFX)",
+        "id": "rbxassetid://140130148963625",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Chromatic Butterfly 1 (@ZonitoVFX)",
+        "id": "rbxassetid://92808947460641",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Chromatic Butterfly 2 (@ZonitoVFX)",
+        "id": "rbxassetid://98961551576179",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "chromatic butterfly sideways 4x4 (@ZonitoVFX)",
+        "id": "rbxassetid://100621771869852",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Chromatic Coloured Butterfly (@ZonitoVFX)",
+        "id": "rbxassetid://95131970461822",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "chromatic dark rift (@ZonitoVFX)",
+        "id": "rbxassetid://124898604490947"
+      },
+      {
+        "name": "chromatic debris (@ZonitoVFX)",
+        "id": "rbxassetid://73435657988164",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "chromatic dissolve jagged line (@ZonitoVFX)",
+        "id": "rbxassetid://89422944705600",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "chromatic dots (@ZonitoVFX)",
+        "id": "rbxassetid://106837501680968"
+      },
+      {
+        "name": "chromatic embers (@ZonitoVFX)",
+        "id": "rbxassetid://70984687068107"
+      },
+      {
+        "name": "Chromatic Filled Butterfly (@ZonitoVFX)",
+        "id": "rbxassetid://135261994001571",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Chromatic Glassy Spec (@ZonitoVFX)",
+        "id": "rbxassetid://106485759462050",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "chromatic glowing jagged line (@ZonitoVFX)",
+        "id": "rbxassetid://116243693816777",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "chromatic glowing sparks (@ZonitoVFX)",
+        "id": "rbxassetid://121425208248878"
+      },
+      {
+        "name": "Chromatic Hollow Paper (@ZonitoVFX)",
+        "id": "rbxassetid://88870440700320",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Chromatic Line (@ZonitoVFX)",
+        "id": "rbxassetid://15989904878"
+      },
+      {
+        "name": "chromatic pixelated specs (@ZonitoVFX)",
+        "id": "rbxassetid://100255758963787"
+      },
+      {
+        "name": "Chromatic Shards (@ZonitoVFX)",
+        "id": "rbxassetid://82247757962533"
+      },
+      {
+        "name": "chromatic space dust (@ZonitoVFX)",
+        "id": "rbxassetid://138329038695925"
+      },
+      {
+        "name": "chromatic space dust 2 (@ZonitoVFX)",
+        "id": "rbxassetid://124121888768447"
+      },
+      {
+        "name": "chromatic sparks (@ZonitoVFX)",
+        "id": "rbxassetid://130074006303841",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "chromatic water splash spec (@ZonitoVFX)",
+        "id": "rbxassetid://140405284963400"
+      },
+      {
+        "name": "Chunk Shards (@ZonitoVFX)",
+        "id": "rbxassetid://6212002050"
+      },
+      {
+        "name": "circle grains (@ZonitoVFX)",
+        "id": "rbxassetid://131615078645392"
+      },
+      {
+        "name": "Circle Quants (@ZonitoVFX)",
+        "id": "rbxassetid://106351003206720"
+      },
+      {
+        "name": "Circling Spec (@ZonitoVFX)",
+        "id": "rbxassetid://131674803784840",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Clover (@ZonitoVFX)",
+        "id": "rbxassetid://9563941846"
+      },
+      {
+        "name": "colored star quant flipping (@ZonitoVFX)",
+        "id": "rbxassetid://134968196396951",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Coloured Spec (@ZonitoVFX)",
+        "id": "rbxassetid://82555475355022",
+        "flipbookLayout": "2x2"
+      },
+      {
+        "name": "Constellation Spec 2 (@ZonitoVFX)",
+        "id": "rbxassetid://80103775847743",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Copy (@ZonitoVFX)",
+        "id": "rbxassetid://137375810778410",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Crescent Spec (@ZonitoVFX)",
+        "id": "rbxassetid://17612115784",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Crosses (@ZonitoVFX)",
+        "id": "rbxassetid://426579110"
+      },
+      {
+        "name": "Crosshair (@ZonitoVFX)",
+        "id": "rbxassetid://9563795422"
+      },
+      {
+        "name": "Crosshair2 (@ZonitoVFX)",
+        "id": "rbxassetid://9563816638"
+      },
+      {
+        "name": "crystal shards (@ZonitoVFX)",
+        "id": "rbxassetid://117950183954264",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "daisy flower (@ZonitoVFX)",
+        "id": "rbxassetid://81321606679513"
+      },
+      {
+        "name": "dark abstract spec (@ZonitoVFX)",
+        "id": "rbxassetid://91751871667006"
+      },
+      {
+        "name": "dark black bezier (@ZonitoVFX)",
+        "id": "rbxassetid://139605362887932",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "dark chromatic realistic rock (@ZonitoVFX)",
+        "id": "rbxassetid://115102763981117"
+      },
+      {
+        "name": "Dark Chromatic Spec (@ZonitoVFX)",
+        "id": "rbxassetid://132795047526276",
+        "flipbookLayout": "2x2"
+      },
+      {
+        "name": "dark fire spec (@ZonitoVFX)",
+        "id": "rbxassetid://77001323190674",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Dark Glow Bezier Spec (@ZonitoVFX)",
+        "id": "rbxassetid://16056964777",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "dark glowing dissolve jagged line (@ZonitoVFX)",
+        "id": "rbxassetid://140022812011597",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "dark glowing jagged spec (@ZonitoVFX)",
+        "id": "rbxassetid://139522136424040"
+      },
+      {
+        "name": "dark glowing realistic rock (@ZonitoVFX)",
+        "id": "rbxassetid://81049334968500"
+      },
+      {
+        "name": "dark glowing rift (@ZonitoVFX)",
+        "id": "rbxassetid://130357872021925"
+      },
+      {
+        "name": "dark glowing rock shapes 2x2 (@ZonitoVFX)",
+        "id": "rbxassetid://125892372990569",
+        "flipbookLayout": "2x2"
+      },
+      {
+        "name": "dark glowing shard dissolve (@ZonitoVFX)",
+        "id": "rbxassetid://119123759885658",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "dark glowing spinning leaf (@ZonitoVFX)",
+        "id": "rbxassetid://137236768020095",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "dark line (@ZonitoVFX)",
+        "id": "rbxassetid://85059741532054"
+      },
+      {
+        "name": "dark pixelated bezier (@ZonitoVFX)",
+        "id": "rbxassetid://88006632724026",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "dark puzzle piece spinning (@ZonitoVFX)",
+        "id": "rbxassetid://125782866488980",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "debris 4x4 (@ZonitoVFX)",
+        "id": "rbxassetid://87133535031532",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "debris burst (@ZonitoVFX)",
+        "id": "rbxassetid://108633575517860"
+      },
+      {
+        "name": "debris burst 2 (@ZonitoVFX)",
+        "id": "rbxassetid://70616322760783"
+      },
+      {
+        "name": "Deformed Spec (@ZonitoVFX)",
+        "id": "rbxassetid://86584220061105",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "detailed dark glowing rocks (@ZonitoVFX)",
+        "id": "rbxassetid://128801366874832",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Diagonal Line (@ZonitoVFX)",
+        "id": "rbxassetid://17635399275",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Diamond Spec (@not_s3v)",
+        "id": "rbxassetid://81729442315187"
+      },
+      {
+        "name": "Diamond Spec 2 (@ZonitoVFX)",
+        "id": "rbxassetid://106607960731042",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Dissolving Cartoony Line (@thawux)",
+        "id": "rbxassetid://124099145985955"
+      },
+      {
+        "name": "dissolving jagged line (@ZonitoVFX)",
+        "id": "rbxassetid://106985701441341",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Dot Spec 1 (@ZonitoVFX)",
+        "id": "rbxassetid://11114688219"
+      },
+      {
+        "name": "DownwardsCrosshair (@ZonitoVFX)",
+        "id": "rbxassetid://14378889100"
+      },
+      {
+        "name": "Drawn Ghost (@ZonitoVFX)",
+        "id": "rbxassetid://72133620063563",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Drawn Spec (@ZonitoVFX)",
+        "id": "rbxassetid://13295203227"
+      },
+      {
+        "name": "Dull Circle (@ZonitoVFX)",
+        "id": "rbxassetid://11724444882"
+      },
+      {
+        "name": "Dust Expansion (@ZonitoVFX)",
+        "id": "rbxassetid://16503588946",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Dust Particles (@ZonitoVFX)",
+        "id": "rbxassetid://105131408419595",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Dust Particles 2 (@ZonitoVFX)",
+        "id": "rbxassetid://138061581256149",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "electric spec (@ZonitoVFX)",
+        "id": "rbxassetid://106778694074587"
+      },
+      {
+        "name": "ember sparks 4x4 (@ZonitoVFX)",
+        "id": "rbxassetid://102585449614606",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Empty Spinning Triangle (@ZonitoVFX)",
+        "id": "rbxassetid://13973317169",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Energy Bezier Spec (@ZonitoVFX)",
+        "id": "rbxassetid://14471362207",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "energy blast spec (@ZonitoVFX)",
+        "id": "rbxassetid://110361796788602",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Energy Spec (@ZonitoVFX)",
+        "id": "rbxassetid://131880846582449",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Exploding Spec (@ZonitoVFX)",
+        "id": "rbxassetid://14377841732",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "fading abstract spec (@ZonitoVFX)",
+        "id": "rbxassetid://116678584720245",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Fading Black n White Spec (@ZonitoVFX)",
+        "id": "rbxassetid://94051031422318",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Fading Diamond (@ZonitoVFX)",
+        "id": "rbxassetid://125296741271540",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Fading Line Spec (@ZonitoVFX)",
+        "id": "rbxassetid://16433757077",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Fading Noisy Diamond (@ZonitoVFX)",
+        "id": "rbxassetid://123861359432816",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Fading Petal (@ZonitoVFX)",
+        "id": "rbxassetid://102094270454569",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Fading Shard (@ZonitoVFX)",
+        "id": "rbxassetid://74349836044169",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Fading Stylized (@ZonitoVFX)",
+        "id": "rbxassetid://91474566446602",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Falling Petal 2 (@ZonitoVFX)",
+        "id": "rbxassetid://72375049001796",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Falling Snow (@ZonitoVFX)",
+        "id": "rbxassetid://16511472775",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Filled Hexagon (@ZonitoVFX)",
+        "id": "rbxassetid://8952274388"
+      },
+      {
+        "name": "FilledTexture (@ZonitoVFX)",
+        "id": "rbxassetid://5234388158"
+      },
+      {
+        "name": "FilledTriangle (@ZonitoVFX)",
+        "id": "rbxassetid://5561954395"
+      },
+      {
+        "name": "fireflies (@ZonitoVFX)",
+        "id": "rbxassetid://137072596387997"
+      },
+      {
+        "name": "Fireflies 2 (@ZonitoVFX)",
+        "id": "rbxassetid://87790026409442",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Flare Twinkles (@ZonitoVFX)",
+        "id": "rbxassetid://96013523226630",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "flipping rock (@ZonitoVFX)",
+        "id": "rbxassetid://125902417361128",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Floating Animated Spec (@ZonitoVFX)",
+        "id": "rbxassetid://15441262724",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Flying Bat (@ZonitoVFX)",
+        "id": "rbxassetid://123326919917604",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "fog debris 1 (@ZonitoVFX)",
+        "id": "rbxassetid://123148225595054"
+      },
+      {
+        "name": "fog debris 2 (@ZonitoVFX)",
+        "id": "rbxassetid://91576474072579"
+      },
+      {
+        "name": "fried light spec (@ZonitoVFX)",
+        "id": "rbxassetid://125473918882677"
+      },
+      {
+        "name": "Glass Shard Spec (@ZonitoVFX)",
+        "id": "rbxassetid://15831917569",
+        "flipbookLayout": "2x2"
+      },
+      {
+        "name": "Glass Shards (@ZonitoVFX)",
+        "id": "rbxassetid://5602763719"
+      },
+      {
+        "name": "Glass Shards 2 (@ZonitoVFX)",
+        "id": "rbxassetid://14221378803"
+      },
+      {
+        "name": "Glassy Spec (@ZonitoVFX)",
+        "id": "rbxassetid://75002040223916",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "glitchy sparks (@ZonitoVFX)",
+        "id": "rbxassetid://70505492288623"
+      },
+      {
+        "name": "Glitter (@ZonitoVFX)",
+        "id": "rbxassetid://16511093402",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "glowing abstract matrix spec (@ZonitoVFX)",
+        "id": "rbxassetid://113297314814130",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Glowing AOE (@ZonitoVFX)",
+        "id": "rbxassetid://130281702288780",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Glowing Bat (@ZonitoVFX)",
+        "id": "rbxassetid://79739637122082",
+        "flipbookLayout": "2x2"
+      },
+      {
+        "name": "Glowing Bat 2 (@ZonitoVFX)",
+        "id": "rbxassetid://138830869228038",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Glowing Bezier Line (@ZonitoVFX)",
+        "id": "rbxassetid://16056965573",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "glowing blurry top center oval (@ZonitoVFX)",
+        "id": "rbxassetid://114805707168485"
+      },
+      {
+        "name": "glowing burst spec (@ZonitoVFX)",
+        "id": "rbxassetid://117177143648744"
+      },
+      {
+        "name": "Glowing Butterfly (@ZonitoVFX)",
+        "id": "rbxassetid://122384782376223",
+        "flipbookLayout": "2x2"
+      },
+      {
+        "name": "glowing butterfly (@ZonitoVFX)",
+        "id": "rbxassetid://119626401338083",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Glowing Butterfly 2 (@ZonitoVFX)",
+        "id": "rbxassetid://96602919392914",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Glowing Butterfly 3 (@ZonitoVFX)",
+        "id": "rbxassetid://73456262038849",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Glowing Butterfly 4 (@ZonitoVFX)",
+        "id": "rbxassetid://73835319282646",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Glowing Charge (@ZonitoVFX)",
+        "id": "rbxassetid://72233902824198",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "glowing crystal shards (@ZonitoVFX)",
+        "id": "rbxassetid://93043138971215",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Glowing Curve (@ZonitoVFX)",
+        "id": "rbxassetid://82889897642549",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "glowing dark rock (@ZonitoVFX)",
+        "id": "rbxassetid://88172632768007",
+        "flipbookLayout": "2x2"
+      },
+      {
+        "name": "glowing dark rock 2x2 (@ZonitoVFX)",
+        "id": "rbxassetid://105345874987512",
+        "flipbookLayout": "2x2"
+      },
+      {
+        "name": "glowing debris spec (@ZonitoVFX)",
+        "id": "rbxassetid://112386621322440",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "glowing dots (@ZonitoVFX)",
+        "id": "rbxassetid://135205064137636"
+      },
+      {
+        "name": "glowing embers 4x4 (@ZonitoVFX)",
+        "id": "rbxassetid://80656721027970",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "glowing fireflies (@ZonitoVFX)",
+        "id": "rbxassetid://131186744812965"
+      },
+      {
+        "name": "glowing grains (@ZonitoVFX)",
+        "id": "rbxassetid://121613040211130",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Glowing Hollow Debris (@ZonitoVFX)",
+        "id": "rbxassetid://131834571141732",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "glowing laser charge (@ZonitoVFX)",
+        "id": "rbxassetid://105831738104218",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "glowing outline shard (@ZonitoVFX)",
+        "id": "rbxassetid://117614171376502"
+      },
+      {
+        "name": "glowing pixel (@ZonitoVFX)",
+        "id": "rbxassetid://138372729077021",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "glowing pixelated fire spec 4x4 (@ZonitoVFX)",
+        "id": "rbxassetid://105729953163455",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "glowing quant particles (@ZonitoVFX)",
+        "id": "rbxassetid://139448339520176"
+      },
+      {
+        "name": "Glowing Shapes (@ZonitoVFX)",
+        "id": "rbxassetid://83457480675670",
+        "flipbookLayout": "2x2"
+      },
+      {
+        "name": "glowing sparks (@ZonitoVFX)",
+        "id": "rbxassetid://104771625568473"
+      },
+      {
+        "name": "Glowing Spec 1 (@ZonitoVFX)",
+        "id": "rbxassetid://2065087059"
+      },
+      {
+        "name": "Glowing Spec 10 (@ZonitoVFX)",
+        "id": "rbxassetid://2065086791"
+      },
+      {
+        "name": "Glowing Spec 11 (@ZonitoVFX)",
+        "id": "rbxassetid://15092323853"
+      },
+      {
+        "name": "Glowing Spec 12 (@ZonitoVFX)",
+        "id": "rbxassetid://15303268480"
+      },
+      {
+        "name": "Glowing Spec 13 (@ZonitoVFX)",
+        "id": "rbxassetid://1861106267"
+      },
+      {
+        "name": "Glowing Spec 14 (@ZonitoVFX)",
+        "id": "rbxassetid://11724448121"
+      },
+      {
+        "name": "Glowing Spec 15 (@ZonitoVFX)",
+        "id": "rbxassetid://9841301023"
+      },
+      {
+        "name": "Glowing Spec 16 (@ZonitoVFX)",
+        "id": "rbxassetid://14524112040"
+      },
+      {
+        "name": "Glowing Spec 17 (@ZonitoVFX)",
+        "id": "rbxassetid://17405505478"
+      },
+      {
+        "name": "Glowing Spec 18 (@ZonitoVFX)",
+        "id": "rbxassetid://9841273658"
+      },
+      {
+        "name": "Glowing Spec 19 (@ZonitoVFX)",
+        "id": "rbxassetid://12402851670"
+      },
+      {
+        "name": "Glowing Spec 2 (@ZonitoVFX)",
+        "id": "rbxassetid://301261210"
+      },
+      {
+        "name": "Glowing Spec 20 (@ZonitoVFX)",
+        "id": "rbxassetid://11201546023"
+      },
+      {
+        "name": "Glowing Spec 3 (@ZonitoVFX)",
+        "id": "rbxassetid://2065087237"
+      },
+      {
+        "name": "Glowing Spec 4 (@ZonitoVFX)",
+        "id": "rbxassetid://14216651706"
+      },
+      {
+        "name": "Glowing Spec 5 (@ZonitoVFX)",
+        "id": "rbxassetid://16995731379"
+      },
+      {
+        "name": "Glowing Spec 6 (@ZonitoVFX)",
+        "id": "rbxassetid://8030839542"
+      },
+      {
+        "name": "Glowing Spec 7 (@ZonitoVFX)",
+        "id": "rbxassetid://12713358298"
+      },
+      {
+        "name": "Glowing Spec 8 (@ZonitoVFX)",
+        "id": "rbxassetid://121116689038631"
+      },
+      {
+        "name": "Glowing Spec 9 (@ZonitoVFX)",
+        "id": "rbxassetid://14844270653"
+      },
+      {
+        "name": "glowing spinning square (@ZonitoVFX)",
+        "id": "rbxassetid://101357066947082",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "glowing spinning triangle (@ZonitoVFX)",
+        "id": "rbxassetid://98794936871074",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "glowing star (@ZonitoVFX)",
+        "id": "rbxassetid://121895909145010"
+      },
+      {
+        "name": "glowing star quant flipping (@ZonitoVFX)",
+        "id": "rbxassetid://125925243706090",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "glowing stylized abstract spec (@ZonitoVFX)",
+        "id": "rbxassetid://112046097936935"
+      },
+      {
+        "name": "glowing thin charging bezier (@ZonitoVFX)",
+        "id": "rbxassetid://113921707423737",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "glowing top center oval (@ZonitoVFX)",
+        "id": "rbxassetid://79166131182613"
+      },
+      {
+        "name": "glowing triangle quants (@ZonitoVFX)",
+        "id": "rbxassetid://126310055664109"
+      },
+      {
+        "name": "glowing triangles (@ZonitoVFX)",
+        "id": "rbxassetid://85675363807384"
+      },
+      {
+        "name": "Glowing Warm Spec (@ZonitoVFX)",
+        "id": "rbxassetid://8114157061"
+      },
+      {
+        "name": "gradient circle spec (@ZonitoVFX)",
+        "id": "rbxassetid://116507619712433"
+      },
+      {
+        "name": "Grass debris (@ZonitoVFX)",
+        "id": "rbxassetid://392758851"
+      },
+      {
+        "name": "green leaf spinning (@ZonitoVFX)",
+        "id": "rbxassetid://138965102259499",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Greyscale Cartoon AOE (@ZonitoVFX)",
+        "id": "rbxassetid://118104965185066",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Ground Dust (@ZonitoVFX)",
+        "id": "rbxassetid://14197077194",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Heart (@ZonitoVFX)",
+        "id": "rbxassetid://8944375071"
+      },
+      {
+        "name": "heart petals (@ZonitoVFX)",
+        "id": "rbxassetid://89499648512800"
+      },
+      {
+        "name": "Hexagon (@ZonitoVFX)",
+        "id": "rbxassetid://8952270157"
+      },
+      {
+        "name": "Hexagon (@ZonitoVFX) 2",
+        "id": "rbxassetid://245630713"
+      },
+      {
+        "name": "Hollow Circle (@ZonitoVFX)",
+        "id": "rbxassetid://18921716806"
+      },
+      {
+        "name": "hollow fire spec (@ZonitoVFX)",
+        "id": "rbxassetid://109629820544471",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Hollow Glowing Debris (@ZonitoVFX)",
+        "id": "rbxassetid://112027152763624",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Hollow Paper (@ZonitoVFX)",
+        "id": "rbxassetid://75461022422041",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Hollow Paper Glow (@ZonitoVFX)",
+        "id": "rbxassetid://70423572606491",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Hollow Rotating Star (@ZonitoVFX)",
+        "id": "rbxassetid://90321605363871",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Hollow Spec (@ZonitoVFX)",
+        "id": "rbxassetid://87843160647604",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Hollow Spec 2 (@ZonitoVFX)",
+        "id": "rbxassetid://114350247923895",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Hollow Spec 3 (@ZonitoVFX)",
+        "id": "rbxassetid://12363694064"
+      },
+      {
+        "name": "Hollow Square (@ZonitoVFX)",
+        "id": "rbxassetid://9533204713"
+      },
+      {
+        "name": "Hollow Triangle Spinning (@ZonitoVFX)",
+        "id": "rbxassetid://90493807138446",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "horizontal glare (@ZonitoVFX)",
+        "id": "rbxassetid://77636402050875"
+      },
+      {
+        "name": "Inverted Debris (@ZonitoVFX)",
+        "id": "rbxassetid://83601437112839",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Inverted Debris Glow (@ZonitoVFX)",
+        "id": "rbxassetid://93122476096553",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Inverted Puzzle (@ZonitoVFX)",
+        "id": "rbxassetid://97583739847917",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Inverted Triangle (@ZonitoVFX)",
+        "id": "rbxassetid://122768774286009",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Inverted Triangle Glow (@ZonitoVFX)",
+        "id": "rbxassetid://103765873479673",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Inward Dust (@ZonitoVFX)",
+        "id": "rbxassetid://16511173887",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "jagged shard spec (@ZonitoVFX)",
+        "id": "rbxassetid://111191563800567"
+      },
+      {
+        "name": "KiteSymbol (@ZonitoVFX)",
+        "id": "rbxassetid://14221272033"
+      },
+      {
+        "name": "LE Multiple Spec 1 (@ZonitoVFX)",
+        "id": "rbxassetid://108463674494908"
+      },
+      {
+        "name": "LE Multiple Spec 10 (@ZonitoVFX)",
+        "id": "rbxassetid://11037547494"
+      },
+      {
+        "name": "LE Multiple Spec 2 (@ZonitoVFX)",
+        "id": "rbxassetid://1084976679"
+      },
+      {
+        "name": "LE Multiple Spec 3 (@ZonitoVFX)",
+        "id": "rbxassetid://98684562331075"
+      },
+      {
+        "name": "LE Multiple Spec 4 (@ZonitoVFX)",
+        "id": "rbxassetid://12713359009"
+      },
+      {
+        "name": "LE Multiple Spec 5 (@ZonitoVFX)",
+        "id": "rbxassetid://9533204395"
+      },
+      {
+        "name": "LE Multiple Spec 6 (@ZonitoVFX)",
+        "id": "rbxassetid://17511074515"
+      },
+      {
+        "name": "LE Multiple Spec 7 (@ZonitoVFX)",
+        "id": "rbxassetid://76424859299967"
+      },
+      {
+        "name": "LE Multiple Spec 8 (@ZonitoVFX)",
+        "id": "rbxassetid://16924983832"
+      },
+      {
+        "name": "LE Multiple Spec 9 (@ZonitoVFX)",
+        "id": "rbxassetid://14919963322"
+      },
+      {
+        "name": "Leaf debris (@ZonitoVFX)",
+        "id": "rbxassetid://9632169630"
+      },
+      {
+        "name": "leaves (@ZonitoVFX)",
+        "id": "rbxassetid://74136219391102"
+      },
+      {
+        "name": "Lens Spec (@ZonitoVFX)",
+        "id": "rbxassetid://131534424563899",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Less Blurred Diamond (@not_s3v)",
+        "id": "rbxassetid://106697767954486"
+      },
+      {
+        "name": "Less Chromatic Line (@ZonitoVFX)",
+        "id": "rbxassetid://106048361727685"
+      },
+      {
+        "name": "line burst spec (@ZonitoVFX)",
+        "id": "rbxassetid://111855633987822"
+      },
+      {
+        "name": "Line Spec 1 (@ZonitoVFX)",
+        "id": "rbxassetid://11037502535"
+      },
+      {
+        "name": "Line Spec 10 (@ZonitoVFX)",
+        "id": "rbxassetid://11037497910"
+      },
+      {
+        "name": "Line Spec 11 (@ZonitoVFX)",
+        "id": "rbxassetid://8944388233"
+      },
+      {
+        "name": "Line Spec 12 (@ZonitoVFX)",
+        "id": "rbxassetid://1053548563"
+      },
+      {
+        "name": "Line Spec 13 (@ZonitoVFX)",
+        "id": "rbxassetid://11724375558"
+      },
+      {
+        "name": "Line Spec 14 (@ZonitoVFX)",
+        "id": "rbxassetid://11037494392"
+      },
+      {
+        "name": "Line Spec 15 (@ZonitoVFX)",
+        "id": "rbxassetid://84484878548223"
+      },
+      {
+        "name": "Line Spec 16 (@ZonitoVFX)",
+        "id": "rbxassetid://8944381800"
+      },
+      {
+        "name": "Line Spec 17 (@ZonitoVFX)",
+        "id": "rbxassetid://11037499644"
+      },
+      {
+        "name": "Line Spec 18 (@ZonitoVFX)",
+        "id": "rbxassetid://11037493954"
+      },
+      {
+        "name": "Line Spec 19 (@ZonitoVFX)",
+        "id": "rbxassetid://11037501818"
+      },
+      {
+        "name": "Line Spec 2 (@ZonitoVFX)",
+        "id": "rbxassetid://11724377368"
+      },
+      {
+        "name": "Line Spec 20 (@ZonitoVFX)",
+        "id": "rbxassetid://8944395873"
+      },
+      {
+        "name": "Line Spec 21 (@ZonitoVFX)",
+        "id": "rbxassetid://8944393458"
+      },
+      {
+        "name": "Line Spec 22 (@ZonitoVFX)",
+        "id": "rbxassetid://11724381115"
+      },
+      {
+        "name": "Line Spec 23 (@ZonitoVFX)",
+        "id": "rbxassetid://11037495838"
+      },
+      {
+        "name": "Line Spec 24 (@ZonitoVFX)",
+        "id": "rbxassetid://11037494872"
+      },
+      {
+        "name": "Line Spec 25 (@ZonitoVFX)",
+        "id": "rbxassetid://11037496454"
+      },
+      {
+        "name": "Line Spec 26 (@ZonitoVFX)",
+        "id": "rbxassetid://11037495564"
+      },
+      {
+        "name": "Line Spec 27 (@ZonitoVFX)",
+        "id": "rbxassetid://11724383572"
+      },
+      {
+        "name": "Line Spec 28 (@ZonitoVFX)",
+        "id": "rbxassetid://11724373770"
+      },
+      {
+        "name": "Line Spec 29 (@ZonitoVFX)",
+        "id": "rbxassetid://8944398993"
+      },
+      {
+        "name": "Line Spec 3 (@ZonitoVFX)",
+        "id": "rbxassetid://11037279462"
+      },
+      {
+        "name": "Line Spec 30 (@ZonitoVFX)",
+        "id": "rbxassetid://11037500420"
+      },
+      {
+        "name": "Line Spec 31 (@ZonitoVFX)",
+        "id": "rbxassetid://11862493383"
+      },
+      {
+        "name": "Line Spec 4 (@ZonitoVFX)",
+        "id": "rbxassetid://8944384590"
+      },
+      {
+        "name": "Line Spec 5 (@ZonitoVFX)",
+        "id": "rbxassetid://8944190351"
+      },
+      {
+        "name": "Line Spec 6 (@ZonitoVFX)",
+        "id": "rbxassetid://1084961641"
+      },
+      {
+        "name": "Line Spec 7 (@ZonitoVFX)",
+        "id": "rbxassetid://8944192989"
+      },
+      {
+        "name": "Line Spec 8 (@ZonitoVFX)",
+        "id": "rbxassetid://11037495298"
+      },
+      {
+        "name": "Line Spec 9 (@ZonitoVFX)",
+        "id": "rbxassetid://11037498650"
+      },
+      {
+        "name": "Medium Dot 1 (@ZonitoVFX)",
+        "id": "rbxassetid://11037545255"
+      },
+      {
+        "name": "Medium Dot 2 (@ZonitoVFX)",
+        "id": "rbxassetid://8944132974"
+      },
+      {
+        "name": "Medium Dot 3 (@ZonitoVFX)",
+        "id": "rbxassetid://11037543126"
+      },
+      {
+        "name": "Medium Dot 4 (@ZonitoVFX)",
+        "id": "rbxassetid://11724119559"
+      },
+      {
+        "name": "Medium Dot 6 (@ZonitoVFX)",
+        "id": "rbxassetid://11037541614"
+      },
+      {
+        "name": "Medium Dot Noisy (@ZonitoVFX)",
+        "id": "rbxassetid://11037546319"
+      },
+      {
+        "name": "MediumSizedHeart (@ZonitoVFX)",
+        "id": "rbxassetid://9563941378"
+      },
+      {
+        "name": "More debris (@ZonitoVFX)",
+        "id": "rbxassetid://14050848235"
+      },
+      {
+        "name": "Motion Blur Offcentered (@ZonitoVFX)",
+        "id": "rbxassetid://1084996976"
+      },
+      {
+        "name": "Moving Forward Line (@ZonitoVFX)",
+        "id": "rbxassetid://15418442509",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Moving vertical bezier (@ZonitoVFX)",
+        "id": "rbxassetid://80082008677085",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Multiple Specs 1 (@ZonitoVFX)",
+        "id": "rbxassetid://91455177206655"
+      },
+      {
+        "name": "Multiple Specs 10 (@ZonitoVFX)",
+        "id": "rbxassetid://18539291909"
+      },
+      {
+        "name": "Multiple Specs 11 (@ZonitoVFX)",
+        "id": "rbxassetid://108671638834303"
+      },
+      {
+        "name": "Multiple Specs 12 (@ZonitoVFX)",
+        "id": "rbxassetid://111373806976574"
+      },
+      {
+        "name": "Multiple Specs 13 (@ZonitoVFX)",
+        "id": "rbxassetid://136058563164321"
+      },
+      {
+        "name": "Multiple Specs 14 (@ZonitoVFX)",
+        "id": "rbxassetid://18450596124"
+      },
+      {
+        "name": "Multiple Specs 15 (@ZonitoVFX)",
+        "id": "rbxassetid://14054642335"
+      },
+      {
+        "name": "Multiple Specs 16 (@ZonitoVFX)",
+        "id": "rbxassetid://1851669703"
+      },
+      {
+        "name": "Multiple Specs 17 (@ZonitoVFX)",
+        "id": "rbxassetid://1349050856"
+      },
+      {
+        "name": "Multiple Specs 18 (@ZonitoVFX)",
+        "id": "rbxassetid://14844074205"
+      },
+      {
+        "name": "Multiple Specs 19 (@ZonitoVFX)",
+        "id": "rbxassetid://113398526623218"
+      },
+      {
+        "name": "Multiple Specs 2 (@ZonitoVFX)",
+        "id": "rbxassetid://127583435334430"
+      },
+      {
+        "name": "Multiple Specs 20 (@ZonitoVFX)",
+        "id": "rbxassetid://15824423571"
+      },
+      {
+        "name": "Multiple Specs 21 (@ZonitoVFX)",
+        "id": "rbxassetid://96766107101865"
+      },
+      {
+        "name": "Multiple Specs 22 (@ZonitoVFX)",
+        "id": "rbxassetid://90699600186298"
+      },
+      {
+        "name": "Multiple Specs 23 (@ZonitoVFX)",
+        "id": "rbxassetid://87160246794036"
+      },
+      {
+        "name": "Multiple Specs 24 (@ZonitoVFX)",
+        "id": "rbxassetid://917181007"
+      },
+      {
+        "name": "Multiple Specs 25 (@ZonitoVFX)",
+        "id": "rbxassetid://18453368738"
+      },
+      {
+        "name": "Multiple Specs 26 (@ZonitoVFX)",
+        "id": "rbxassetid://12386363554"
+      },
+      {
+        "name": "Multiple Specs 27 (@ZonitoVFX)",
+        "id": "rbxassetid://78390022776249"
+      },
+      {
+        "name": "Multiple Specs 28 (@ZonitoVFX)",
+        "id": "rbxassetid://12572542650"
+      },
+      {
+        "name": "Multiple Specs 29 (@ZonitoVFX)",
+        "id": "rbxassetid://18452666305"
+      },
+      {
+        "name": "Multiple Specs 3 (@ZonitoVFX)",
+        "id": "rbxassetid://7998769262"
+      },
+      {
+        "name": "Multiple Specs 30 (@ZonitoVFX)",
+        "id": "rbxassetid://12598279413"
+      },
+      {
+        "name": "Multiple Specs 31 (@ZonitoVFX)",
+        "id": "rbxassetid://14198056286"
+      },
+      {
+        "name": "Multiple Specs 32 (@ZonitoVFX)",
+        "id": "rbxassetid://14138354994"
+      },
+      {
+        "name": "Multiple Specs 33 (@ZonitoVFX)",
+        "id": "rbxassetid://12482525722"
+      },
+      {
+        "name": "Multiple Specs 34 (@ZonitoVFX)",
+        "id": "rbxassetid://12402878994"
+      },
+      {
+        "name": "Multiple Specs 35 (@ZonitoVFX)",
+        "id": "rbxassetid://119784156810130"
+      },
+      {
+        "name": "Multiple Specs 36 (@ZonitoVFX)",
+        "id": "rbxassetid://89763422289713"
+      },
+      {
+        "name": "Multiple Specs 37 (@ZonitoVFX)",
+        "id": "rbxassetid://134123186252190"
+      },
+      {
+        "name": "Multiple Specs 38 (@ZonitoVFX)",
+        "id": "rbxassetid://136036627143435"
+      },
+      {
+        "name": "Multiple Specs 39 (@ZonitoVFX)",
+        "id": "rbxassetid://106835138892794"
+      },
+      {
+        "name": "Multiple Specs 4 (@ZonitoVFX)",
+        "id": "rbxassetid://14608917498"
+      },
+      {
+        "name": "Multiple Specs 40 (@ZonitoVFX)",
+        "id": "rbxassetid://78216658443553"
+      },
+      {
+        "name": "Multiple Specs 41 (@ZonitoVFX)",
+        "id": "rbxassetid://71844944483584"
+      },
+      {
+        "name": "Multiple Specs 42 (@ZonitoVFX)",
+        "id": "rbxassetid://138483942412135"
+      },
+      {
+        "name": "Multiple Specs 5 (@ZonitoVFX)",
+        "id": "rbxassetid://15142050539"
+      },
+      {
+        "name": "Multiple Specs 6 (@ZonitoVFX)",
+        "id": "rbxassetid://17404846378"
+      },
+      {
+        "name": "Multiple Specs 7 (@ZonitoVFX)",
+        "id": "rbxassetid://15887200134"
+      },
+      {
+        "name": "Multiple Specs 8 (@ZonitoVFX)",
+        "id": "rbxassetid://122662949386396"
+      },
+      {
+        "name": "Multiple Specs 9 (@ZonitoVFX)",
+        "id": "rbxassetid://139973134096587"
+      },
+      {
+        "name": "Nature Debris Leaves (@ZonitoVFX)",
+        "id": "rbxassetid://394323831"
+      },
+      {
+        "name": "Nature Spec 1 (@ZonitoVFX)",
+        "id": "rbxassetid://6475162564"
+      },
+      {
+        "name": "Nature Spec 2 (@ZonitoVFX)",
+        "id": "rbxassetid://243160943"
+      },
+      {
+        "name": "Nature Spec 3 (@ZonitoVFX)",
+        "id": "rbxassetid://915916073"
+      },
+      {
+        "name": "Nature Spec 4 (@ZonitoVFX)",
+        "id": "rbxassetid://6602413638"
+      },
+      {
+        "name": "Nature Spec 5 (@ZonitoVFX)",
+        "id": "rbxassetid://17671384084"
+      },
+      {
+        "name": "Nature Spec 6 (@ZonitoVFX)",
+        "id": "rbxassetid://7511321694"
+      },
+      {
+        "name": "New183 (@ZonitoVFX)",
+        "id": "rbxassetid://108308650548778"
+      },
+      {
+        "name": "New218 (@ZonitoVFX)",
+        "id": "rbxassetid://7886908733"
+      },
+      {
+        "name": "Noised Spec (@ZonitoVFX)",
+        "id": "rbxassetid://110239611390706",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Noisy Diagonal Line (@ZonitoVFX)",
+        "id": "rbxassetid://17635379154",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Noisy Grain Spec (@ZonitoVFX)",
+        "id": "rbxassetid://16511446679",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Noisy Line Spec 2 (@ZonitoVFX)",
+        "id": "rbxassetid://15059553660",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Noisy Spec (@ZonitoVFX)",
+        "id": "rbxassetid://11037544815"
+      },
+      {
+        "name": "Octagon (@ZonitoVFX)",
+        "id": "rbxassetid://15264880432"
+      },
+      {
+        "name": "Off centered blurred dot (@not_s3v)",
+        "id": "rbxassetid://124005197513236"
+      },
+      {
+        "name": "Off centered dot (@not_s3v)",
+        "id": "rbxassetid://86053465625060"
+      },
+      {
+        "name": "Off centered glowing dot (@not_s3v)",
+        "id": "rbxassetid://87442265401764"
+      },
+      {
+        "name": "Offcentered Glowing Line (@ZonitoVFX)",
+        "id": "rbxassetid://6865222957"
+      },
+      {
+        "name": "Offcentered Line 1 (@ZonitoVFX)",
+        "id": "rbxassetid://17635105742"
+      },
+      {
+        "name": "Offcentered Line 2 (@ZonitoVFX)",
+        "id": "rbxassetid://17635102637"
+      },
+      {
+        "name": "Offcentered Line 3 (@ZonitoVFX)",
+        "id": "rbxassetid://17635104177"
+      },
+      {
+        "name": "Offcentered Line 4 (@ZonitoVFX)",
+        "id": "rbxassetid://17635115017"
+      },
+      {
+        "name": "Offcentered Line 5 (@ZonitoVFX)",
+        "id": "rbxassetid://17635112304"
+      },
+      {
+        "name": "Offcentered Line 6 (@ZonitoVFX)",
+        "id": "rbxassetid://17635108768"
+      },
+      {
+        "name": "OffCentered Spec 1 (@ZonitoVFX)",
+        "id": "rbxassetid://15419184068"
+      },
+      {
+        "name": "OffCentered Spec 10 (@ZonitoVFX)",
+        "id": "rbxassetid://13712002093"
+      },
+      {
+        "name": "OffCentered Spec 11 (@ZonitoVFX)",
+        "id": "rbxassetid://15419189769"
+      },
+      {
+        "name": "OffCentered Spec 12 (@ZonitoVFX)",
+        "id": "rbxassetid://131883327089412"
+      },
+      {
+        "name": "OffCentered Spec 13 (@ZonitoVFX)",
+        "id": "rbxassetid://14007518610"
+      },
+      {
+        "name": "OffCentered Spec 14 (@ZonitoVFX)",
+        "id": "rbxassetid://17634897891"
+      },
+      {
+        "name": "OffCentered Spec 15 (@ZonitoVFX)",
+        "id": "rbxassetid://15419163675"
+      },
+      {
+        "name": "OffCentered Spec 16 (@ZonitoVFX)",
+        "id": "rbxassetid://16617576736"
+      },
+      {
+        "name": "OffCentered Spec 17 (@ZonitoVFX)",
+        "id": "rbxassetid://13887114225"
+      },
+      {
+        "name": "OffCentered Spec 18 (@ZonitoVFX)",
+        "id": "rbxassetid://15419189376"
+      },
+      {
+        "name": "OffCentered Spec 19 (@ZonitoVFX)",
+        "id": "rbxassetid://12556256482"
+      },
+      {
+        "name": "OffCentered Spec 2 (@ZonitoVFX)",
+        "id": "rbxassetid://15419162584"
+      },
+      {
+        "name": "OffCentered Spec 20 (@ZonitoVFX)",
+        "id": "rbxassetid://14128174788"
+      },
+      {
+        "name": "OffCentered Spec 21 (@ZonitoVFX)",
+        "id": "rbxassetid://15419185068"
+      },
+      {
+        "name": "OffCentered Spec 22 (@ZonitoVFX)",
+        "id": "rbxassetid://17420203602"
+      },
+      {
+        "name": "OffCentered Spec 23 (@ZonitoVFX)",
+        "id": "rbxassetid://8698793845"
+      },
+      {
+        "name": "OffCentered Spec 24 (@ZonitoVFX)",
+        "id": "rbxassetid://8698794520"
+      },
+      {
+        "name": "OffCentered Spec 25 (@ZonitoVFX)",
+        "id": "rbxassetid://15419160032"
+      },
+      {
+        "name": "OffCentered Spec 26 (@ZonitoVFX)",
+        "id": "rbxassetid://15419190159"
+      },
+      {
+        "name": "OffCentered Spec 27 (@ZonitoVFX)",
+        "id": "rbxassetid://92540430879964"
+      },
+      {
+        "name": "OffCentered Spec 28 (@ZonitoVFX)",
+        "id": "rbxassetid://15419187058"
+      },
+      {
+        "name": "OffCentered Spec 29 (@ZonitoVFX)",
+        "id": "rbxassetid://16411214655"
+      },
+      {
+        "name": "OffCentered Spec 3 (@ZonitoVFX)",
+        "id": "rbxassetid://17459563854"
+      },
+      {
+        "name": "OffCentered Spec 30 (@ZonitoVFX)",
+        "id": "rbxassetid://18450653938"
+      },
+      {
+        "name": "OffCentered Spec 31 (@ZonitoVFX)",
+        "id": "rbxassetid://9918912100"
+      },
+      {
+        "name": "OffCentered Spec 32 (@ZonitoVFX)",
+        "id": "rbxassetid://10205180639"
+      },
+      {
+        "name": "OffCentered Spec 33 (@ZonitoVFX)",
+        "id": "rbxassetid://10213978205"
+      },
+      {
+        "name": "OffCentered Spec 34 (@ZonitoVFX)",
+        "id": "rbxassetid://15419189018"
+      },
+      {
+        "name": "OffCentered Spec 35 (@ZonitoVFX)",
+        "id": "rbxassetid://13249421392"
+      },
+      {
+        "name": "OffCentered Spec 36 (@ZonitoVFX)",
+        "id": "rbxassetid://2545904564"
+      },
+      {
+        "name": "OffCentered Spec 37 (@ZonitoVFX)",
+        "id": "rbxassetid://15394194008"
+      },
+      {
+        "name": "OffCentered Spec 38 (@ZonitoVFX)",
+        "id": "rbxassetid://16034414651"
+      },
+      {
+        "name": "OffCentered Spec 39 (@ZonitoVFX)",
+        "id": "rbxassetid://8084996370"
+      },
+      {
+        "name": "OffCentered Spec 4 (@ZonitoVFX)",
+        "id": "rbxassetid://17334135713"
+      },
+      {
+        "name": "OffCentered Spec 40 (@ZonitoVFX)",
+        "id": "rbxassetid://15419188636"
+      },
+      {
+        "name": "OffCentered Spec 41 (@ZonitoVFX)",
+        "id": "rbxassetid://18252909156"
+      },
+      {
+        "name": "OffCentered Spec 42 (@ZonitoVFX)",
+        "id": "rbxassetid://9470888178"
+      },
+      {
+        "name": "OffCentered Spec 43 (@ZonitoVFX)",
+        "id": "rbxassetid://101316325094869"
+      },
+      {
+        "name": "OffCentered Spec 44 (@ZonitoVFX)",
+        "id": "rbxassetid://116288310246844"
+      },
+      {
+        "name": "OffCentered Spec 45 (@ZonitoVFX)",
+        "id": "rbxassetid://11755027734"
+      },
+      {
+        "name": "OffCentered Spec 46 (@ZonitoVFX)",
+        "id": "rbxassetid://16171528032"
+      },
+      {
+        "name": "OffCentered Spec 47 (@ZonitoVFX)",
+        "id": "rbxassetid://17420272060"
+      },
+      {
+        "name": "OffCentered Spec 48 (@ZonitoVFX)",
+        "id": "rbxassetid://15419164985"
+      },
+      {
+        "name": "OffCentered Spec 49 (@ZonitoVFX)",
+        "id": "rbxassetid://15343645899"
+      },
+      {
+        "name": "OffCentered Spec 5 (@ZonitoVFX)",
+        "id": "rbxassetid://1084969783"
+      },
+      {
+        "name": "OffCentered Spec 50 (@ZonitoVFX)",
+        "id": "rbxassetid://7443149303"
+      },
+      {
+        "name": "OffCentered Spec 51 (@ZonitoVFX)",
+        "id": "rbxassetid://15419184682"
+      },
+      {
+        "name": "OffCentered Spec 52 (@ZonitoVFX)",
+        "id": "rbxassetid://81313628452707"
+      },
+      {
+        "name": "OffCentered Spec 53 (@ZonitoVFX)",
+        "id": "rbxassetid://129066524518775"
+      },
+      {
+        "name": "OffCentered Spec 54 (@ZonitoVFX)",
+        "id": "rbxassetid://15441153502"
+      },
+      {
+        "name": "OffCentered Spec 55 (@ZonitoVFX)",
+        "id": "rbxassetid://15394198783"
+      },
+      {
+        "name": "OffCentered Spec 56 (@ZonitoVFX)",
+        "id": "rbxassetid://15419160878"
+      },
+      {
+        "name": "OffCentered Spec 57 (@ZonitoVFX)",
+        "id": "rbxassetid://15419161283"
+      },
+      {
+        "name": "OffCentered Spec 58 (@ZonitoVFX)",
+        "id": "rbxassetid://8090715771"
+      },
+      {
+        "name": "OffCentered Spec 59 (@ZonitoVFX)",
+        "id": "rbxassetid://12852915048"
+      },
+      {
+        "name": "OffCentered Spec 6 (@ZonitoVFX)",
+        "id": "rbxassetid://11448304274"
+      },
+      {
+        "name": "OffCentered Spec 60 (@ZonitoVFX)",
+        "id": "rbxassetid://8698794956"
+      },
+      {
+        "name": "OffCentered Spec 61 (@ZonitoVFX)",
+        "id": "rbxassetid://14162753420"
+      },
+      {
+        "name": "OffCentered Spec 62 (@ZonitoVFX)",
+        "id": "rbxassetid://15419166109"
+      },
+      {
+        "name": "OffCentered Spec 63 (@ZonitoVFX)",
+        "id": "rbxassetid://12681311322"
+      },
+      {
+        "name": "OffCentered Spec 64 (@ZonitoVFX)",
+        "id": "rbxassetid://125485406249210"
+      },
+      {
+        "name": "OffCentered Spec 65 (@ZonitoVFX)",
+        "id": "rbxassetid://125523015121474"
+      },
+      {
+        "name": "OffCentered Spec 66 (@ZonitoVFX)",
+        "id": "rbxassetid://15419161584"
+      },
+      {
+        "name": "OffCentered Spec 67 (@ZonitoVFX)",
+        "id": "rbxassetid://13161948501"
+      },
+      {
+        "name": "OffCentered Spec 68 (@ZonitoVFX)",
+        "id": "rbxassetid://15231485249"
+      },
+      {
+        "name": "OffCentered Spec 69 (@ZonitoVFX)",
+        "id": "rbxassetid://18836694007"
+      },
+      {
+        "name": "OffCentered Spec 7 (@ZonitoVFX)",
+        "id": "rbxassetid://13811857635"
+      },
+      {
+        "name": "OffCentered Spec 70 (@ZonitoVFX)",
+        "id": "rbxassetid://12386382494"
+      },
+      {
+        "name": "OffCentered Spec 71 (@ZonitoVFX)",
+        "id": "rbxassetid://8511527728"
+      },
+      {
+        "name": "OffCentered Spec 72 (@ZonitoVFX)",
+        "id": "rbxassetid://14734980747"
+      },
+      {
+        "name": "OffCentered Spec 73 (@ZonitoVFX)",
+        "id": "rbxassetid://17635056733"
+      },
+      {
+        "name": "OffCentered Spec 74 (@ZonitoVFX)",
+        "id": "rbxassetid://17635048474"
+      },
+      {
+        "name": "OffCentered Spec 75 (@ZonitoVFX)",
+        "id": "rbxassetid://15419166595"
+      },
+      {
+        "name": "OffCentered Spec 76 (@ZonitoVFX)",
+        "id": "rbxassetid://12222002958"
+      },
+      {
+        "name": "OffCentered Spec 77 (@ZonitoVFX)",
+        "id": "rbxassetid://7294479235"
+      },
+      {
+        "name": "OffCentered Spec 78 (@ZonitoVFX)",
+        "id": "rbxassetid://12492886420"
+      },
+      {
+        "name": "OffCentered Spec 79 (@ZonitoVFX)",
+        "id": "rbxassetid://15394196527"
+      },
+      {
+        "name": "OffCentered Spec 8 (@ZonitoVFX)",
+        "id": "rbxassetid://15419159687"
+      },
+      {
+        "name": "OffCentered Spec 80 (@ZonitoVFX)",
+        "id": "rbxassetid://15419190662"
+      },
+      {
+        "name": "OffCentered Spec 81 (@ZonitoVFX)",
+        "id": "rbxassetid://15419163160"
+      },
+      {
+        "name": "OffCentered Spec 82 (@ZonitoVFX)",
+        "id": "rbxassetid://17634782784"
+      },
+      {
+        "name": "OffCentered Spec 83 (@ZonitoVFX)",
+        "id": "rbxassetid://10953167939"
+      },
+      {
+        "name": "OffCentered Spec 84 (@ZonitoVFX)",
+        "id": "rbxassetid://13047163430"
+      },
+      {
+        "name": "OffCentered Spec 85 (@ZonitoVFX)",
+        "id": "rbxassetid://15658580283"
+      },
+      {
+        "name": "OffCentered Spec 86 (@ZonitoVFX)",
+        "id": "rbxassetid://18454278255"
+      },
+      {
+        "name": "OffCentered Spec 9 (@ZonitoVFX)",
+        "id": "rbxassetid://12942158384"
+      },
+      {
+        "name": "Outlined Inverted Shard (@ZonitoVFX)",
+        "id": "rbxassetid://73487071503977",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Paint Spec (@ZonitoVFX)",
+        "id": "rbxassetid://16511331302",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Paper Sheet (@ZonitoVFX)",
+        "id": "rbxassetid://13008210057",
+        "flipbookLayout": "2x2"
+      },
+      {
+        "name": "Papers (@ZonitoVFX)",
+        "id": "rbxassetid://9632169485"
+      },
+      {
+        "name": "Pink Off Centered Shard (@ZonitoVFX)",
+        "id": "rbxassetid://15940170338"
+      },
+      {
+        "name": "Pixel Bezier (@ZonitoVFX)",
+        "id": "rbxassetid://90352859469868",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Pixel Bezier 2 (@ZonitoVFX)",
+        "id": "rbxassetid://128557595202022",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Pixel Bezier 3 (@ZonitoVFX)",
+        "id": "rbxassetid://82353795638616",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Pixel Curve (@ZonitoVFX)",
+        "id": "rbxassetid://119228683783474",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "pixel heart (@ZonitoVFX)",
+        "id": "rbxassetid://103412391467302"
+      },
+      {
+        "name": "Pixelated 3D Cube (@ZonitoVFX)",
+        "id": "rbxassetid://14859512025"
+      },
+      {
+        "name": "pixelated droplet (@ZonitoVFX)",
+        "id": "rbxassetid://128131893796847",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "pixelated fog 1 (@ZonitoVFX)",
+        "id": "rbxassetid://113367730658191",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "pixelated fog 2 (@ZonitoVFX)",
+        "id": "rbxassetid://80300118112088",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "pixelated heart (@ZonitoVFX)",
+        "id": "rbxassetid://75648416347711"
+      },
+      {
+        "name": "pixelated heart outline (@ZonitoVFX)",
+        "id": "rbxassetid://119973896310193"
+      },
+      {
+        "name": "pixelated light spec (@ZonitoVFX)",
+        "id": "rbxassetid://130655701399413"
+      },
+      {
+        "name": "pixelated lightning (@ZonitoVFX)",
+        "id": "rbxassetid://136969593390064",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Pixelated moving vertical bezier (@ZonitoVFX)",
+        "id": "rbxassetid://78967678518374",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "pixelated music note (@ZonitoVFX)",
+        "id": "rbxassetid://102353616493336"
+      },
+      {
+        "name": "pixelated spinning leaf (@ZonitoVFX)",
+        "id": "rbxassetid://94151281482069"
+      },
+      {
+        "name": "plusymbol (@ZonitoVFX)",
+        "id": "rbxassetid://1084966670"
+      },
+      {
+        "name": "Puzzle (@ZonitoVFX)",
+        "id": "rbxassetid://124256602929467",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "puzzle piece fried spinning (@ZonitoVFX)",
+        "id": "rbxassetid://96061454061487",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "puzzle piece spinning 4x4 (@ZonitoVFX)",
+        "id": "rbxassetid://102298178521626",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Puzzlepiece (@ZonitoVFX)",
+        "id": "rbxassetid://8898417863"
+      },
+      {
+        "name": "QuestionMark (@ZonitoVFX)",
+        "id": "rbxassetid://12905962634"
+      },
+      {
+        "name": "Random Rocks (@ZonitoVFX)",
+        "id": "rbxassetid://14305019062",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "realistic eyes 8x8 (@ZonitoVFX)",
+        "id": "rbxassetid://81985697693104",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Realistic Rocks (@ZonitoVFX)",
+        "id": "rbxassetid://13378753362",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Red Petal (@ZonitoVFX)",
+        "id": "rbxassetid://18765222068",
+        "flipbookLayout": "2x2"
+      },
+      {
+        "name": "Regular Blur (@ZonitoVFX)",
+        "id": "rbxassetid://12189101933"
+      },
+      {
+        "name": "Roblox Rock (@ZonitoVFX)",
+        "id": "rbxassetid://136581833933602",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Rock 1 (@ZonitoVFX)",
+        "id": "rbxassetid://14052938411"
+      },
+      {
+        "name": "Rock 2 (@ZonitoVFX)",
+        "id": "rbxassetid://3222616800"
+      },
+      {
+        "name": "Rock 3 (@ZonitoVFX)",
+        "id": "rbxassetid://626588936"
+      },
+      {
+        "name": "Rock 4 (@ZonitoVFX)",
+        "id": "rbxassetid://12856058366"
+      },
+      {
+        "name": "Rock 5 (@ZonitoVFX)",
+        "id": "rbxassetid://7250560778"
+      },
+      {
+        "name": "Rock 6 (@ZonitoVFX)",
+        "id": "rbxassetid://1383867638"
+      },
+      {
+        "name": "Rock 7 (@ZonitoVFX)",
+        "id": "rbxassetid://118243636520967"
+      },
+      {
+        "name": "Rock 8 (@ZonitoVFX)",
+        "id": "rbxassetid://12781730390"
+      },
+      {
+        "name": "Rock 9 (@ZonitoVFX)",
+        "id": "rbxassetid://281633012"
+      },
+      {
+        "name": "rock rubble (@ZonitoVFX)",
+        "id": "rbxassetid://123362035009002"
+      },
+      {
+        "name": "Rock1 (@ZonitoVFX)",
+        "id": "rbxassetid://86836351190415"
+      },
+      {
+        "name": "Rock2 (@ZonitoVFX)",
+        "id": "rbxassetid://80630556091638"
+      },
+      {
+        "name": "Rock3 (@ZonitoVFX)",
+        "id": "rbxassetid://129208717139526"
+      },
+      {
+        "name": "Rock4 (@ZonitoVFX)",
+        "id": "rbxassetid://126637935635367",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Rock5 (@ZonitoVFX)",
+        "id": "rbxassetid://75669596262274",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Rock6 (@ZonitoVFX)",
+        "id": "rbxassetid://85403020583447",
+        "flipbookLayout": "2x2"
+      },
+      {
+        "name": "Rock7 (@ZonitoVFX)",
+        "id": "rbxassetid://79644177937304",
+        "flipbookLayout": "2x2"
+      },
+      {
+        "name": "Rocks 2x2 (@ZonitoVFX)",
+        "id": "rbxassetid://15441282898",
+        "flipbookLayout": "2x2"
+      },
+      {
+        "name": "rough crystals (@ZonitoVFX)",
+        "id": "rbxassetid://132890288215929"
+      },
+      {
+        "name": "saturated realistic eyes 8x8 (@ZonitoVFX)",
+        "id": "rbxassetid://88238181716535",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Scratchy Spec Overlay (@ZonitoVFX)",
+        "id": "rbxassetid://117899608714187",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Semitransparent Triangle (@ZonitoVFX)",
+        "id": "rbxassetid://72786720919805",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Shaded Spec AOE (@ZonitoVFX)",
+        "id": "rbxassetid://98005295280384",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Shards 2x2 2 (@ZonitoVFX)",
+        "id": "rbxassetid://17842430380",
+        "flipbookLayout": "2x2"
+      },
+      {
+        "name": "Shrinking Rectangle Spec (@ZonitoVFX)",
+        "id": "rbxassetid://14162656592",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Sideways Spec 1 (@ZonitoVFX)",
+        "id": "rbxassetid://11200374925"
+      },
+      {
+        "name": "Sideways Spec 10 (@ZonitoVFX)",
+        "id": "rbxassetid://7216847958"
+      },
+      {
+        "name": "Sideways Spec 100 (@ZonitoVFX)",
+        "id": "rbxassetid://13417032203"
+      },
+      {
+        "name": "Sideways Spec 102 (@ZonitoVFX)",
+        "id": "rbxassetid://80742887810818"
+      },
+      {
+        "name": "Sideways Spec 103 (@ZonitoVFX)",
+        "id": "rbxassetid://9841300824"
+      },
+      {
+        "name": "Sideways Spec 11 (@ZonitoVFX)",
+        "id": "rbxassetid://7994629137"
+      },
+      {
+        "name": "Sideways Spec 12 (@ZonitoVFX)",
+        "id": "rbxassetid://1269254614"
+      },
+      {
+        "name": "Sideways Spec 13 (@ZonitoVFX)",
+        "id": "rbxassetid://15268224750"
+      },
+      {
+        "name": "Sideways Spec 14 (@ZonitoVFX)",
+        "id": "rbxassetid://1441759122"
+      },
+      {
+        "name": "Sideways Spec 15 (@ZonitoVFX)",
+        "id": "rbxassetid://6763809313"
+      },
+      {
+        "name": "Sideways Spec 16 (@ZonitoVFX)",
+        "id": "rbxassetid://9179563562"
+      },
+      {
+        "name": "Sideways Spec 17 (@ZonitoVFX)",
+        "id": "rbxassetid://8599882518"
+      },
+      {
+        "name": "Sideways Spec 18 (@ZonitoVFX)",
+        "id": "rbxassetid://128948025446779"
+      },
+      {
+        "name": "Sideways Spec 19 (@ZonitoVFX)",
+        "id": "rbxassetid://15268226631"
+      },
+      {
+        "name": "Sideways Spec 2 (@ZonitoVFX)",
+        "id": "rbxassetid://13410128984"
+      },
+      {
+        "name": "Sideways Spec 20 (@ZonitoVFX)",
+        "id": "rbxassetid://243660364"
+      },
+      {
+        "name": "Sideways Spec 21 (@ZonitoVFX)",
+        "id": "rbxassetid://12363860472"
+      },
+      {
+        "name": "Sideways Spec 22 (@ZonitoVFX)",
+        "id": "rbxassetid://12363817624"
+      },
+      {
+        "name": "Sideways Spec 23 (@ZonitoVFX)",
+        "id": "rbxassetid://7246982406"
+      },
+      {
+        "name": "Sideways Spec 24 (@ZonitoVFX)",
+        "id": "rbxassetid://6660412891"
+      },
+      {
+        "name": "Sideways Spec 25 (@ZonitoVFX)",
+        "id": "rbxassetid://15268231020"
+      },
+      {
+        "name": "Sideways Spec 26 (@ZonitoVFX)",
+        "id": "rbxassetid://88676678046192"
+      },
+      {
+        "name": "Sideways Spec 27 (@ZonitoVFX)",
+        "id": "rbxassetid://15264805172"
+      },
+      {
+        "name": "Sideways Spec 28 (@ZonitoVFX)",
+        "id": "rbxassetid://1315202524"
+      },
+      {
+        "name": "Sideways Spec 29 (@ZonitoVFX)",
+        "id": "rbxassetid://12363818579"
+      },
+      {
+        "name": "Sideways Spec 3 (@ZonitoVFX)",
+        "id": "rbxassetid://10439119562"
+      },
+      {
+        "name": "Sideways Spec 30 (@ZonitoVFX)",
+        "id": "rbxassetid://16310640308"
+      },
+      {
+        "name": "Sideways Spec 31 (@ZonitoVFX)",
+        "id": "rbxassetid://7483357409"
+      },
+      {
+        "name": "Sideways Spec 32 (@ZonitoVFX)",
+        "id": "rbxassetid://7145698111"
+      },
+      {
+        "name": "Sideways Spec 33 (@ZonitoVFX)",
+        "id": "rbxassetid://15638729672"
+      },
+      {
+        "name": "Sideways Spec 34 (@ZonitoVFX)",
+        "id": "rbxassetid://16303600564"
+      },
+      {
+        "name": "Sideways Spec 35 (@ZonitoVFX)",
+        "id": "rbxassetid://7216979522"
+      },
+      {
+        "name": "Sideways Spec 36 (@ZonitoVFX)",
+        "id": "rbxassetid://15268228591"
+      },
+      {
+        "name": "Sideways Spec 37 (@ZonitoVFX)",
+        "id": "rbxassetid://16924383752"
+      },
+      {
+        "name": "Sideways Spec 38 (@ZonitoVFX)",
+        "id": "rbxassetid://9657526205"
+      },
+      {
+        "name": "Sideways Spec 39 (@ZonitoVFX)",
+        "id": "rbxassetid://133778217916173"
+      },
+      {
+        "name": "Sideways Spec 4 (@ZonitoVFX)",
+        "id": "rbxassetid://6897736795"
+      },
+      {
+        "name": "Sideways Spec 40 (@ZonitoVFX)",
+        "id": "rbxassetid://7216848219"
+      },
+      {
+        "name": "Sideways Spec 41 (@ZonitoVFX)",
+        "id": "rbxassetid://10614304526"
+      },
+      {
+        "name": "Sideways Spec 42 (@ZonitoVFX)",
+        "id": "rbxassetid://253188732"
+      },
+      {
+        "name": "Sideways Spec 43 (@ZonitoVFX)",
+        "id": "rbxassetid://13520102559"
+      },
+      {
+        "name": "Sideways Spec 44 (@ZonitoVFX)",
+        "id": "rbxassetid://8292854478"
+      },
+      {
+        "name": "Sideways Spec 45 (@ZonitoVFX)",
+        "id": "rbxassetid://12681270997"
+      },
+      {
+        "name": "Sideways Spec 46 (@ZonitoVFX)",
+        "id": "rbxassetid://6820821916"
+      },
+      {
+        "name": "Sideways Spec 47 (@ZonitoVFX)",
+        "id": "rbxassetid://11037516041"
+      },
+      {
+        "name": "Sideways Spec 48 (@ZonitoVFX)",
+        "id": "rbxassetid://11226108137"
+      },
+      {
+        "name": "Sideways Spec 49 (@ZonitoVFX)",
+        "id": "rbxassetid://7216848149"
+      },
+      {
+        "name": "Sideways Spec 5 (@ZonitoVFX)",
+        "id": "rbxassetid://18446116513"
+      },
+      {
+        "name": "Sideways Spec 50 (@ZonitoVFX)",
+        "id": "rbxassetid://6893847210"
+      },
+      {
+        "name": "Sideways Spec 51 (@ZonitoVFX)",
+        "id": "rbxassetid://12402857904"
+      },
+      {
+        "name": "Sideways Spec 52 (@ZonitoVFX)",
+        "id": "rbxassetid://76853057996294"
+      },
+      {
+        "name": "Sideways Spec 53 (@ZonitoVFX)",
+        "id": "rbxassetid://13828245530"
+      },
+      {
+        "name": "Sideways Spec 54 (@ZonitoVFX)",
+        "id": "rbxassetid://12945767865"
+      },
+      {
+        "name": "Sideways Spec 55 (@ZonitoVFX)",
+        "id": "rbxassetid://10233836498"
+      },
+      {
+        "name": "Sideways Spec 56 (@ZonitoVFX)",
+        "id": "rbxassetid://13712001736"
+      },
+      {
+        "name": "Sideways Spec 57 (@ZonitoVFX)",
+        "id": "rbxassetid://12363816694"
+      },
+      {
+        "name": "Sideways Spec 58 (@ZonitoVFX)",
+        "id": "rbxassetid://14198018713"
+      },
+      {
+        "name": "Sideways Spec 59 (@ZonitoVFX)",
+        "id": "rbxassetid://12363817291"
+      },
+      {
+        "name": "Sideways Spec 6 (@ZonitoVFX)",
+        "id": "rbxassetid://9432100638"
+      },
+      {
+        "name": "Sideways Spec 60 (@ZonitoVFX)",
+        "id": "rbxassetid://12363818754"
+      },
+      {
+        "name": "Sideways Spec 61 (@ZonitoVFX)",
+        "id": "rbxassetid://12363816474"
+      },
+      {
+        "name": "Sideways Spec 62 (@ZonitoVFX)",
+        "id": "rbxassetid://16276176220"
+      },
+      {
+        "name": "Sideways Spec 63 (@ZonitoVFX)",
+        "id": "rbxassetid://11192614305"
+      },
+      {
+        "name": "Sideways Spec 64 (@ZonitoVFX)",
+        "id": "rbxassetid://13919778556"
+      },
+      {
+        "name": "Sideways Spec 65 (@ZonitoVFX)",
+        "id": "rbxassetid://12363818232"
+      },
+      {
+        "name": "Sideways Spec 66 (@ZonitoVFX)",
+        "id": "rbxassetid://12363816837"
+      },
+      {
+        "name": "Sideways Spec 67 (@ZonitoVFX)",
+        "id": "rbxassetid://12505327959"
+      },
+      {
+        "name": "Sideways Spec 68 (@ZonitoVFX)",
+        "id": "rbxassetid://15264806770"
+      },
+      {
+        "name": "Sideways Spec 69 (@ZonitoVFX)",
+        "id": "rbxassetid://16171607099"
+      },
+      {
+        "name": "Sideways Spec 7 (@ZonitoVFX)",
+        "id": "rbxassetid://7216848401"
+      },
+      {
+        "name": "Sideways Spec 70 (@ZonitoVFX)",
+        "id": "rbxassetid://15431912045"
+      },
+      {
+        "name": "Sideways Spec 71 (@ZonitoVFX)",
+        "id": "rbxassetid://12363817068"
+      },
+      {
+        "name": "Sideways Spec 72 (@ZonitoVFX)",
+        "id": "rbxassetid://7845168136"
+      },
+      {
+        "name": "Sideways Spec 73 (@ZonitoVFX)",
+        "id": "rbxassetid://7814053668"
+      },
+      {
+        "name": "Sideways Spec 74 (@ZonitoVFX)",
+        "id": "rbxassetid://7216979191"
+      },
+      {
+        "name": "Sideways Spec 75 (@ZonitoVFX)",
+        "id": "rbxassetid://15268223354"
+      },
+      {
+        "name": "Sideways Spec 76 (@ZonitoVFX)",
+        "id": "rbxassetid://8030734851"
+      },
+      {
+        "name": "Sideways Spec 77 (@ZonitoVFX)",
+        "id": "rbxassetid://9841260273"
+      },
+      {
+        "name": "Sideways Spec 78 (@ZonitoVFX)",
+        "id": "rbxassetid://13828261486"
+      },
+      {
+        "name": "Sideways Spec 79 (@ZonitoVFX)",
+        "id": "rbxassetid://7443214314"
+      },
+      {
+        "name": "Sideways Spec 8 (@ZonitoVFX)",
+        "id": "rbxassetid://91944468536305"
+      },
+      {
+        "name": "Sideways Spec 81 (@ZonitoVFX)",
+        "id": "rbxassetid://7216848307"
+      },
+      {
+        "name": "Sideways Spec 82 (@ZonitoVFX)",
+        "id": "rbxassetid://7216979807"
+      },
+      {
+        "name": "Sideways Spec 83 (@ZonitoVFX)",
+        "id": "rbxassetid://15264803886"
+      },
+      {
+        "name": "Sideways Spec 84 (@ZonitoVFX)",
+        "id": "rbxassetid://7579361036"
+      },
+      {
+        "name": "Sideways Spec 85 (@ZonitoVFX)",
+        "id": "rbxassetid://101253048007742"
+      },
+      {
+        "name": "Sideways Spec 86 (@ZonitoVFX)",
+        "id": "rbxassetid://14198026924"
+      },
+      {
+        "name": "Sideways Spec 87 (@ZonitoVFX)",
+        "id": "rbxassetid://7216847852"
+      },
+      {
+        "name": "Sideways Spec 88 (@ZonitoVFX)",
+        "id": "rbxassetid://6444340454"
+      },
+      {
+        "name": "Sideways Spec 89 (@ZonitoVFX)",
+        "id": "rbxassetid://5889875399"
+      },
+      {
+        "name": "Sideways Spec 9 (@ZonitoVFX)",
+        "id": "rbxassetid://17227324693"
+      },
+      {
+        "name": "Sideways Spec 90 (@ZonitoVFX)",
+        "id": "rbxassetid://14438046728"
+      },
+      {
+        "name": "Sideways Spec 91 (@ZonitoVFX)",
+        "id": "rbxassetid://13548310351"
+      },
+      {
+        "name": "Sideways Spec 92 (@ZonitoVFX)",
+        "id": "rbxassetid://7216979305"
+      },
+      {
+        "name": "Sideways Spec 93 (@ZonitoVFX)",
+        "id": "rbxassetid://7216979420"
+      },
+      {
+        "name": "Sideways Spec 94 (@ZonitoVFX)",
+        "id": "rbxassetid://9449395070"
+      },
+      {
+        "name": "Sideways Spec 95 (@ZonitoVFX)",
+        "id": "rbxassetid://13580350953"
+      },
+      {
+        "name": "Sideways Spec 96 (@ZonitoVFX)",
+        "id": "rbxassetid://12363817944"
+      },
+      {
+        "name": "Sideways Spec 97 (@ZonitoVFX)",
+        "id": "rbxassetid://11392234336"
+      },
+      {
+        "name": "Sideways Spec 98 (@ZonitoVFX)",
+        "id": "rbxassetid://7216979617"
+      },
+      {
+        "name": "Sideways Spec 99 (@ZonitoVFX)",
+        "id": "rbxassetid://14197943648"
+      },
+      {
+        "name": "simple charging Bezier bezier (@ZonitoVFX)",
+        "id": "rbxassetid://99216054140802",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "simple glowing star (@ZonitoVFX)",
+        "id": "rbxassetid://99621248183954"
+      },
+      {
+        "name": "small butterflies (@ZonitoVFX)",
+        "id": "rbxassetid://116742059031804",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Small Dot 1 (@ZonitoVFX)",
+        "id": "rbxassetid://9533204568"
+      },
+      {
+        "name": "small ember specs (@ZonitoVFX)",
+        "id": "rbxassetid://88848729824097"
+      },
+      {
+        "name": "Small Rectangular Shard (@ZonitoVFX)",
+        "id": "rbxassetid://10976580763"
+      },
+      {
+        "name": "Small Shard (@ZonitoVFX)",
+        "id": "rbxassetid://10976611540"
+      },
+      {
+        "name": "SmallCube (@ZonitoVFX)",
+        "id": "rbxassetid://5021159599"
+      },
+      {
+        "name": "Smaller Motion Blur (@ZonitoVFX)",
+        "id": "rbxassetid://1084997326"
+      },
+      {
+        "name": "SmallSquare (@ZonitoVFX)",
+        "id": "rbxassetid://1403936511"
+      },
+      {
+        "name": "Smoke Spec (@ZonitoVFX)",
+        "id": "rbxassetid://104983057792475",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "snow specs (@ZonitoVFX)",
+        "id": "rbxassetid://115856758506079"
+      },
+      {
+        "name": "Snowfall (@ZonitoVFX)",
+        "id": "rbxassetid://16511071584",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Soft Fireflies (@ZonitoVFX)",
+        "id": "rbxassetid://88405378022930",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "soft particle spec (@ZonitoVFX)",
+        "id": "rbxassetid://133392882256291"
+      },
+      {
+        "name": "solid fire spec 4x4 (@ZonitoVFX)",
+        "id": "rbxassetid://91907842220782",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "solid glowing bezier (@ZonitoVFX)",
+        "id": "rbxassetid://106558025829927",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "solid glowing bezier 2 (@ZonitoVFX)",
+        "id": "rbxassetid://105737674884740",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "solid glowing bezier 3 (@ZonitoVFX)",
+        "id": "rbxassetid://138450003708095",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "solid pixelated fire spec (@ZonitoVFX)",
+        "id": "rbxassetid://78292875163268",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "solid pixelated music note (@ZonitoVFX)",
+        "id": "rbxassetid://133156264774079"
+      },
+      {
+        "name": "solid puzzle piece spinning (@ZonitoVFX)",
+        "id": "rbxassetid://107602547599093",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "solid spinning square (@ZonitoVFX)",
+        "id": "rbxassetid://95279527328598",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "solid spinning triangle (@ZonitoVFX)",
+        "id": "rbxassetid://124346743231720",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "solid star quant falling (@ZonitoVFX)",
+        "id": "rbxassetid://73108624995898",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "solid triangles (@ZonitoVFX)",
+        "id": "rbxassetid://140736045190787"
+      },
+      {
+        "name": "solid wind beziers (@ZonitoVFX)",
+        "id": "rbxassetid://76974401034497",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "space dust (@ZonitoVFX)",
+        "id": "rbxassetid://93743935237246"
+      },
+      {
+        "name": "sparking star quants (@ZonitoVFX)",
+        "id": "rbxassetid://78335864385577"
+      },
+      {
+        "name": "Spec Pack 1 (@ZonitoVFX)",
+        "id": "rbxassetid://107334707816751",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Spec Pack 10 (@ZonitoVFX)",
+        "id": "rbxassetid://73976953826762",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Spec Pack 11 (@ZonitoVFX)",
+        "id": "rbxassetid://70725346377317",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Spec Pack 12 (@ZonitoVFX)",
+        "id": "rbxassetid://123178008633708",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Spec Pack 13 (@ZonitoVFX)",
+        "id": "rbxassetid://102901055059925",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Spec Pack 14 (@ZonitoVFX)",
+        "id": "rbxassetid://84606219527794",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Spec Pack 15 (@ZonitoVFX)",
+        "id": "rbxassetid://117317605704374",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Spec Pack 16 (@ZonitoVFX)",
+        "id": "rbxassetid://111302556307507",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Spec Pack 17 (@ZonitoVFX)",
+        "id": "rbxassetid://131652606956346",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Spec Pack 18 (@ZonitoVFX)",
+        "id": "rbxassetid://93074330056004",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Spec Pack 19 (@ZonitoVFX)",
+        "id": "rbxassetid://126331465677181",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Spec Pack 2 (@ZonitoVFX)",
+        "id": "rbxassetid://103222240579945",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Spec Pack 20 (@ZonitoVFX)",
+        "id": "rbxassetid://75555540304655",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Spec Pack 21 (@ZonitoVFX)",
+        "id": "rbxassetid://134965687477550",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Spec Pack 22 (@ZonitoVFX)",
+        "id": "rbxassetid://77193350688376",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Spec Pack 23 (@ZonitoVFX)",
+        "id": "rbxassetid://128959495058372",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Spec Pack 24 (@ZonitoVFX)",
+        "id": "rbxassetid://115155381933123",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Spec Pack 25 (@ZonitoVFX)",
+        "id": "rbxassetid://87410523661773",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Spec Pack 26 (@ZonitoVFX)",
+        "id": "rbxassetid://117694813375865",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Spec Pack 27 (@ZonitoVFX)",
+        "id": "rbxassetid://123650427370302",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Spec Pack 3 (@ZonitoVFX)",
+        "id": "rbxassetid://96129925621119",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Spec Pack 4 (@ZonitoVFX)",
+        "id": "rbxassetid://92742678496703",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Spec Pack 5 (@ZonitoVFX)",
+        "id": "rbxassetid://123017193312603",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Spec Pack 6 (@ZonitoVFX)",
+        "id": "rbxassetid://116446241281473",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Spec Pack 7 (@ZonitoVFX)",
+        "id": "rbxassetid://90181418333377",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Spec Pack 8 (@ZonitoVFX)",
+        "id": "rbxassetid://110875595307663",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Spec Pack 9 (@ZonitoVFX)",
+        "id": "rbxassetid://91563730407382",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Spec Shapes (@ZonitoVFX)",
+        "id": "rbxassetid://82603403775997",
+        "flipbookLayout": "2x2"
+      },
+      {
+        "name": "Spec1 (@ZonitoVFX)",
+        "id": "rbxassetid://16878181512"
+      },
+      {
+        "name": "Spec10 (@ZonitoVFX)",
+        "id": "rbxassetid://16879591102",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Spec11 (@ZonitoVFX)",
+        "id": "rbxassetid://16879595559",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Spec12 (@ZonitoVFX)",
+        "id": "rbxassetid://16879603071",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Spec13 (@ZonitoVFX)",
+        "id": "rbxassetid://16879608903",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Spec14 (@ZonitoVFX)",
+        "id": "rbxassetid://16879640969",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Spec15 (@ZonitoVFX)",
+        "id": "rbxassetid://16879647527",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Spec16 (@ZonitoVFX)",
+        "id": "rbxassetid://16879659749",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Spec17 (@ZonitoVFX)",
+        "id": "rbxassetid://16879669505",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Spec18 (@ZonitoVFX)",
+        "id": "rbxassetid://16879672365",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Spec19 (@ZonitoVFX)",
+        "id": "rbxassetid://16879789169"
+      },
+      {
+        "name": "Spec2 (@ZonitoVFX)",
+        "id": "rbxassetid://16878183760"
+      },
+      {
+        "name": "Spec20 (@ZonitoVFX)",
+        "id": "rbxassetid://16879792868"
+      },
+      {
+        "name": "Spec21 (@ZonitoVFX)",
+        "id": "rbxassetid://16879795021"
+      },
+      {
+        "name": "Spec22 (@ZonitoVFX)",
+        "id": "rbxassetid://16879797476"
+      },
+      {
+        "name": "Spec23 (@ZonitoVFX)",
+        "id": "rbxassetid://16879800718"
+      },
+      {
+        "name": "Spec24 (@ZonitoVFX)",
+        "id": "rbxassetid://16879802703"
+      },
+      {
+        "name": "Spec25 (@ZonitoVFX)",
+        "id": "rbxassetid://16879804431"
+      },
+      {
+        "name": "Spec26 (@ZonitoVFX)",
+        "id": "rbxassetid://16879806460"
+      },
+      {
+        "name": "Spec27 (@ZonitoVFX)",
+        "id": "rbxassetid://16879808635"
+      },
+      {
+        "name": "Spec28 (@ZonitoVFX)",
+        "id": "rbxassetid://16879812848"
+      },
+      {
+        "name": "Spec29 (@ZonitoVFX)",
+        "id": "rbxassetid://16879817253"
+      },
+      {
+        "name": "Spec3 (@ZonitoVFX)",
+        "id": "rbxassetid://16878186706"
+      },
+      {
+        "name": "Spec30 (@ZonitoVFX)",
+        "id": "rbxassetid://16879819010"
+      },
+      {
+        "name": "Spec31 (@ZonitoVFX)",
+        "id": "rbxassetid://16879822194"
+      },
+      {
+        "name": "Spec32 (@ZonitoVFX)",
+        "id": "rbxassetid://16879824677"
+      },
+      {
+        "name": "Spec33 (@ZonitoVFX)",
+        "id": "rbxassetid://16879826553"
+      },
+      {
+        "name": "Spec34 (@ZonitoVFX)",
+        "id": "rbxassetid://16879828729"
+      },
+      {
+        "name": "Spec35 (@ZonitoVFX)",
+        "id": "rbxassetid://16879830338"
+      },
+      {
+        "name": "Spec36 (@ZonitoVFX)",
+        "id": "rbxassetid://16879832330"
+      },
+      {
+        "name": "Spec37 (@ZonitoVFX)",
+        "id": "rbxassetid://16879834064"
+      },
+      {
+        "name": "Spec38 (@ZonitoVFX)",
+        "id": "rbxassetid://16879836402"
+      },
+      {
+        "name": "Spec39 (@ZonitoVFX)",
+        "id": "rbxassetid://16879838922"
+      },
+      {
+        "name": "Spec4 (@ZonitoVFX)",
+        "id": "rbxassetid://16878191468",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Spec40 (@ZonitoVFX)",
+        "id": "rbxassetid://16879840263"
+      },
+      {
+        "name": "Spec41 (@ZonitoVFX)",
+        "id": "rbxassetid://16879843626"
+      },
+      {
+        "name": "Spec42 (@ZonitoVFX)",
+        "id": "rbxassetid://16879845558"
+      },
+      {
+        "name": "Spec43 (@ZonitoVFX)",
+        "id": "rbxassetid://16879847192"
+      },
+      {
+        "name": "Spec44 (@ZonitoVFX)",
+        "id": "rbxassetid://16879849146"
+      },
+      {
+        "name": "Spec45 (@ZonitoVFX)",
+        "id": "rbxassetid://16879861456"
+      },
+      {
+        "name": "Spec46 (@ZonitoVFX)",
+        "id": "rbxassetid://16879872994"
+      },
+      {
+        "name": "Spec47 (@ZonitoVFX)",
+        "id": "rbxassetid://16879928060"
+      },
+      {
+        "name": "Spec48 (@ZonitoVFX)",
+        "id": "rbxassetid://16997104240",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Spec49 (@ZonitoVFX)",
+        "id": "rbxassetid://17061906804"
+      },
+      {
+        "name": "Spec5 (@ZonitoVFX)",
+        "id": "rbxassetid://16879573368",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Spec50 (@ZonitoVFX)",
+        "id": "rbxassetid://17061911284"
+      },
+      {
+        "name": "Spec51 (@ZonitoVFX)",
+        "id": "rbxassetid://17061913962"
+      },
+      {
+        "name": "Spec6 (@ZonitoVFX)",
+        "id": "rbxassetid://16879575363",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Spec7 (@ZonitoVFX)",
+        "id": "rbxassetid://16879578139",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Spec8 (@ZonitoVFX)",
+        "id": "rbxassetid://16879583142",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Spec9 (@ZonitoVFX)",
+        "id": "rbxassetid://16879585719",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Specs52 (@_not_mystery_man_)",
+        "id": "rbxassetid://17226939594",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Specs53 (@_not_mystery_man_)",
+        "id": "rbxassetid://17226944366",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Spiked Spec (@ZonitoVFX)",
+        "id": "rbxassetid://12800351319",
+        "flipbookLayout": "2x2"
+      },
+      {
+        "name": "Spinning 3D Triangle Shard (@ZonitoVFX)",
+        "id": "rbxassetid://13463784319",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Spinning Constellation (@ZonitoVFX)",
+        "id": "rbxassetid://79053843420399",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Spinning Cube (@ZonitoVFX)",
+        "id": "rbxassetid://11817592243",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Spinning Leaf (@ZonitoVFX)",
+        "id": "rbxassetid://75233580499093",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Spinning Petal (@ZonitoVFX)",
+        "id": "rbxassetid://13802408466",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Spinning Shard 2 (@ZonitoVFX)",
+        "id": "rbxassetid://16924875355",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Spinning Snowflake (@ZonitoVFX)",
+        "id": "rbxassetid://107542685562610",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Spinning Spec (@ZonitoVFX)",
+        "id": "rbxassetid://98503660072632",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "spinning triangle 1 (@ZonitoVFX)",
+        "id": "rbxassetid://120173718912797",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "spinning triangle 2 (@ZonitoVFX)",
+        "id": "rbxassetid://98762333116575",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Spinning Triangle Shard Spec (@ZonitoVFX)",
+        "id": "rbxassetid://17096211053",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Spiraling Bezier LE (@ZonitoVFX)",
+        "id": "rbxassetid://12250162061",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Square Big (@ZonitoVFX)",
+        "id": "rbxassetid://8952292685"
+      },
+      {
+        "name": "Star (@ZonitoVFX)",
+        "id": "rbxassetid://8944378436"
+      },
+      {
+        "name": "Star AOE (@ZonitoVFX)",
+        "id": "rbxassetid://109008569338552",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "star grain gradient (@ZonitoVFX)",
+        "id": "rbxassetid://116908315568479"
+      },
+      {
+        "name": "star grains (@ZonitoVFX)",
+        "id": "rbxassetid://81213258016863"
+      },
+      {
+        "name": "star quant flipping (@ZonitoVFX)",
+        "id": "rbxassetid://100081129411640",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "star quants (@ZonitoVFX)",
+        "id": "rbxassetid://108571297315535"
+      },
+      {
+        "name": "Strange Shape Spec (@ZonitoVFX)",
+        "id": "rbxassetid://8071207852"
+      },
+      {
+        "name": "Strange Shape Spec 2 (@ZonitoVFX)",
+        "id": "rbxassetid://10545078665"
+      },
+      {
+        "name": "Stretched Fade (@ZonitoVFX)",
+        "id": "rbxassetid://9841273413"
+      },
+      {
+        "name": "Stylized Diamond Spec (@ZonitoVFX)",
+        "id": "rbxassetid://117452765214067"
+      },
+      {
+        "name": "stylized leaf 1 (@ZonitoVFX)",
+        "id": "rbxassetid://85858177391804"
+      },
+      {
+        "name": "stylized leaf 2 (@ZonitoVFX)",
+        "id": "rbxassetid://93486232244126"
+      },
+      {
+        "name": "stylized pixelated wind beziers (@ZonitoVFX)",
+        "id": "rbxassetid://77139827725341",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Stylized Shard (@ZonitoVFX)",
+        "id": "rbxassetid://109409005018110"
+      },
+      {
+        "name": "Stylized Spec (@ZonitoVFX)",
+        "id": "rbxassetid://109956599932219",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "stylized ui shard (@ZonitoVFX)",
+        "id": "rbxassetid://113718672233773"
+      },
+      {
+        "name": "Swirling Bezier Spec (@ZonitoVFX)",
+        "id": "rbxassetid://15011464541",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Tendril Spec (@ZonitoVFX)",
+        "id": "rbxassetid://109395736062090",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Thick Bezier Spec (@ZonitoVFX)",
+        "id": "rbxassetid://13762974205",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "thick smoke ball (@ZonitoVFX)",
+        "id": "rbxassetid://74094287791759"
+      },
+      {
+        "name": "Thicker Yellow Line (@ZonitoVFX)",
+        "id": "rbxassetid://6672981559"
+      },
+      {
+        "name": "Thunder (@ZonitoVFX)",
+        "id": "rbxassetid://108917421397535"
+      },
+      {
+        "name": "Tiny LE Spec (@ZonitoVFX)",
+        "id": "rbxassetid://6766245698"
+      },
+      {
+        "name": "tiny square specs (@ZonitoVFX)",
+        "id": "rbxassetid://110518031878539"
+      },
+      {
+        "name": "Transparent AOE (@ZonitoVFX)",
+        "id": "rbxassetid://100679356114453",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Transparent Cube 3D (@ZonitoVFX)",
+        "id": "rbxassetid://16510079563",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Triangle (@ZonitoVFX)",
+        "id": "rbxassetid://8952321410"
+      },
+      {
+        "name": "Triangle (@ZonitoVFX) 2",
+        "id": "rbxassetid://12547707891"
+      },
+      {
+        "name": "Triangle 2 (@ZonitoVFX)",
+        "id": "rbxassetid://10335420522"
+      },
+      {
+        "name": "triangle quants (@ZonitoVFX)",
+        "id": "rbxassetid://95656656961821"
+      },
+      {
+        "name": "TV Static Shards (@ZonitoVFX)",
+        "id": "rbxassetid://126676554564576"
+      },
+      {
+        "name": "Uneven Cloudy Spec (@ZonitoVFX)",
+        "id": "rbxassetid://72062862990778",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Uneven Spec (@ZonitoVFX)",
+        "id": "rbxassetid://82197454338186",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Upwards Shard (@ZonitoVFX)",
+        "id": "rbxassetid://131754407485004",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Upwards Specs (@ZonitoVFX)",
+        "id": "rbxassetid://100157595400098",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Vertical slash spec (@ZonitoVFX)",
+        "id": "rbxassetid://85647716785145"
+      },
+      {
+        "name": "water current spec (@ZonitoVFX)",
+        "id": "rbxassetid://133597917780063"
+      },
+      {
+        "name": "water current spec 2 (@ZonitoVFX)",
+        "id": "rbxassetid://134456608740107"
+      },
+      {
+        "name": "water current spec 3 (@ZonitoVFX)",
+        "id": "rbxassetid://101612676365543"
+      },
+      {
+        "name": "water current spec 4 (@ZonitoVFX)",
+        "id": "rbxassetid://112322969979301"
+      },
+      {
+        "name": "water current spec 5 (@ZonitoVFX)",
+        "id": "rbxassetid://86129293874878"
+      },
+      {
+        "name": "water current spec 6 (@ZonitoVFX)",
+        "id": "rbxassetid://130869030692911"
+      },
+      {
+        "name": "water puddles 1 (@ZonitoVFX)",
+        "id": "rbxassetid://103725700347936"
+      },
+      {
+        "name": "water puddles 2 (@ZonitoVFX)",
+        "id": "rbxassetid://103909436507331"
+      },
+      {
+        "name": "water splash spec (@ZonitoVFX)",
+        "id": "rbxassetid://90738687462660"
+      },
+      {
+        "name": "white flipping rock 2 (@ZonitoVFX)",
+        "id": "rbxassetid://84503798663729",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "white outline shard (@ZonitoVFX)",
+        "id": "rbxassetid://96899304974965"
+      },
+      {
+        "name": "Wide Spec (@ZonitoVFX)",
+        "id": "rbxassetid://8133845150"
+      },
+      {
+        "name": "Wiggly Ball (@ZonitoVFX)",
+        "id": "rbxassetid://14004161351",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "wind beziers spec (@ZonitoVFX)",
+        "id": "rbxassetid://97046270428014",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "wind pop spec (@ZonitoVFX)",
+        "id": "rbxassetid://109516704114469",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "wind shard spec (@ZonitoVFX)",
+        "id": "rbxassetid://125125765194784"
+      },
+      {
+        "name": "Wispy Aberration Spec (@ZonitoVFX)",
+        "id": "rbxassetid://71605347593454",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Wooden Debris (@ZonitoVFX)",
+        "id": "rbxassetid://425665059"
+      },
+      {
+        "name": "Xsymbol (@ZonitoVFX)",
+        "id": "rbxassetid://16510119698"
+      },
+      {
+        "name": "Yellow dots (@ZonitoVFX)",
+        "id": "rbxassetid://9741376996"
+      },
+      {
+        "name": "Yellow Line (@ZonitoVFX)",
+        "id": "rbxassetid://4813316821"
+      },
+      {
+        "name": "Yellow Shards (@ZonitoVFX)",
+        "id": "rbxassetid://15022273655"
+      }
+    ]
+  }
+]

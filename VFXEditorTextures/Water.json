@@ -1,0 +1,718 @@
+[
+  {
+    "name": "Water",
+    "content": [
+      {
+        "name": "3D Liquid (@ZonitoVFX)",
+        "id": "rbxassetid://15011297518",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "3D Water (@ZonitoVFX)",
+        "id": "rbxassetid://113497701241001",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Abstract Water Blob (@ZonitoVFX)",
+        "id": "rbxassetid://81997979611363"
+      },
+      {
+        "name": "Acid Circle (@ZonitoVFX)",
+        "id": "rbxassetid://120026887484025",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Acid Splash (@ZonitoVFX)",
+        "id": "rbxassetid://117917542991200",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Angled Splash (@ZonitoVFX)",
+        "id": "rbxassetid://137085766148973",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "AOE Splash (@ZonitoVFX)",
+        "id": "rbxassetid://107186527047028",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Blue Burst (@ZonitoVFX)",
+        "id": "rbxassetid://9930688951",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Breaking Splash (@ZonitoVFX)",
+        "id": "rbxassetid://13795304468",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Brighter Water (@ZonitoVFX)",
+        "id": "rbxassetid://136646414528346",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Bubble 1 (@ZonitoVFX)",
+        "id": "rbxassetid://12363673584"
+      },
+      {
+        "name": "Bubble 10 (@ZonitoVFX)",
+        "id": "rbxassetid://12402861232"
+      },
+      {
+        "name": "Bubble 11 (@ZonitoVFX)",
+        "id": "rbxassetid://11037484601"
+      },
+      {
+        "name": "Bubble 12 (@ZonitoVFX)",
+        "id": "rbxassetid://13556794361"
+      },
+      {
+        "name": "Bubble 13 (@ZonitoVFX)",
+        "id": "rbxassetid://12363676882"
+      },
+      {
+        "name": "Bubble 14 (@ZonitoVFX)",
+        "id": "rbxassetid://12363676565"
+      },
+      {
+        "name": "Bubble 15 (@ZonitoVFX)",
+        "id": "rbxassetid://10789587520"
+      },
+      {
+        "name": "Bubble 16 (@ZonitoVFX)",
+        "id": "rbxassetid://12402890241"
+      },
+      {
+        "name": "Bubble 3 (@ZonitoVFX)",
+        "id": "rbxassetid://8610473870"
+      },
+      {
+        "name": "Bubble 4 (@ZonitoVFX)",
+        "id": "rbxassetid://15268128498"
+      },
+      {
+        "name": "Bubble 5 (@ZonitoVFX)",
+        "id": "rbxassetid://12363673085"
+      },
+      {
+        "name": "Bubble 6 (@ZonitoVFX)",
+        "id": "rbxassetid://12363676005"
+      },
+      {
+        "name": "Bubble 7 (@ZonitoVFX)",
+        "id": "rbxassetid://6201773939"
+      },
+      {
+        "name": "Bubble 8 (@ZonitoVFX)",
+        "id": "rbxassetid://135565757885099"
+      },
+      {
+        "name": "Bubble 9 (@ZonitoVFX)",
+        "id": "rbxassetid://12363673826"
+      },
+      {
+        "name": "Bubble Pop (@ZonitoVFX)",
+        "id": "rbxassetid://129193843051009",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Chromatic Water Blob (@ZonitoVFX)",
+        "id": "rbxassetid://82796186737772",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Coloured Splash (@ZonitoVFX)",
+        "id": "rbxassetid://96225392238861",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Crumbling Water (@ZonitoVFX)",
+        "id": "rbxassetid://102576500732824",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Crunchy Water (@ZonitoVFX)",
+        "id": "rbxassetid://120201246386501",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Deep Water (@ZonitoVFX)",
+        "id": "rbxassetid://14276929431",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Evaporating Water (@ZonitoVFX)",
+        "id": "rbxassetid://70670913704221",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Fading Splash (@ZonitoVFX)",
+        "id": "rbxassetid://87906081372358",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Fading Splash 2 (@ZonitoVFX)",
+        "id": "rbxassetid://115492291108488",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Fish Graphic (@ZonitoVFX)",
+        "id": "rbxassetid://103517701873039",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Glowing Pixelated Bubble (@ZonitoVFX)",
+        "id": "rbxassetid://81956742556382",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Glowing Splash (@ZonitoVFX)",
+        "id": "rbxassetid://101367329636614",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Glowing Water (@ZonitoVFX)",
+        "id": "rbxassetid://100867778640864",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Glowing Water Splash (@ZonitoVFX)",
+        "id": "rbxassetid://107239730589160",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Inverted Splash (@ZonitoVFX)",
+        "id": "rbxassetid://132436059489494",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Lava Puddle (@ZonitoVFX)",
+        "id": "rbxassetid://115199691327583",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Long Water Splash (@ZonitoVFX)",
+        "id": "rbxassetid://114513472950290",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Low Res Splash 2 (@ZonitoVFX)",
+        "id": "rbxassetid://12347630409",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Magma Splash 1 (@thawux)",
+        "id": "rbxassetid://71387143811392"
+      },
+      {
+        "name": "Magma Splash 2 (@thawux)",
+        "id": "rbxassetid://81791875512052"
+      },
+      {
+        "name": "Paint Splash (@ZonitoVFX)",
+        "id": "rbxassetid://76619383222799",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Paint Splash1 (@ZonitoVFX)",
+        "id": "rbxassetid://93138557189628"
+      },
+      {
+        "name": "Paint Splash10 (@ZonitoVFX)",
+        "id": "rbxassetid://125614211568376"
+      },
+      {
+        "name": "Paint Splash2 (@ZonitoVFX)",
+        "id": "rbxassetid://131268064929889"
+      },
+      {
+        "name": "Paint Splash3 (@ZonitoVFX)",
+        "id": "rbxassetid://120806769380157"
+      },
+      {
+        "name": "Paint Splash4 (@ZonitoVFX)",
+        "id": "rbxassetid://109103970348684"
+      },
+      {
+        "name": "Paint Splash5 (@ZonitoVFX)",
+        "id": "rbxassetid://137744725663143"
+      },
+      {
+        "name": "Paint Splash6 (@ZonitoVFX)",
+        "id": "rbxassetid://132981532016497"
+      },
+      {
+        "name": "Paint Splash7 (@ZonitoVFX)",
+        "id": "rbxassetid://120627384516436"
+      },
+      {
+        "name": "Paint Splash8 (@ZonitoVFX)",
+        "id": "rbxassetid://87746207795871"
+      },
+      {
+        "name": "Paint Splash9 (@ZonitoVFX)",
+        "id": "rbxassetid://121168203157603"
+      },
+      {
+        "name": "Paint Splatter (@ZonitoVFX)",
+        "id": "rbxassetid://14601007537",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Pixel bubble (@ZonitoVFX)",
+        "id": "rbxassetid://11868250246",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Pixel Bubble Pop (@ZonitoVFX)",
+        "id": "rbxassetid://76810810091635",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Pixelated Bubble (@ZonitoVFX)",
+        "id": "rbxassetid://83404070737727",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Pixelated Bubbles (@ZonitoVFX)",
+        "id": "rbxassetid://117574267244309",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Pixelated Splash (@ZonitoVFX)",
+        "id": "rbxassetid://13935107767",
+        "flipbookLayout": "2x2"
+      },
+      {
+        "name": "Pixelated Splash (@ZonitoVFX) 2",
+        "id": "rbxassetid://109455604419167",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Puddle Splash (@ZonitoVFX)",
+        "id": "rbxassetid://137523751388496",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Realism Bubble (@ZonitoVFX)",
+        "id": "rbxassetid://136362935142359",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Realistic 3D Blobs (@ZonitoVFX)",
+        "id": "rbxassetid://13487538321",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "realistic bubble (@ZonitoVFX)",
+        "id": "rbxassetid://84609799389129",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "realistic bubble colored (@ZonitoVFX)",
+        "id": "rbxassetid://96774015464988",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Realistic Water Fading (@ZonitoVFX)",
+        "id": "rbxassetid://99195698929235",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Realistic Water Ripple (@ZonitoVFX)",
+        "id": "rbxassetid://105988209494131",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Short Splash (@ZonitoVFX)",
+        "id": "rbxassetid://97022817828105",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Simple Bubble (@ZonitoVFX)",
+        "id": "rbxassetid://12800351913",
+        "flipbookLayout": "2x2"
+      },
+      {
+        "name": "Small Water Fading (@ZonitoVFX)",
+        "id": "rbxassetid://111830275173068",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Solid Wiggly Fish (@ZonitoVFX)",
+        "id": "rbxassetid://114148102070326",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Splash Shapes (@ZonitoVFX)",
+        "id": "rbxassetid://125341769548971",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Stylized Bubble (@ZonitoVFX)",
+        "id": "rbxassetid://72651676697586",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Stylized Water (@ZonitoVFX)",
+        "id": "rbxassetid://86210117189574",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Water Blob (@ZonitoVFX)",
+        "id": "rbxassetid://93911871609410",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Water Creature (@ZonitoVFX)",
+        "id": "rbxassetid://101535121906320"
+      },
+      {
+        "name": "Water Droplet (@ClassicDevz)",
+        "id": "rbxassetid://116619950068768"
+      },
+      {
+        "name": "Water Dropping (@ZonitoVFX)",
+        "id": "rbxassetid://92687839557045",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Water Explosion (@ZonitoVFX)",
+        "id": "rbxassetid://15814918201",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Water Overlay (@ZonitoVFX)",
+        "id": "rbxassetid://131102628942422",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Water Overlay 2 (@ZonitoVFX)",
+        "id": "rbxassetid://83309204524962",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Water Splash (@ZonitoVFX)",
+        "id": "rbxassetid://99282610669828",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Water Splash 1 (@ZonitoVFX)",
+        "id": "rbxassetid://13400488559"
+      },
+      {
+        "name": "Water Splash 2 (@ZonitoVFX)",
+        "id": "rbxassetid://12728118638"
+      },
+      {
+        "name": "Water Splash 3 (@ZonitoVFX)",
+        "id": "rbxassetid://7216855813"
+      },
+      {
+        "name": "Water Splash 4 (@ZonitoVFX)",
+        "id": "rbxassetid://7216855695"
+      },
+      {
+        "name": "Water Splash 5 (@ZonitoVFX)",
+        "id": "rbxassetid://7216855595"
+      },
+      {
+        "name": "Water Splash 6 (@ZonitoVFX)",
+        "id": "rbxassetid://241717907"
+      },
+      {
+        "name": "Water Splash 7 (@ZonitoVFX)",
+        "id": "rbxassetid://304113188"
+      },
+      {
+        "name": "Water Splash 8 (@ZonitoVFX)",
+        "id": "rbxassetid://14198059051"
+      },
+      {
+        "name": "Water Splat (@ZonitoVFX)",
+        "id": "rbxassetid://105211865490300"
+      },
+      {
+        "name": "Water Splatter1 (@ZonitoVFX)",
+        "id": "rbxassetid://139666081250982",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Water Splatter2 (@ZonitoVFX)",
+        "id": "rbxassetid://95364728062846",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Water Surface Ripple (@ZonitoVFX)",
+        "id": "rbxassetid://126178873329014",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Water Surface Ripple 2 (@ZonitoVFX)",
+        "id": "rbxassetid://90967051533696",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Water Wisps (@ZonitoVFX)",
+        "id": "rbxassetid://137666963718741",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Water-Fire Spout (@ZonitoVFX)",
+        "id": "rbxassetid://112194883858862",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Water1 (@ZonitoVFX)",
+        "id": "rbxassetid://16865817861",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Water10 (@ZonitoVFX)",
+        "id": "rbxassetid://16865899680",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Water11 (@ZonitoVFX)",
+        "id": "rbxassetid://16865902191",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Water12 (@ZonitoVFX)",
+        "id": "rbxassetid://16865903588",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Water13 (@ZonitoVFX)",
+        "id": "rbxassetid://16865986014",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Water14 (@ZonitoVFX)",
+        "id": "rbxassetid://16865989365",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Water15 (@ZonitoVFX)",
+        "id": "rbxassetid://16865991773",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Water16 (@ZonitoVFX)",
+        "id": "rbxassetid://16865995882",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Water17 (@ZonitoVFX)",
+        "id": "rbxassetid://16865999711",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Water18 (@ZonitoVFX)",
+        "id": "rbxassetid://16866008294",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Water19 (@ZonitoVFX)",
+        "id": "rbxassetid://16866011849",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Water2 (@ZonitoVFX)",
+        "id": "rbxassetid://16865820080",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Water20 (@ZonitoVFX)",
+        "id": "rbxassetid://16866015361",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Water21 (@ZonitoVFX)",
+        "id": "rbxassetid://16866017937",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Water22 (@ZonitoVFX)",
+        "id": "rbxassetid://16866021362",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Water23 (@ZonitoVFX)",
+        "id": "rbxassetid://16866031614",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Water24 (@ZonitoVFX)",
+        "id": "rbxassetid://16866041777",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Water25 (@ZonitoVFX)",
+        "id": "rbxassetid://16866045165",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Water26 (@ZonitoVFX)",
+        "id": "rbxassetid://16866048660",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Water27 (@ZonitoVFX)",
+        "id": "rbxassetid://16866055035",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Water28 (@ZonitoVFX)",
+        "id": "rbxassetid://16866058024",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Water29 (@ZonitoVFX)",
+        "id": "rbxassetid://16866060000",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Water3 (@ZonitoVFX)",
+        "id": "rbxassetid://16865822115",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Water30 (@ZonitoVFX)",
+        "id": "rbxassetid://16866073152",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Water31 (@ZonitoVFX)",
+        "id": "rbxassetid://16866090677",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Water32 (@ZonitoVFX)",
+        "id": "rbxassetid://16866104311",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Water33 (@ZonitoVFX)",
+        "id": "rbxassetid://16866107642",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Water34 (@ZonitoVFX)",
+        "id": "rbxassetid://16866119671",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Water35 (@ZonitoVFX)",
+        "id": "rbxassetid://16866150548",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Water36 (@ZonitoVFX)",
+        "id": "rbxassetid://16866179976",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Water37 (@ZonitoVFX)",
+        "id": "rbxassetid://16866185321",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Water38 (@ZonitoVFX)",
+        "id": "rbxassetid://16866190793",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Water39 (@ZonitoVFX)",
+        "id": "rbxassetid://16866193510",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Water4 (@ZonitoVFX)",
+        "id": "rbxassetid://16865839709",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Water40 (@ZonitoVFX)",
+        "id": "rbxassetid://16866194949",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Water41 (@ZonitoVFX)",
+        "id": "rbxassetid://16866196212",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Water42 (@ZonitoVFX)",
+        "id": "rbxassetid://16866197366",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Water43 (@ZonitoVFX)",
+        "id": "rbxassetid://16866198739",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Water44 (@ZonitoVFX)",
+        "id": "rbxassetid://16866200449",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Water45 (@ZonitoVFX)",
+        "id": "rbxassetid://16866201822",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Water46 (@ZonitoVFX)",
+        "id": "rbxassetid://17006147619",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Water5 (@ZonitoVFX)",
+        "id": "rbxassetid://16865842001",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Water50 (@ZonitoVFX)",
+        "id": "rbxassetid://76951334461630",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Water6 (@ZonitoVFX)",
+        "id": "rbxassetid://16865844052",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Water7 (@ZonitoVFX)",
+        "id": "rbxassetid://16865854535",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Water8 (@ZonitoVFX)",
+        "id": "rbxassetid://16865858070",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Water81 (@ZonitoVFX)",
+        "id": "rbxassetid://108525458012708",
+        "flipbookLayout": "2x2"
+      },
+      {
+        "name": "Water9 (@ZonitoVFX)",
+        "id": "rbxassetid://16865869553",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Water_Ripple (@ravvi00)",
+        "id": "rbxassetid://16869292205",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Wide Splash (@ZonitoVFX)",
+        "id": "rbxassetid://84115738995039",
+        "flipbookLayout": "4x4"
+      }
+    ]
+  }
+]

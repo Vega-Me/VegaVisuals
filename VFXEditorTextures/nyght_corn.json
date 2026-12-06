@@ -1,0 +1,323 @@
+[
+  {
+    "name": "nyght_corn",
+    "content": [
+      {
+        "name": "Animated Blob (@nyght_corn)",
+        "id": "rbxassetid://70592426555117",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Anime Star (@ZonitoVFX)",
+        "id": "rbxassetid://130183405823734"
+      },
+      {
+        "name": "Bezier Wisp (@nyght_corn)",
+        "id": "rbxassetid://113810119342855",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Bezier Wisp 2 (@nyght_corn)",
+        "id": "rbxassetid://96251872953688",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Blocky Rain (@nyght_corn)",
+        "id": "rbxassetid://114661551199190",
+        "flipbookLayout": "2x2"
+      },
+      {
+        "name": "Blurred Spikey Shockwave (@nyght_corn)",
+        "id": "rbxassetid://84630942022861"
+      },
+      {
+        "name": "Bright Thick Aura (@nyght_corn)",
+        "id": "rbxassetid://123018465891858",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "BurstStylized (@nyght_corn)",
+        "id": "rbxassetid://102132976342950",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "BurstStylized2 (@nyght_corn)",
+        "id": "rbxassetid://125851837316502",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "BurstStylized3 (@nyght_corn)",
+        "id": "rbxassetid://123198119298353",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "CenterCore (@nyght_corn)",
+        "id": "rbxassetid://85107224654102"
+      },
+      {
+        "name": "CenterCoreSoft (@nyght_corn)",
+        "id": "rbxassetid://117482276418017"
+      },
+      {
+        "name": "CenterCoreStretched (@nyght_corn)",
+        "id": "rbxassetid://125025455554434"
+      },
+      {
+        "name": "CoreGlow (@nyght_corn)",
+        "id": "rbxassetid://109716995855814"
+      },
+      {
+        "name": "CoreGlowOffset (@nyght_corn)",
+        "id": "rbxassetid://90578675031298"
+      },
+      {
+        "name": "CrackGround (@nyght_corn)",
+        "id": "rbxassetid://122327074218793"
+      },
+      {
+        "name": "CrackSmall (@nyght_corn)",
+        "id": "rbxassetid://84871857235203"
+      },
+      {
+        "name": "CrackVertical (@nyght_corn)",
+        "id": "rbxassetid://134498956661631"
+      },
+      {
+        "name": "Debris (@nyght_corn)",
+        "id": "rbxassetid://82545895776288"
+      },
+      {
+        "name": "Debris2 (@nyght_corn)",
+        "id": "rbxassetid://139316846128864"
+      },
+      {
+        "name": "Energy (@nyght_corn)",
+        "id": "rbxassetid://79855087214487",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Energy 2 (@nyght_corn)",
+        "id": "rbxassetid://140615656756520",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Expanding Circle (@nyght_corn)",
+        "id": "rbxassetid://77444722493394",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Fading Glow (@nyght_corn)",
+        "id": "rbxassetid://107821950776778"
+      },
+      {
+        "name": "Fiery Crescent (@nyght_corn)",
+        "id": "rbxassetid://93109993419471",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "FireDisintergrate (@nyght_corn)",
+        "id": "rbxassetid://104667076476875",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Flame (@nyght_corn)",
+        "id": "rbxassetid://97965738621137",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Glow Specs (@nyght_corn)",
+        "id": "rbxassetid://107039578133610",
+        "flipbookLayout": "2x2"
+      },
+      {
+        "name": "GlowPoint (@nyght_corn)",
+        "id": "rbxassetid://92227020747190"
+      },
+      {
+        "name": "Half Paint Circle (@nyght_corn)",
+        "id": "rbxassetid://78362729022955"
+      },
+      {
+        "name": "Halftone (@nyght_corn)",
+        "id": "rbxassetid://109985324958700"
+      },
+      {
+        "name": "Heart (@nyght_corn)",
+        "id": "rbxassetid://77921869397887"
+      },
+      {
+        "name": "HeartArrow (@nyght_corn)",
+        "id": "rbxassetid://97880944825899"
+      },
+      {
+        "name": "HeartBorder (@nyght_corn)",
+        "id": "rbxassetid://105109184566614"
+      },
+      {
+        "name": "HeartDepth (@nyght_corn)",
+        "id": "rbxassetid://84990349014191"
+      },
+      {
+        "name": "HeartPetal (@nyght_corn)",
+        "id": "rbxassetid://101958415789693"
+      },
+      {
+        "name": "ImpactFlare (@nyght_corn)",
+        "id": "rbxassetid://139981273927024"
+      },
+      {
+        "name": "Inverted Star (@ZonitoVFX)",
+        "id": "rbxassetid://73458184089485"
+      },
+      {
+        "name": "Kaledio (@nyght_corn)",
+        "id": "rbxassetid://97395302007983",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Lines Star (@nyght_corn)",
+        "id": "rbxassetid://88551704812064"
+      },
+      {
+        "name": "Noisy Fading Glow (@nyght_corn)",
+        "id": "rbxassetid://127984119352635"
+      },
+      {
+        "name": "Orb (@nyght_corn)",
+        "id": "rbxassetid://114408903279803"
+      },
+      {
+        "name": "OrbDisintergrate (@nyght_corn)",
+        "id": "rbxassetid://82885048186983",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Paint Circle (@nyght_corn)",
+        "id": "rbxassetid://123038424953936"
+      },
+      {
+        "name": "Sketch Star (@ZonitoVFX)",
+        "id": "rbxassetid://103694697563612",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "SlashGround (@nyght_corn)",
+        "id": "rbxassetid://98450160163037",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "SlashStylized (@nyght_corn)",
+        "id": "rbxassetid://108331647831302",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Smoke1 (@nyght_corn)",
+        "id": "rbxassetid://138112242832405",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Smoke2 (@nyght_corn)",
+        "id": "rbxassetid://127889093767020",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Smoke3 (@nyght_corn)",
+        "id": "rbxassetid://128725612350391",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Smoke4 (@nyght_corn)",
+        "id": "rbxassetid://128430668288047",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "SmokeStylized (@nyght_corn)",
+        "id": "rbxassetid://84993654400414",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "SmokeStylized2 (@nyght_corn)",
+        "id": "rbxassetid://108818040219729",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "SmokeStylized3 (@nyght_corn)",
+        "id": "rbxassetid://104026020140768",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "SmokeVariation (@nyght_corn)",
+        "id": "rbxassetid://130874061759330",
+        "flipbookLayout": "2x2"
+      },
+      {
+        "name": "Smooth Crescent (@nyght_corn)",
+        "id": "rbxassetid://83374616586414",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Speedlines (@nyght_corn)",
+        "id": "rbxassetid://127813805559282",
+        "flipbookLayout": "2x2"
+      },
+      {
+        "name": "SpeedlinesBlur (@nyght_corn)",
+        "id": "rbxassetid://80913378876925"
+      },
+      {
+        "name": "SpikyBeam (@nyght_corn)",
+        "id": "rbxassetid://81940807045941"
+      },
+      {
+        "name": "SpikyBeam2 (@nyght_corn)",
+        "id": "rbxassetid://90942467662865"
+      },
+      {
+        "name": "Stylized Line Spec (@nyght_corn)",
+        "id": "rbxassetid://74170157633112"
+      },
+      {
+        "name": "Thick Aura (@nyght_corn)",
+        "id": "rbxassetid://87468849497097",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Thin Half Paint Circle (@nyght_corn)",
+        "id": "rbxassetid://91226621741069"
+      },
+      {
+        "name": "Thin Paint Circle (@nyght_corn)",
+        "id": "rbxassetid://106163707175106"
+      },
+      {
+        "name": "VignetteCircle (@nyght_corn)",
+        "id": "rbxassetid://121126911288198"
+      },
+      {
+        "name": "VignetteWavy (@nyght_corn)",
+        "id": "rbxassetid://86381630630341"
+      },
+      {
+        "name": "Vortex (@ZonitoVFX)",
+        "id": "rbxassetid://136340899228643"
+      },
+      {
+        "name": "WaterBubble (@nyght_corn)",
+        "id": "rbxassetid://94779168178336"
+      },
+      {
+        "name": "WaterBubble2 (@nyght_corn)",
+        "id": "rbxassetid://101211765145339"
+      },
+      {
+        "name": "WaterBurst (@nyght_corn)",
+        "id": "rbxassetid://109836422781637"
+      },
+      {
+        "name": "Wavy Star (@ZonitoVFX)",
+        "id": "rbxassetid://105028339609218",
+        "flipbookLayout": "4x4"
+      }
+    ]
+  }
+]
