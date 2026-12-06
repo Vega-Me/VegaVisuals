@@ -1,0 +1,1878 @@
+[
+  {
+    "name": "_maroon",
+    "content": [
+      {
+        "name": "Blurred Glowing Slash (@_maroon)",
+        "id": "rbxassetid://140405538853166",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Maroon Ember 1 (@_maroon)",
+        "id": "rbxassetid://97922883255649",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Maroon Ember 2 (@_maroon)",
+        "id": "rbxassetid://97374425539458",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Maroon Firey Slash (@_maroon)",
+        "id": "rbxassetid://81169998666591",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Maroon Ground Crack (@_maroon)",
+        "id": "rbxassetid://106964246716821",
+        "flipbookLayout": "4x4"
+      }
+    ]
+  },
+  {
+    "name": "alsonot_fishy",
+    "content": [
+      {
+        "name": "Fishy Lightning (@alsonot_fishy)",
+        "id": "rbxassetid://120212371638970",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Fishy Void (@alsonot_fishy)",
+        "id": "rbxassetid://76062429559142",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Stylized Eye (@alsonot_fishy)",
+        "id": "rbxassetid://99648502242923",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Water Wave (@alsonot_fishy)",
+        "id": "rbxassetid://138007436749122",
+        "flipbookLayout": "4x4"
+      }
+    ]
+  },
+  {
+    "name": "brxin",
+    "content": [
+      {
+        "name": "Fancy Bubble (@brxin)",
+        "id": "rbxassetid://99182108515283",
+        "flipbookLayout": "4x4"
+      }
+    ]
+  },
+  {
+    "name": "Circle",
+    "content": [
+      {
+        "name": "Grid Overlay (@thawux)",
+        "id": "rbxassetid://100723646700899"
+      },
+      {
+        "name": "Thaw Shaded Shockwave (@thawux)",
+        "id": "rbxassetid://126845689584571",
+        "flipbookLayout": "4x4"
+      }
+    ]
+  },
+  {
+    "name": "Crescent",
+    "content": [
+      {
+        "name": "New152 (@Qwinkletee)",
+        "id": "rbxassetid://13539864728"
+      },
+      {
+        "name": "New187 (@Qwinkletee)",
+        "id": "rbxassetid://15149886056"
+      },
+      {
+        "name": "New188 (@Qwinkletee)",
+        "id": "rbxassetid://11037068537"
+      },
+      {
+        "name": "New225 (@Qwinkletee)",
+        "id": "rbxassetid://14221277745"
+      },
+      {
+        "name": "New83 (@Qwinkletee)",
+        "id": "rbxassetid://15232756680"
+      },
+      {
+        "name": "New89 (@Qwinkletee)",
+        "id": "rbxassetid://17612135754"
+      },
+      {
+        "name": "New90 (@Qwinkletee)",
+        "id": "rbxassetid://17612097993"
+      },
+      {
+        "name": "New91 (@Qwinkletee)",
+        "id": "rbxassetid://96351874787069"
+      },
+      {
+        "name": "New92 (@Qwinkletee)",
+        "id": "rbxassetid://87520821677529"
+      },
+      {
+        "name": "New93 (@Qwinkletee)",
+        "id": "rbxassetid://127353288690632"
+      },
+      {
+        "name": "Water (@Qwinkletee)",
+        "id": "rbxassetid://77775297425294"
+      }
+    ]
+  },
+  {
+    "name": "Effect",
+    "content": [
+      {
+        "name": "Aura Texture (@thawux)",
+        "id": "rbxassetid://108757714432707"
+      },
+      {
+        "name": "Thaw Cursed Energy (@thawux)",
+        "id": "rbxassetid://103876114229258"
+      }
+    ]
+  },
+  {
+    "name": "Fire",
+    "content": [
+      {
+        "name": "Fire55 (@_not_mystery_man_)",
+        "id": "rbxassetid://17062535921",
+        "flipbookLayout": "4x4"
+      }
+    ]
+  },
+  {
+    "name": "Impact",
+    "content": [
+      {
+        "name": "Impact4922 (@_not_mystery_man_)",
+        "id": "rbxassetid://17226820104",
+        "flipbookLayout": "2x2"
+      },
+      {
+        "name": "Impact5022 (@_not_mystery_man_)",
+        "id": "rbxassetid://17226835952",
+        "flipbookLayout": "2x2"
+      },
+      {
+        "name": "Impact5122 (@_not_mystery_man_)",
+        "id": "rbxassetid://17226837118",
+        "flipbookLayout": "2x2"
+      }
+    ]
+  },
+  {
+    "name": "Light09",
+    "content": [
+      {
+        "name": "Aura24 (@Light09)",
+        "id": "rbxassetid://94432468003344",
+        "flipbookLayout": "2x2"
+      },
+      {
+        "name": "Aura27 (@Light09)",
+        "id": "rbxassetid://137422781460149",
+        "flipbookLayout": "2x2"
+      },
+      {
+        "name": "Aura30 (@Light09)",
+        "id": "rbxassetid://70514367978796",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Aura41 (@Light09)",
+        "id": "rbxassetid://85818000014622",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Aura43 (@Light09)",
+        "id": "rbxassetid://117632533197133",
+        "flipbookLayout": "2x2"
+      },
+      {
+        "name": "BrolyStar (@Light09)",
+        "id": "rbxassetid://77377738193796"
+      },
+      {
+        "name": "Cross Impact (@Light09)",
+        "id": "rbxassetid://135690160721179",
+        "flipbookLayout": "2x2"
+      },
+      {
+        "name": "FireBeam (@Light09)",
+        "id": "rbxassetid://96850187794446"
+      },
+      {
+        "name": "GradientHit (@Light09)",
+        "id": "rbxassetid://92795794254371",
+        "flipbookLayout": "2x2"
+      },
+      {
+        "name": "GradientHit2 (@Light09)",
+        "id": "rbxassetid://117007319902349",
+        "flipbookLayout": "2x2"
+      },
+      {
+        "name": "GradientHit3 (@Light09)",
+        "id": "rbxassetid://119134101090365",
+        "flipbookLayout": "2x2"
+      },
+      {
+        "name": "GreyScribble2 (@Light09)",
+        "id": "rbxassetid://85687834589929",
+        "flipbookLayout": "2x2"
+      },
+      {
+        "name": "KameLine (@Light09)",
+        "id": "rbxassetid://85107719256526"
+      },
+      {
+        "name": "KameLine2 (@Light09)",
+        "id": "rbxassetid://113440220220839"
+      },
+      {
+        "name": "ScribbleGrey (@Light09)",
+        "id": "rbxassetid://86988108206279",
+        "flipbookLayout": "2x2"
+      },
+      {
+        "name": "ScribbleWhite (@Light09)",
+        "id": "rbxassetid://107681326212935",
+        "flipbookLayout": "2x2"
+      },
+      {
+        "name": "SimplerLine (@Light09)",
+        "id": "rbxassetid://126470998420827"
+      },
+      {
+        "name": "StardustBreaker (@Light09)",
+        "id": "rbxassetid://107291937137909",
+        "flipbookLayout": "8x8"
+      }
+    ]
+  },
+  {
+    "name": "nyght_corn",
+    "content": [
+      {
+        "name": "Animated Blob (@nyght_corn)",
+        "id": "rbxassetid://70592426555117",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Bezier Wisp (@nyght_corn)",
+        "id": "rbxassetid://113810119342855",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Bezier Wisp 2 (@nyght_corn)",
+        "id": "rbxassetid://96251872953688",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Blocky Rain (@nyght_corn)",
+        "id": "rbxassetid://114661551199190",
+        "flipbookLayout": "2x2"
+      },
+      {
+        "name": "Blurred Spikey Shockwave (@nyght_corn)",
+        "id": "rbxassetid://84630942022861"
+      },
+      {
+        "name": "Bright Thick Aura (@nyght_corn)",
+        "id": "rbxassetid://123018465891858",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "BurstStylized (@nyght_corn)",
+        "id": "rbxassetid://102132976342950",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "BurstStylized2 (@nyght_corn)",
+        "id": "rbxassetid://125851837316502",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "BurstStylized3 (@nyght_corn)",
+        "id": "rbxassetid://123198119298353",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "CenterCore (@nyght_corn)",
+        "id": "rbxassetid://85107224654102"
+      },
+      {
+        "name": "CenterCoreSoft (@nyght_corn)",
+        "id": "rbxassetid://117482276418017"
+      },
+      {
+        "name": "CenterCoreStretched (@nyght_corn)",
+        "id": "rbxassetid://125025455554434"
+      },
+      {
+        "name": "CoreGlow (@nyght_corn)",
+        "id": "rbxassetid://109716995855814"
+      },
+      {
+        "name": "CoreGlowOffset (@nyght_corn)",
+        "id": "rbxassetid://90578675031298"
+      },
+      {
+        "name": "CrackGround (@nyght_corn)",
+        "id": "rbxassetid://122327074218793"
+      },
+      {
+        "name": "CrackSmall (@nyght_corn)",
+        "id": "rbxassetid://84871857235203"
+      },
+      {
+        "name": "CrackVertical (@nyght_corn)",
+        "id": "rbxassetid://134498956661631"
+      },
+      {
+        "name": "Debris (@nyght_corn)",
+        "id": "rbxassetid://82545895776288"
+      },
+      {
+        "name": "Debris2 (@nyght_corn)",
+        "id": "rbxassetid://139316846128864"
+      },
+      {
+        "name": "Energy (@nyght_corn)",
+        "id": "rbxassetid://79855087214487",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Energy 2 (@nyght_corn)",
+        "id": "rbxassetid://140615656756520",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Expanding Circle (@nyght_corn)",
+        "id": "rbxassetid://77444722493394",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Fading Glow (@nyght_corn)",
+        "id": "rbxassetid://107821950776778"
+      },
+      {
+        "name": "Fiery Crescent (@nyght_corn)",
+        "id": "rbxassetid://93109993419471",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "FireDisintergrate (@nyght_corn)",
+        "id": "rbxassetid://104667076476875",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Flame (@nyght_corn)",
+        "id": "rbxassetid://97965738621137",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Glow Specs (@nyght_corn)",
+        "id": "rbxassetid://107039578133610",
+        "flipbookLayout": "2x2"
+      },
+      {
+        "name": "GlowPoint (@nyght_corn)",
+        "id": "rbxassetid://92227020747190"
+      },
+      {
+        "name": "Half Paint Circle (@nyght_corn)",
+        "id": "rbxassetid://78362729022955"
+      },
+      {
+        "name": "Halftone (@nyght_corn)",
+        "id": "rbxassetid://109985324958700"
+      },
+      {
+        "name": "Heart (@nyght_corn)",
+        "id": "rbxassetid://77921869397887"
+      },
+      {
+        "name": "HeartArrow (@nyght_corn)",
+        "id": "rbxassetid://97880944825899"
+      },
+      {
+        "name": "HeartBorder (@nyght_corn)",
+        "id": "rbxassetid://105109184566614"
+      },
+      {
+        "name": "HeartDepth (@nyght_corn)",
+        "id": "rbxassetid://84990349014191"
+      },
+      {
+        "name": "HeartPetal (@nyght_corn)",
+        "id": "rbxassetid://101958415789693"
+      },
+      {
+        "name": "ImpactFlare (@nyght_corn)",
+        "id": "rbxassetid://139981273927024"
+      },
+      {
+        "name": "Kaledio (@nyght_corn)",
+        "id": "rbxassetid://97395302007983",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Lines Star (@nyght_corn)",
+        "id": "rbxassetid://88551704812064"
+      },
+      {
+        "name": "Noisy Fading Glow (@nyght_corn)",
+        "id": "rbxassetid://127984119352635"
+      },
+      {
+        "name": "Orb (@nyght_corn)",
+        "id": "rbxassetid://114408903279803"
+      },
+      {
+        "name": "OrbDisintergrate (@nyght_corn)",
+        "id": "rbxassetid://82885048186983",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Paint Circle (@nyght_corn)",
+        "id": "rbxassetid://123038424953936"
+      },
+      {
+        "name": "SlashGround (@nyght_corn)",
+        "id": "rbxassetid://98450160163037",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "SlashStylized (@nyght_corn)",
+        "id": "rbxassetid://108331647831302",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Smoke1 (@nyght_corn)",
+        "id": "rbxassetid://138112242832405",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Smoke2 (@nyght_corn)",
+        "id": "rbxassetid://127889093767020",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Smoke3 (@nyght_corn)",
+        "id": "rbxassetid://128725612350391",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Smoke4 (@nyght_corn)",
+        "id": "rbxassetid://128430668288047",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "SmokeStylized (@nyght_corn)",
+        "id": "rbxassetid://84993654400414",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "SmokeStylized2 (@nyght_corn)",
+        "id": "rbxassetid://108818040219729",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "SmokeStylized3 (@nyght_corn)",
+        "id": "rbxassetid://104026020140768",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "SmokeVariation (@nyght_corn)",
+        "id": "rbxassetid://130874061759330",
+        "flipbookLayout": "2x2"
+      },
+      {
+        "name": "Smooth Crescent (@nyght_corn)",
+        "id": "rbxassetid://83374616586414",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Speedlines (@nyght_corn)",
+        "id": "rbxassetid://127813805559282",
+        "flipbookLayout": "2x2"
+      },
+      {
+        "name": "SpeedlinesBlur (@nyght_corn)",
+        "id": "rbxassetid://80913378876925"
+      },
+      {
+        "name": "SpikyBeam (@nyght_corn)",
+        "id": "rbxassetid://81940807045941"
+      },
+      {
+        "name": "SpikyBeam2 (@nyght_corn)",
+        "id": "rbxassetid://90942467662865"
+      },
+      {
+        "name": "Stylized Line Spec (@nyght_corn)",
+        "id": "rbxassetid://74170157633112"
+      },
+      {
+        "name": "Thick Aura (@nyght_corn)",
+        "id": "rbxassetid://87468849497097",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Thin Half Paint Circle (@nyght_corn)",
+        "id": "rbxassetid://91226621741069"
+      },
+      {
+        "name": "Thin Paint Circle (@nyght_corn)",
+        "id": "rbxassetid://106163707175106"
+      },
+      {
+        "name": "VignetteCircle (@nyght_corn)",
+        "id": "rbxassetid://121126911288198"
+      },
+      {
+        "name": "VignetteWavy (@nyght_corn)",
+        "id": "rbxassetid://86381630630341"
+      },
+      {
+        "name": "WaterBubble (@nyght_corn)",
+        "id": "rbxassetid://94779168178336"
+      },
+      {
+        "name": "WaterBubble2 (@nyght_corn)",
+        "id": "rbxassetid://101211765145339"
+      },
+      {
+        "name": "WaterBurst (@nyght_corn)",
+        "id": "rbxassetid://109836422781637"
+      }
+    ]
+  },
+  {
+    "name": "oladipz",
+    "content": [
+      {
+        "name": "3D Cube Fall (@oladipz.)",
+        "id": "rbxassetid://99686614246773",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "3D Cubes (@oladipz.)",
+        "id": "rbxassetid://123449281685490"
+      },
+      {
+        "name": "AnotherBoom (@oladipz.)",
+        "id": "rbxassetid://91414802344618",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "BlacknWhite Circle (@oladipz.)",
+        "id": "rbxassetid://133875623462779",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Chalk Flipbook (@oladipz.)",
+        "id": "rbxassetid://133385396394294",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Duplicated Star (@oladipz.)",
+        "id": "rbxassetid://97480918073624"
+      },
+      {
+        "name": "Glitch (@oladipz.)",
+        "id": "rbxassetid://76061875474120",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Glow Flipbook (@oladipz.)",
+        "id": "rbxassetid://73856152671005",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Growing Stars (@oladipz.)",
+        "id": "rbxassetid://92142083247998",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Linear Shockwave 1 (@oladipz.)",
+        "id": "rbxassetid://84005730165289"
+      },
+      {
+        "name": "Linear Shockwave 2 (@oladipz.)",
+        "id": "rbxassetid://88459210396112"
+      },
+      {
+        "name": "Linear Shockwave 3 (@oladipz.)",
+        "id": "rbxassetid://123876604534277"
+      },
+      {
+        "name": "Linear Shockwave 4 (@oladipz.)",
+        "id": "rbxassetid://129170322158636"
+      },
+      {
+        "name": "Linear Shockwave 5 (@oladipz.)",
+        "id": "rbxassetid://134952914804198"
+      },
+      {
+        "name": "Linear Shockwave 6 (@oladipz.)",
+        "id": "rbxassetid://85993754565145"
+      },
+      {
+        "name": "Linear Shockwave 7 (@oladipz.)",
+        "id": "rbxassetid://86488106737304"
+      },
+      {
+        "name": "More Stars (@oladipz.)",
+        "id": "rbxassetid://134678107719923",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Noisy Ola Crescent (@oladipz.)",
+        "id": "rbxassetid://107323381142169",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Normal Star (@oladipz.)",
+        "id": "rbxassetid://73171092733740"
+      },
+      {
+        "name": "Ola Crescent (@oladipz.)",
+        "id": "rbxassetid://110794572627467"
+      },
+      {
+        "name": "Ola Shockwave 1 (@oladipz.)",
+        "id": "rbxassetid://126167972209787"
+      },
+      {
+        "name": "Ola Shockwave 10 (@oladipz.)",
+        "id": "rbxassetid://100207992337599"
+      },
+      {
+        "name": "Ola Shockwave 11 (@oladipz.)",
+        "id": "rbxassetid://104335891286989"
+      },
+      {
+        "name": "Ola Shockwave 2 (@oladipz.)",
+        "id": "rbxassetid://92669389891050"
+      },
+      {
+        "name": "Ola Shockwave 3 (@oladipz.)",
+        "id": "rbxassetid://92122414855591"
+      },
+      {
+        "name": "Ola Shockwave 4 (@oladipz.)",
+        "id": "rbxassetid://138207303614644"
+      },
+      {
+        "name": "Ola Shockwave 5 (@oladipz.)",
+        "id": "rbxassetid://89155703456598"
+      },
+      {
+        "name": "Ola Shockwave 6 (@oladipz.)",
+        "id": "rbxassetid://99667054502882"
+      },
+      {
+        "name": "Ola Shockwave 7 (@oladipz.)",
+        "id": "rbxassetid://113129270518652"
+      },
+      {
+        "name": "Ola Shockwave 8 (@oladipz.)",
+        "id": "rbxassetid://134219262271656"
+      },
+      {
+        "name": "Ola Shockwave 9 (@oladipz.)",
+        "id": "rbxassetid://133360926969457"
+      },
+      {
+        "name": "Ola Slash 1 (@oladipz.)",
+        "id": "rbxassetid://137756802260576",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Ola Slash 2 (@oladipz.)",
+        "id": "rbxassetid://123995057459504",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Ola Slash 3 (@oladipz.)",
+        "id": "rbxassetid://84987071948908",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Ola Slash 4 (@oladipz.)",
+        "id": "rbxassetid://85289770001830",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Ola Slash 5 (@oladipz.)",
+        "id": "rbxassetid://88298133265379",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Ola Slash 6 (@oladipz.)",
+        "id": "rbxassetid://112198231301791",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Ola Slash 7 (@oladipz.)",
+        "id": "rbxassetid://98401612159983",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Ola Slash 8 (@oladipz.)",
+        "id": "rbxassetid://121453593178287",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Ola Slash 9 (@oladipz.)",
+        "id": "rbxassetid://128342846304020",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Shrinking Star (@oladipz.)",
+        "id": "rbxassetid://83841937662573",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Spec Field 1 (@oladipz.)",
+        "id": "rbxassetid://72553252533865"
+      },
+      {
+        "name": "Spec Field 2 (@oladipz.)",
+        "id": "rbxassetid://70970568944667"
+      },
+      {
+        "name": "Star Field (@oladipz.)",
+        "id": "rbxassetid://102258667972239"
+      },
+      {
+        "name": "Strange Uptilt (@oladipz.)",
+        "id": "rbxassetid://132084923570429",
+        "flipbookLayout": "4x4"
+      }
+    ]
+  },
+  {
+    "name": "Other",
+    "content": [
+      {
+        "name": "Colorful Blast (@Qwinkletee)",
+        "id": "rbxassetid://17517655824",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Colourful Disk Overlay Circle (@Qwinkletee)",
+        "id": "rbxassetid://17116649003",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Colourful Rainbow Energy (@Qwinkletee)",
+        "id": "rbxassetid://18761487473",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Contrasted Rainbow (@Qwinkletee)",
+        "id": "rbxassetid://18761488246",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "cursed energy3421 (@ravvi00)",
+        "id": "rbxassetid://17006172452",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Emoji3414 (@_not_mystery_man_)",
+        "id": "rbxassetid://17226873548",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Energy DB 34123 (@_not_mystery_man_)",
+        "id": "rbxassetid://17226882034",
+        "flipbookLayout": "2x2"
+      },
+      {
+        "name": "Glowing Puzzle (@brxin)",
+        "id": "rbxassetid://107240388732510",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Glowing Sideways Butterfly (@brxin)",
+        "id": "rbxassetid://111233394922527",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Metal Dissolve (@thawux)",
+        "id": "rbxassetid://90468371087534",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Other17 (@Qwinkletee)",
+        "id": "rbxassetid://17006131070",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Other24 (@purpl3_)",
+        "id": "rbxassetid://17070188547",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Other25 (@purpl3_)",
+        "id": "rbxassetid://17070194391",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Other27 (@purpl3_)",
+        "id": "rbxassetid://17070210616",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Other45 (@_not_mystery_man_)",
+        "id": "rbxassetid://17226850679",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Other46 (@_not_mystery_man_)",
+        "id": "rbxassetid://17226861111",
+        "flipbookLayout": "2x2"
+      },
+      {
+        "name": "Paper Filling (@thawux)",
+        "id": "rbxassetid://129488878811276",
+        "flipbookLayout": "2x2"
+      },
+      {
+        "name": "Paper Outline (@thawux)",
+        "id": "rbxassetid://77410220145122",
+        "flipbookLayout": "2x2"
+      },
+      {
+        "name": "Rotating Disk Ripple (@Qwinkletee)",
+        "id": "rbxassetid://17517654542",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Spinning Disk (@Qwinkletee)",
+        "id": "rbxassetid://17517657351",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Spinning Disk X (@Qwinkletee)",
+        "id": "rbxassetid://17517672182",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Stylized Ball rot2888 (@purpl3_)",
+        "id": "rbxassetid://17070210748",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Stylized Explosion34312 (@purpl3_)",
+        "id": "rbxassetid://17070198927",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Stylized Upwards Burst (@_not_mystery_man_)",
+        "id": "rbxassetid://17226921546",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Text Kanji 3531 (@_not_mystery_man_)",
+        "id": "rbxassetid://17226910109",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "text kanji stuff1412 (@_not_mystery_man_)",
+        "id": "rbxassetid://17226915741",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Thaw Cursed Energy 2 (@thawux)",
+        "id": "rbxassetid://111184694607119",
+        "flipbookLayout": "4x4"
+      }
+    ]
+  },
+  {
+    "name": "purpl3_",
+    "content": [
+      {
+        "name": "Burst (@purpl3_)",
+        "id": "rbxassetid://15442232437",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Eye Opening (@purpl3_)",
+        "id": "rbxassetid://15441333797",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Hit (@purpl3_)",
+        "id": "rbxassetid://15442057794",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Hit 2 (@purpl3_)",
+        "id": "rbxassetid://15442005571",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Lightning (@purpl3_)",
+        "id": "rbxassetid://15922928385",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Lightning Strike (@purpl3_)",
+        "id": "rbxassetid://15923930072",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Lightning Strike 2 (@purpl3_)",
+        "id": "rbxassetid://15923184309",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Lightning Strike 3 (@purpl3_)",
+        "id": "rbxassetid://15923017416",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Lightning Tendril (@purpl3_)",
+        "id": "rbxassetid://15923960174",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Lightning Tendrils (@purpl3_)",
+        "id": "rbxassetid://15924029758",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Lightning Tendrils 2 (@purpl3_)",
+        "id": "rbxassetid://15923272267",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Lightning Zigzag (@purpl3_)",
+        "id": "rbxassetid://15923888277",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Orbiting (@purpl3_)",
+        "id": "rbxassetid://15442214293",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Seperation (@purpl3_)",
+        "id": "rbxassetid://15442260232",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Slash (@purpl3_)",
+        "id": "rbxassetid://15441174402",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Slash 2 (@purpl3_)",
+        "id": "rbxassetid://15434968908",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Slash 3 (@purpl3_)",
+        "id": "rbxassetid://15434940423",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Spinning Circle (@purpl3_)",
+        "id": "rbxassetid://15442080545",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Strike (@purpl3_)",
+        "id": "rbxassetid://15441646481",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Strike 2 (@purpl3_)",
+        "id": "rbxassetid://15441225436",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Strike 3 (@purpl3_)",
+        "id": "rbxassetid://15434990762",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Stylized Dust (@purpl3_)",
+        "id": "rbxassetid://17551627147",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Stylized Explosion (@purpl3_)",
+        "id": "rbxassetid://17551560355",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Stylized Explosion 2 (@purpl3_)",
+        "id": "rbxassetid://17551525124",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Stylized Strike (@purpl3_)",
+        "id": "rbxassetid://17551589693",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Tendrils (@purpl3_)",
+        "id": "rbxassetid://15441205775",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Three Slashes (@purpl3_)",
+        "id": "rbxassetid://15441195021",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Water Orb (@purpl3_)",
+        "id": "rbxassetid://15442173441",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Water Rush (@purpl3_)",
+        "id": "rbxassetid://15441459165",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Water Rush 2 (@purpl3_)",
+        "id": "rbxassetid://15441534794",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Zigzag (@purpl3_)",
+        "id": "rbxassetid://15441900753",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Zigzag 2 (@purpl3_)",
+        "id": "rbxassetid://15435019950",
+        "flipbookLayout": "4x4"
+      }
+    ]
+  },
+  {
+    "name": "Slash",
+    "content": [
+      {
+        "name": "Thaw Slash 1 (@thawux)",
+        "id": "rbxassetid://108967544246860"
+      },
+      {
+        "name": "Thaw Slash 2 (@thawux)",
+        "id": "rbxassetid://113116577242444"
+      },
+      {
+        "name": "Thaw Slash 3 (@thawux)",
+        "id": "rbxassetid://122147594169660"
+      },
+      {
+        "name": "Thaw Slash 4 (@thawux)",
+        "id": "rbxassetid://136889398201194"
+      },
+      {
+        "name": "Thaw Slash 5 (@thawux)",
+        "id": "rbxassetid://140570653077776"
+      },
+      {
+        "name": "Thaw Slash 6 (@thawux)",
+        "id": "rbxassetid://74614345770705"
+      },
+      {
+        "name": "Thaw Slash 7 (@thawux)",
+        "id": "rbxassetid://79984918570971",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Thick Dark Fire Slash (@limited_qj2)",
+        "id": "rbxassetid://124020904579345",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Thick Flashy Slash (@limited_qj2)",
+        "id": "rbxassetid://95484479669715",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Thick Stylized Fire Slash (@limited_qj2)",
+        "id": "rbxassetid://133087069076054",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Thick Wispy Stylized Slash (@limited_qj2)",
+        "id": "rbxassetid://91177557611983",
+        "flipbookLayout": "4x4"
+      }
+    ]
+  },
+  {
+    "name": "Smoke",
+    "content": [
+      {
+        "name": "Glowing Noisy Smoke (@thawux)",
+        "id": "rbxassetid://79911841296944",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Realistic Ember Smoke (@thawux)",
+        "id": "rbxassetid://118550578555277"
+      },
+      {
+        "name": "Thaw Dissolve 1 (@thawux)",
+        "id": "rbxassetid://97363009414421"
+      },
+      {
+        "name": "Thaw Dissolve 2 (@thawux)",
+        "id": "rbxassetid://124573901778836"
+      },
+      {
+        "name": "Thaw Dissolve 3 (@thawux)",
+        "id": "rbxassetid://137040783566185"
+      },
+      {
+        "name": "Thaw Dissolve 4 (@thawux)",
+        "id": "rbxassetid://86786495626741"
+      },
+      {
+        "name": "Thaw Dissolve 5 (@thawux)",
+        "id": "rbxassetid://127266503615439"
+      },
+      {
+        "name": "Thaw Dissolve 6 (@thawux)",
+        "id": "rbxassetid://132695994033487"
+      },
+      {
+        "name": "Thaw Dissolve 7 (@thawux)",
+        "id": "rbxassetid://138379632022078"
+      },
+      {
+        "name": "Thaw Dissolve 8 (@thawux)",
+        "id": "rbxassetid://120140089410785",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Thaw Outlined Dissove (@thawux)",
+        "id": "rbxassetid://77352221613652",
+        "flipbookLayout": "4x4"
+      }
+    ]
+  },
+  {
+    "name": "Spec",
+    "content": [
+      {
+        "name": "Dissolving Cartoony Line (@thawux)",
+        "id": "rbxassetid://124099145985955"
+      }
+    ]
+  },
+  {
+    "name": "Specs",
+    "content": [
+      {
+        "name": "Basic Blurry Spec (@not_s3v)",
+        "id": "rbxassetid://77024587778878"
+      },
+      {
+        "name": "Basic Glowing Spec (@not_s3v)",
+        "id": "rbxassetid://107251295851688"
+      },
+      {
+        "name": "Basic Spec (@not_s3v)",
+        "id": "rbxassetid://132654312582150"
+      },
+      {
+        "name": "Blurred Diamond Spec (@not_s3v)",
+        "id": "rbxassetid://95858524615906"
+      },
+      {
+        "name": "Diamond Spec (@not_s3v)",
+        "id": "rbxassetid://81729442315187"
+      },
+      {
+        "name": "Less Blurred Diamond (@not_s3v)",
+        "id": "rbxassetid://106697767954486"
+      },
+      {
+        "name": "Off centered blurred dot (@not_s3v)",
+        "id": "rbxassetid://124005197513236"
+      },
+      {
+        "name": "Off centered dot (@not_s3v)",
+        "id": "rbxassetid://86053465625060"
+      },
+      {
+        "name": "Off centered glowing dot (@not_s3v)",
+        "id": "rbxassetid://87442265401764"
+      },
+      {
+        "name": "Specs52 (@_not_mystery_man_)",
+        "id": "rbxassetid://17226939594",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Specs53 (@_not_mystery_man_)",
+        "id": "rbxassetid://17226944366",
+        "flipbookLayout": "4x4"
+      }
+    ]
+  },
+  {
+    "name": "Star",
+    "content": [
+      {
+        "name": "Star1 (@Qwinkletee)",
+        "id": "rbxassetid://17061926066"
+      },
+      {
+        "name": "Star112 (@Qwinkletee)",
+        "id": "rbxassetid://16511623380"
+      },
+      {
+        "name": "Star122 (@Qwinkletee)",
+        "id": "rbxassetid://17085199891"
+      },
+      {
+        "name": "Stylized Star (@Qwinkletee)",
+        "id": "rbxassetid://17517651294",
+        "flipbookLayout": "4x4"
+      }
+    ]
+  },
+  {
+    "name": "Text",
+    "content": [
+      {
+        "name": "dingbats-293 - Copy (@XxLegendMohagxX)",
+        "id": "rbxassetid://71021952946718"
+      },
+      {
+        "name": "dingbats-294 - Copy (@XxLegendMohagxX)",
+        "id": "rbxassetid://99828793975977"
+      },
+      {
+        "name": "dingbats-298 - Copy (@XxLegendMohagxX)",
+        "id": "rbxassetid://81349810711095"
+      },
+      {
+        "name": "dingbats-299 (@XxLegendMohagxX)",
+        "id": "rbxassetid://126180137308861"
+      },
+      {
+        "name": "dingbats-300 - Copy (@XxLegendMohagxX)",
+        "id": "rbxassetid://131953232708544"
+      },
+      {
+        "name": "dingbats-302 - Copy (@XxLegendMohagxX)",
+        "id": "rbxassetid://97315568449247"
+      },
+      {
+        "name": "dingbats-303 - Copy (@XxLegendMohagxX)",
+        "id": "rbxassetid://80900051226850"
+      },
+      {
+        "name": "dingbats-304 - Copy (@XxLegendMohagxX)",
+        "id": "rbxassetid://72631123089854"
+      },
+      {
+        "name": "dingbats-305 - Copy (@XxLegendMohagxX)",
+        "id": "rbxassetid://78035529094917"
+      },
+      {
+        "name": "dingbats-306 - Copy (@XxLegendMohagxX)",
+        "id": "rbxassetid://112689181264355"
+      },
+      {
+        "name": "dingbats-307 - Copy (@XxLegendMohagxX)",
+        "id": "rbxassetid://80203104260341"
+      },
+      {
+        "name": "dingbats-308 (@XxLegendMohagxX)",
+        "id": "rbxassetid://129399036953911"
+      },
+      {
+        "name": "dingbats-309 - Copy (@XxLegendMohagxX)",
+        "id": "rbxassetid://97445592211927"
+      },
+      {
+        "name": "dingbats-310 - Copy (@XxLegendMohagxX)",
+        "id": "rbxassetid://117727063426129"
+      },
+      {
+        "name": "dingbats-311 - Copy (@XxLegendMohagxX)",
+        "id": "rbxassetid://96630406200207"
+      },
+      {
+        "name": "dingbats-312 - Copy (@XxLegendMohagxX)",
+        "id": "rbxassetid://116327343458383"
+      },
+      {
+        "name": "dingbats-313 - Copy (@XxLegendMohagxX)",
+        "id": "rbxassetid://114380287780083"
+      },
+      {
+        "name": "dingbats-314 - Copy (@XxLegendMohagxX)",
+        "id": "rbxassetid://103513958598206"
+      },
+      {
+        "name": "dingbats-315 - Copy (@XxLegendMohagxX)",
+        "id": "rbxassetid://128900332989109"
+      },
+      {
+        "name": "dingbats-316 - Copy (@XxLegendMohagxX)",
+        "id": "rbxassetid://88082880413922"
+      },
+      {
+        "name": "dingbats-317 - Copy (@XxLegendMohagxX)",
+        "id": "rbxassetid://122721264623668"
+      },
+      {
+        "name": "dingbats-320 - Copy (@XxLegendMohagxX)",
+        "id": "rbxassetid://77327039819069"
+      },
+      {
+        "name": "dingbats-321 (1) (@XxLegendMohagxX)",
+        "id": "rbxassetid://97829218029250"
+      },
+      {
+        "name": "dingbats-322 - Copy (1) (@XxLegendMohagxX)",
+        "id": "rbxassetid://83233915469847"
+      },
+      {
+        "name": "dingbats-323 - Copy (1) (@XxLegendMohagxX)",
+        "id": "rbxassetid://122373047190219"
+      },
+      {
+        "name": "dingbats-324 - Copy (1) (@XxLegendMohagxX)",
+        "id": "rbxassetid://85765066325087"
+      },
+      {
+        "name": "dingbats-325 - Copy (1) (@XxLegendMohagxX)",
+        "id": "rbxassetid://97616487885134"
+      },
+      {
+        "name": "dingbats-326 - Copy (1) (@XxLegendMohagxX)",
+        "id": "rbxassetid://80599224538383"
+      },
+      {
+        "name": "dingbats-327 - Copy (1) (@XxLegendMohagxX)",
+        "id": "rbxassetid://97633331500794"
+      },
+      {
+        "name": "dingbats-328 (@XxLegendMohagxX)",
+        "id": "rbxassetid://104680806239584"
+      },
+      {
+        "name": "dingbats-329 (@XxLegendMohagxX)",
+        "id": "rbxassetid://72538469272082"
+      },
+      {
+        "name": "dingbats-330 (@XxLegendMohagxX)",
+        "id": "rbxassetid://132703572122669"
+      },
+      {
+        "name": "dingbats-332 (@XxLegendMohagxX)",
+        "id": "rbxassetid://112429847456262"
+      },
+      {
+        "name": "dingbats-333 (@XxLegendMohagxX)",
+        "id": "rbxassetid://110356226148322"
+      },
+      {
+        "name": "dingbats-495 (@XxLegendMohagxX)",
+        "id": "rbxassetid://99125573743926"
+      },
+      {
+        "name": "dingbats-496 - Copy (@XxLegendMohagxX)",
+        "id": "rbxassetid://126523097298283"
+      },
+      {
+        "name": "dingbats-497 - Copy (@XxLegendMohagxX)",
+        "id": "rbxassetid://84412587631769"
+      },
+      {
+        "name": "dingbats-500 - Copy (@XxLegendMohagxX)",
+        "id": "rbxassetid://127453560108320"
+      },
+      {
+        "name": "dingbats-501 - Copy (@XxLegendMohagxX)",
+        "id": "rbxassetid://131441524786460"
+      },
+      {
+        "name": "dingbats-502 - Copy (@XxLegendMohagxX)",
+        "id": "rbxassetid://84217280638344"
+      },
+      {
+        "name": "dingbats-503 (@XxLegendMohagxX)",
+        "id": "rbxassetid://137516113318865"
+      },
+      {
+        "name": "dingbats-505 - Copy (@XxLegendMohagxX)",
+        "id": "rbxassetid://138062681275170"
+      },
+      {
+        "name": "dingbats-506 (@XxLegendMohagxX)",
+        "id": "rbxassetid://70874331413205"
+      },
+      {
+        "name": "dingbats-507 - Copy (@XxLegendMohagxX)",
+        "id": "rbxassetid://107409125450542"
+      },
+      {
+        "name": "dingbats-508 (@XxLegendMohagxX)",
+        "id": "rbxassetid://76064836502085"
+      },
+      {
+        "name": "dingbats-510 - Copy (@XxLegendMohagxX)",
+        "id": "rbxassetid://81842481524088"
+      },
+      {
+        "name": "dingbats-512 (@XxLegendMohagxX)",
+        "id": "rbxassetid://95325046481951"
+      },
+      {
+        "name": "dingbats-514 - Copy (@XxLegendMohagxX)",
+        "id": "rbxassetid://134277303641217"
+      },
+      {
+        "name": "dingbats-516 - Copy (@XxLegendMohagxX)",
+        "id": "rbxassetid://101065763665427"
+      },
+      {
+        "name": "dingbats-517 - Copy (@XxLegendMohagxX)",
+        "id": "rbxassetid://139866227390735"
+      },
+      {
+        "name": "dingbats-518 - Copy (@XxLegendMohagxX)",
+        "id": "rbxassetid://112067195674590"
+      },
+      {
+        "name": "dingbats-519 - Copy (@XxLegendMohagxX)",
+        "id": "rbxassetid://136399987391393"
+      },
+      {
+        "name": "dingbats-520 - Copy (@XxLegendMohagxX)",
+        "id": "rbxassetid://103212433474959"
+      },
+      {
+        "name": "Extracted (@XxLegendMohagxX)",
+        "id": "rbxassetid://124471249188278"
+      },
+      {
+        "name": "Glitchy Chromatic Play 2 (@limited_qj2)",
+        "id": "rbxassetid://98487978946381",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Mencaing (@XxLegendMohagxX)",
+        "id": "rbxassetid://96038615403584"
+      },
+      {
+        "name": "numbersverdana (@XxLegendMohagxX)",
+        "id": "rbxassetid://76778991261769",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Stylized Japanese Symbol 2 (@limited_qj2)",
+        "id": "rbxassetid://83250568509756",
+        "flipbookLayout": "8x8"
+      }
+    ]
+  },
+  {
+    "name": "thawux",
+    "content": [
+      {
+        "name": "Alchemy Circle Fractal (@thawux)",
+        "id": "rbxassetid://80330930472831",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Animated Lens Flare (@thawux)",
+        "id": "rbxassetid://124157999322948"
+      },
+      {
+        "name": "Basic Noise Star (@thawux)",
+        "id": "rbxassetid://122216763005332"
+      },
+      {
+        "name": "Bright Dissolving Star (@thawux)",
+        "id": "rbxassetid://93662549113734"
+      },
+      {
+        "name": "Cartoon Swirl (@thawux)",
+        "id": "rbxassetid://72018203072434",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Dissolving Clover (@thawux)",
+        "id": "rbxassetid://76195273202868"
+      },
+      {
+        "name": "Dissolving Clover 2 (@thawux)",
+        "id": "rbxassetid://108626479273703"
+      },
+      {
+        "name": "Dissolving Energy (@thawux)",
+        "id": "rbxassetid://138192793162807"
+      },
+      {
+        "name": "Dissolving Spec 1 (@thawux)",
+        "id": "rbxassetid://73920826021024",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Dissolving Spec 2 (@thawux)",
+        "id": "rbxassetid://87270245132006",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Dissolving Spec 3 (@thawux)",
+        "id": "rbxassetid://84937385372220",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Dissolving Spec 4 (@thawux)",
+        "id": "rbxassetid://134646414821180",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Dissolving Spec 5 (@thawux)",
+        "id": "rbxassetid://95531385044615",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Dissolving Spec 6 (@thawux)",
+        "id": "rbxassetid://116537383626257",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Dissolving Spec 7 (@thawux)",
+        "id": "rbxassetid://97863871100394",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Dissolving Spec 8 (@thawux)",
+        "id": "rbxassetid://134048807142869",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Energy 1 (@thawux)",
+        "id": "rbxassetid://83276210372213",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Energy 3 (@thawux)",
+        "id": "rbxassetid://100707967232794",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Energy 4 (@thawux)",
+        "id": "rbxassetid://117275025357177",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Energy 5 (@thawux)",
+        "id": "rbxassetid://87203864494474",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Energy 6 (@thawux)",
+        "id": "rbxassetid://125527254877782",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Energy 7 (@thawux)",
+        "id": "rbxassetid://89795770583144",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Energy Circle Shockwave (@thawux)",
+        "id": "rbxassetid://118132264195740"
+      },
+      {
+        "name": "Energy Splash (@thawux)",
+        "id": "rbxassetid://140706580961842",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Energy Swirl (@thawux)",
+        "id": "rbxassetid://70516131317614",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Fading Spec (@thawux)",
+        "id": "rbxassetid://130155350698197"
+      },
+      {
+        "name": "Foggy Cloud (@thawux)",
+        "id": "rbxassetid://121376477108544",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Foggy Cloud 3 (@thawux)",
+        "id": "rbxassetid://99172555518176",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Foggy cloud 4 (@thawux)",
+        "id": "rbxassetid://90075015714340",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Foggy Cloud Two (@thawux)",
+        "id": "rbxassetid://138672051212754",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Fractal Shockwave (@thawux)",
+        "id": "rbxassetid://120998994980218",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Fractal Square (@thawux)",
+        "id": "rbxassetid://90171635783228",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Glitch Chromatic Circle (@thawux)",
+        "id": "rbxassetid://125095720355220"
+      },
+      {
+        "name": "Glitch Chromatic Shard (@thawux)",
+        "id": "rbxassetid://117648803529717"
+      },
+      {
+        "name": "Ground crack (@thawux)",
+        "id": "rbxassetid://99427296508184"
+      },
+      {
+        "name": "Hollow Chromatic Star (@thawux)",
+        "id": "rbxassetid://107974424510813"
+      },
+      {
+        "name": "Hollow Fractal Poly (@thawux)",
+        "id": "rbxassetid://86042007228424",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Hollow Fractal Square (@thawux)",
+        "id": "rbxassetid://127936527591248",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Hollow Fractal Star (@thawux)",
+        "id": "rbxassetid://105660189418963",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Hollow Fractal Triangle (@thawux)",
+        "id": "rbxassetid://111639861626701",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Levelup Arrow (@thawux)",
+        "id": "rbxassetid://74868274343132",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "LevelUp Text (@thawux)",
+        "id": "rbxassetid://82939932913889",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "No Fractal Cloud (@thawux)",
+        "id": "rbxassetid://100671572360614",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Noisy Cloud (@thawux)",
+        "id": "rbxassetid://125083054981682",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Outer circle (@thawux)",
+        "id": "rbxassetid://99491473924728",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Poison Skull (@thawux)",
+        "id": "rbxassetid://94778248213776"
+      },
+      {
+        "name": "Portal Star (@thawux)",
+        "id": "rbxassetid://122336494019983"
+      },
+      {
+        "name": "Regular Shockwave (@thawux)",
+        "id": "rbxassetid://109054962949229",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Ripple Shockwave (@thawux)",
+        "id": "rbxassetid://108132401700050",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Simple Spiked Impact (@thawux)",
+        "id": "rbxassetid://122143442690410",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Snoring (@thawux)",
+        "id": "rbxassetid://101454343831998",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Speed Lines (@thawux)",
+        "id": "rbxassetid://104245636236281",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Star Blur (@thawux)",
+        "id": "rbxassetid://102599118071495",
+        "flipbookLayout": "8x8"
+      },
+      {
+        "name": "Sung Eyes (@thawux)",
+        "id": "rbxassetid://75152162802863",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Sung Eyes Emit (@thawux)",
+        "id": "rbxassetid://93395005051822",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Swaying Skull (@thawux)",
+        "id": "rbxassetid://88380502458107"
+      },
+      {
+        "name": "TDS Star Indicator (@thawux)",
+        "id": "rbxassetid://128125027427756"
+      },
+      {
+        "name": "Thaw Beam 1 (@thawux)",
+        "id": "rbxassetid://89913670314336"
+      },
+      {
+        "name": "Thaw Beam 2 (@thawux)",
+        "id": "rbxassetid://101722937549738"
+      },
+      {
+        "name": "Thaw Blur (@thawux)",
+        "id": "rbxassetid://76668908828802",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Thaw Circle 1 (@thawux)",
+        "id": "rbxassetid://103111872922608",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Thaw Circle 2 (@thawux)",
+        "id": "rbxassetid://71741749599073",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Thaw Cloud (@thawux)",
+        "id": "rbxassetid://128895330077446"
+      },
+      {
+        "name": "Thaw Cloud 2 (@thawux)",
+        "id": "rbxassetid://70478149480009"
+      },
+      {
+        "name": "Thaw Flare 1 (@thawux)",
+        "id": "rbxassetid://104254946757697",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Thaw Shard (@thawux)",
+        "id": "rbxassetid://132993285121946"
+      },
+      {
+        "name": "Thaw Star (@thawux)",
+        "id": "rbxassetid://88658353631421"
+      },
+      {
+        "name": "Thaw Yinyang (@thawux)",
+        "id": "rbxassetid://120202265997041"
+      },
+      {
+        "name": "TV Static Swirl (@thawux)",
+        "id": "rbxassetid://93793647932750",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Upwards Aura (@thawux)",
+        "id": "rbxassetid://134030998939198"
+      },
+      {
+        "name": "Weird Flame (@thawux)",
+        "id": "rbxassetid://70893549251114",
+        "flipbookLayout": "4x4"
+      }
+    ]
+  },
+  {
+    "name": "vinallac",
+    "content": [
+      {
+        "name": "Animated Blink (@vinallac)",
+        "id": "rbxassetid://135358828000703",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Animated Shove (@vinallac)",
+        "id": "rbxassetid://106501538097843",
+        "flipbookLayout": "4x4"
+      },
+      {
+        "name": "Flickered Star (@vinallac)",
+        "id": "rbxassetid://76257792639040",
+        "flipbookLayout": "4x4"
+      }
+    ]
+  },
+  {
+    "name": "Water",
+    "content": [
+      {
+        "name": "Magma Splash 1 (@thawux)",
+        "id": "rbxassetid://71387143811392"
+      },
+      {
+        "name": "Magma Splash 2 (@thawux)",
+        "id": "rbxassetid://81791875512052"
+      },
+      {
+        "name": "Water Droplet (@ClassicDevz)",
+        "id": "rbxassetid://116619950068768"
+      },
+      {
+        "name": "Water_Ripple (@ravvi00)",
+        "id": "rbxassetid://16869292205",
+        "flipbookLayout": "4x4"
+      }
+    ]
+  }
+]
